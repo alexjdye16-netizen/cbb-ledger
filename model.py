@@ -1,6 +1,8 @@
 from statistics import NormalDist
 N = NormalDist()
 MIN_EV, UNIT, START, DAILY_CAP, PER_GAME = 0.05, 2.5, 100.0, 8.0, 4
+MIN_ODDS = -250
+def min_ev(o): return 0.05 if o <= 300 else (0.10 if o <= 1000 else 0.15)
 SD0 = {"total": 11.5, "h1total": 7.8, "ttA": 8.3, "ttH": 8.3, "h1ttA": 5.9, "h1ttH": 5.9}
 
 def dec(o): return 1 + o / 100 if o > 0 else 1 + 100 / -o

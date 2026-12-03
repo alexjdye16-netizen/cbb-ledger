@@ -81,11 +81,12 @@ def price_game(od, cal, bank):
     book = next((b for b in TARGET if L.get(b)), None)
     if not book: return None
     proj, cands = {}, []
+    solo_all = {}
     for m, lad in L[book].items():
         refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != book and m in L.get(b, {})) if x is not None]
         mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
         if mu is None: continue
-        proj[m] = {"mu": round(mu, 2), "ref": bool(refs)}
+        proj[m] = {"mu": round(mu, 2), "ref": bool(refs)}; solo = not refs
         mu2, sd = mu + cal[m]["mu_shift"], cal[m]["sd"]
         for pt, s in lad.items():
             for side in "OU":
@@ -98,12 +99,12 @@ def price_game(od, cal, bank):
                 refp = median(rp) if rp else None
                 if s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
                     cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4),
-                                  "ev": round(e, 4), "ref_p": None if refp is None else round(refp, 4), "d": d})
+                                  "ev": round(e, 4), "ref_p": None if refp is None else round(refp, 4), "d": d, "solo": solo})
     best = {}
     for c in cands:
-        k = (c["m"], c["side"])
+        k = c["m"]
         if k not in best or c["ev"] > best[k]["ev"]: best[k] = c
-    return {"book": book, "proj": proj, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+    return {"book": book, "books": sorted(L), "proj": proj, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
 
 def build(h, now):
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
@@ -126,6 +127,7 @@ def build(h, now):
 
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
+    os.makedirs("data", exist_ok=True); os.makedirs("docs", exist_ok=True)
     h = json.load(open(HIST)) if os.path.exists(HIST) else {"games": {}}
     grade(h, now)
     cal = M.calib(list(h["games"].values())); bank = M.bank_of(list(h["games"].values()))
@@ -140,6 +142,7 @@ def main(now=None):
         except Exception as ex: print("odds fail", e["id"], ex); continue
         r = price_game(od, cal, bank)
         if not r: continue
+        print(e["away_team"], "@", e["home_team"], "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]))
         h["games"][e["id"]] = {"id": e["id"], "commence": e["commence_time"], "away": e["away_team"], "home": e["home_team"],
                                "date": dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")).astimezone(ET).strftime("%Y-%m-%d"),
                                "book": r["book"], "proj": r["proj"], "plays": [], "final": None}
@@ -148,6 +151,7 @@ def main(now=None):
     for gid, c in sorted(pool, key=lambda x: -x[1]["ev"]):
         u = M.units(c["ev"], c["d"], bank)
         if not u or tot + u > M.DAILY_CAP or per.get(gid, 0) >= M.PER_GAME: continue
+        if c.get("solo"): u = min(u, 0.5)
         c = {k: v for k, v in c.items() if k != "d"}; c["u"] = u
         h["games"][gid]["plays"].append(c); tot += u; per[gid] = per.get(gid, 0) + 1
     json.dump(h, open(HIST, "w"), indent=1)

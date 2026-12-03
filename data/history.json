@@ -42,7 +42,10 @@
      "p": 0.8453,
      "ev": 0.0707,
      "ref_p": null,
-     "u": 2.0
+     "u": 2.0,
+     "act": 149,
+     "res": "W",
+     "pl": 0.533
     },
     {
      "m": "total",
@@ -52,10 +55,18 @@
      "p": 0.8374,
      "ev": 0.07,
      "ref_p": null,
-     "u": 2.0
+     "u": 2.0,
+     "act": 149,
+     "res": "W",
+     "pl": 0.556
     }
    ],
-   "final": null
+   "final": {
+    "a": 72,
+    "h": 77,
+    "a1": 29,
+    "h1": 30
+   }
   },
   "eb41220c264ba40ec26945ff469374f3": {
    "id": "eb41220c264ba40ec26945ff469374f3",
@@ -102,6 +113,839 @@
    "proj": {
     "total": {
      "mu": 137.19,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "b9e81b09a9030c0fac9f9293d9a3077d": {
+   "id": "b9e81b09a9030c0fac9f9293d9a3077d",
+   "commence": "2026-12-04T00:00:00Z",
+   "away": "Binghamton Bearcats",
+   "home": "Le Moyne Dolphins",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.81,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.6,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9ca100f820a86c279af434d60235d4a4": {
+   "id": "9ca100f820a86c279af434d60235d4a4",
+   "commence": "2026-12-04T00:00:00Z",
+   "away": "Coppin St Eagles",
+   "home": "VCU Rams",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 137.84,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 53.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 84.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 24.35,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 41.2,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 65.7,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "0469ce9d4fa1c43e1fa013744e045631": {
+   "id": "0469ce9d4fa1c43e1fa013744e045631",
+   "commence": "2026-12-04T00:00:00Z",
+   "away": "James Madison Dukes",
+   "home": "Elon Phoenix",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.34,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.81,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.44,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.2,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 35.65,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 69.7,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "3662a84a4a0b05f880b9d683c3b6d81d": {
+   "id": "3662a84a4a0b05f880b9d683c3b6d81d",
+   "commence": "2026-12-04T00:00:00Z",
+   "away": "South Dakota Coyotes",
+   "home": "North Florida Ospreys",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 162.16,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.19,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.6,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 38.65,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 38.2,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 77.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "1da39d7e24c1d975b058e9c6517b9acb": {
+   "id": "1da39d7e24c1d975b058e9c6517b9acb",
+   "commence": "2026-12-04T00:30:00Z",
+   "away": "Northern Illinois Huskies",
+   "home": "Green Bay Phoenix",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 141.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 71.41,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.5,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.56,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.93,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "0d94905509f29660a9414b272d0c3dea": {
+   "id": "0d94905509f29660a9414b272d0c3dea",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Missouri St Bears",
+   "home": "Arkansas St Red Wolves",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 159.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 85.4,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.4,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 40.65,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.65,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 75.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "b5266f575ce562f92506f4c093ecb49f": {
+   "id": "b5266f575ce562f92506f4c093ecb49f",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Grambling St Tigers",
+   "home": "Howard Bison",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 144.81,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 67.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 77.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 31.65,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.65,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 68.7,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "480582e9f9baea8b1243628ffd2dc426": {
+   "id": "480582e9f9baea8b1243628ffd2dc426",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Idaho Vandals",
+   "home": "N Colorado Bears",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.84,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.53,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.65,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.44,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.35,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.44,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 156.5,
+     "odds": -220,
+     "p": 0.7479,
+     "ev": 0.0879,
+     "ref_p": null,
+     "u": 2.0
+    }
+   ],
+   "final": null
+  },
+  "82cce98545aaab9a51634895ec0b346d": {
+   "id": "82cce98545aaab9a51634895ec0b346d",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Wright St Raiders",
+   "home": "Milwaukee Panthers",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 147.81,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.1,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 75.71,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.89,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 68.7,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "e0e4f3acf2f23455ec41316417e46018": {
+   "id": "e0e4f3acf2f23455ec41316417e46018",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Montana Grizzlies",
+   "home": "Northern Arizona Lumberjacks",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 137.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.41,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.22,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.15,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 32.28,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 63.8,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "c14dc8860e39223b7045b729d803006e": {
+   "id": "c14dc8860e39223b7045b729d803006e",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "UT Rio Grande Valley Vaqueros",
+   "home": "Nicholls St Colonels",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.53,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.46,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.78,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.44,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 65.42,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 66.5,
+     "odds": -110,
+     "p": 0.5739,
+     "ev": 0.0957,
+     "ref_p": null,
+     "u": 1.0
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 32.5,
+     "odds": -110,
+     "p": 0.5691,
+     "ev": 0.0864,
+     "ref_p": null,
+     "u": 1.0
+    }
+   ],
+   "final": null
+  },
+  "80ae13a61e00df7bfed432daae8d5806": {
+   "id": "80ae13a61e00df7bfed432daae8d5806",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "UC Davis Aggies",
+   "home": "North Dakota St Bison",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 141.81,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 73.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.6,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 31.8,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 66.7,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "e429ae49c9b35b02a5e6eeb274b881cc": {
+   "id": "e429ae49c9b35b02a5e6eeb274b881cc",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Washington St Cougars",
+   "home": "Southern Illinois Salukis",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 151.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 75.29,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 76.08,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 35.2,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 35.5,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 70.7,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "198b524f47711bdbc9d006e0e29e9b32": {
+   "id": "198b524f47711bdbc9d006e0e29e9b32",
+   "commence": "2026-12-04T01:30:00Z",
+   "away": "Idaho State Bengals",
+   "home": "Southern Utah Thunderbirds",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 151.66,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 77.29,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.92,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.35,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 71.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "3843d31106f0dc89164b1b0ab271a9ac": {
+   "id": "3843d31106f0dc89164b1b0ab271a9ac",
+   "commence": "2026-12-04T02:00:00Z",
+   "away": "Weber State Wildcats",
+   "home": "Utah Tech Trailblazers",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 157.84,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.11,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 76.15,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 38.72,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.22,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 73.78,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "4b2b387206dfca90081f3ebd6053ce44": {
+   "id": "4b2b387206dfca90081f3ebd6053ce44",
+   "commence": "2026-12-04T02:30:00Z",
+   "away": "UC Santa Barbara Gauchos",
+   "home": "CSU Bakersfield Roadrunners",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 147.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.24,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 32.56,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.56,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.46,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "23b633245bbe06d66ab847708b80de95": {
+   "id": "23b633245bbe06d66ab847708b80de95",
+   "commence": "2026-12-04T03:00:00Z",
+   "away": "Sacramento St Hornets",
+   "home": "CSU Fullerton Titans",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 166.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 87.19,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.6,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 41.35,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 37.35,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 78.7,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "f45a80ef26ed18e359c290916be3cdf5": {
+   "id": "f45a80ef26ed18e359c290916be3cdf5",
+   "commence": "2026-12-04T03:00:00Z",
+   "away": "Cal Poly Mustangs",
+   "home": "CSU Northridge Matadors",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 173.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 84.59,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 89.41,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 40.28,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 42.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 82.64,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 181.5,
+     "odds": -230,
+     "p": 0.7574,
+     "ev": 0.0867,
+     "ref_p": null,
+     "u": 2.0
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 165.5,
+     "odds": -230,
+     "p": 0.756,
+     "ev": 0.0846,
+     "ref_p": null,
+     "u": 2.0
+    }
+   ],
+   "final": null
+  },
+  "e8132cfc495cfcf6534d1d94af28b6b6": {
+   "id": "e8132cfc495cfcf6534d1d94af28b6b6",
+   "commence": "2026-12-04T03:00:00Z",
+   "away": "Eastern Washington Eagles",
+   "home": "Portland St Vikings",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 154.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.76,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.24,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.72,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 37.78,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 72.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "f9252b8d5b3b08ec4eb8cebf42bb5bec": {
+   "id": "f9252b8d5b3b08ec4eb8cebf42bb5bec",
+   "commence": "2026-12-04T03:00:00Z",
+   "away": "Utah Valley Wolverines",
+   "home": "Long Beach St 49ers",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 143.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.29,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 75.71,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.65,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 35.35,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 67.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "39fd59d3f5d176ba1cecb09ce2d5708c": {
+   "id": "39fd59d3f5d176ba1cecb09ce2d5708c",
+   "commence": "2026-12-04T03:00:00Z",
+   "away": "UC Riverside Highlanders",
+   "home": "UC Irvine Anteaters",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 142.47,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 76.49,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 66.2,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 35.56,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.15,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.04,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "8a82a396529aeff45dfd8adb28ef024d": {
+   "id": "8a82a396529aeff45dfd8adb28ef024d",
+   "commence": "2026-12-04T03:30:00Z",
+   "away": "Cal Baptist Lancers",
+   "home": "UC San Diego Tritons",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 147.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 67.45,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.17,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.15,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 38.28,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.6,
      "ref": true
     }
    },

@@ -1,85 +1,162 @@
 {
- "updated": "2026-12-03T03:34:09.853321+00:00",
- "bankroll": 100.0,
+ "updated": "2026-12-03T16:56:15.179969+00:00",
+ "bankroll": 102.72,
  "unit": 2.5,
- "record": {},
- "equity": [],
+ "record": {
+  "total": {
+   "W": 2,
+   "L": 0,
+   "P": 0,
+   "pl": 1.089,
+   "st": 4.0
+  }
+ },
+ "equity": [
+  101.33,
+  102.72
+ ],
  "calibration": {
   "total": {
-   "n": 0,
-   "bias": 0.0,
+   "n": 1,
+   "bias": -0.8100000000000023,
    "sd_res": 11.5,
-   "mu_shift": 0.0,
+   "mu_shift": -0.02612903225806459,
    "sd": 11.5
   },
   "h1total": {
-   "n": 0,
-   "bias": 0.0,
+   "n": 1,
+   "bias": -11.540000000000006,
    "sd_res": 7.8,
-   "mu_shift": 0.0,
-   "sd": 7.8
+   "mu_shift": -0.37225806451612925,
+   "sd": 7.800000000000001
   },
   "ttA": {
-   "n": 0,
-   "bias": 0.0,
+   "n": 1,
+   "bias": 4.409999999999997,
    "sd_res": 8.3,
-   "mu_shift": 0.0,
+   "mu_shift": 0.1422580645161289,
    "sd": 8.3
   },
   "ttH": {
-   "n": 0,
-   "bias": 0.0,
+   "n": 1,
+   "bias": -5.299999999999997,
    "sd_res": 8.3,
-   "mu_shift": 0.0,
+   "mu_shift": -0.17096774193548378,
    "sd": 8.3
   },
   "h1ttA": {
-   "n": 0,
-   "bias": 0.0,
+   "n": 1,
+   "bias": -2.3500000000000014,
    "sd_res": 5.9,
-   "mu_shift": 0.0,
+   "mu_shift": -0.07580645161290327,
    "sd": 5.9
   },
   "h1ttH": {
-   "n": 0,
-   "bias": 0.0,
+   "n": 1,
+   "bias": -9.439999999999998,
    "sd_res": 5.9,
-   "mu_shift": 0.0,
+   "mu_shift": -0.304516129032258,
    "sd": 5.9
   }
  },
- "recent": [],
+ "recent": [
+  {
+   "m": "total",
+   "side": "U",
+   "line": 161.5,
+   "odds": -375,
+   "p": 0.8453,
+   "ev": 0.0707,
+   "ref_p": null,
+   "u": 2.0,
+   "act": 149,
+   "res": "W",
+   "pl": 0.533,
+   "game": "Washington Huskies @ USC Trojans",
+   "date": "2026-12-02"
+  },
+  {
+   "m": "total",
+   "side": "O",
+   "line": 138.5,
+   "odds": -360,
+   "p": 0.8374,
+   "ev": 0.07,
+   "ref_p": null,
+   "u": 2.0,
+   "act": 149,
+   "res": "W",
+   "pl": 0.556,
+   "game": "Washington Huskies @ USC Trojans",
+   "date": "2026-12-02"
+  }
+ ],
  "today": [
   {
-   "id": "74ac3126d3063f0454ed283c8db033ad",
-   "commence": "2026-12-03T03:30:00Z",
-   "away": "Washington Huskies",
-   "home": "USC Trojans",
-   "date": "2026-12-02",
+   "id": "eb41220c264ba40ec26945ff469374f3",
+   "commence": "2026-12-03T23:00:00Z",
+   "away": "Western Illinois Leathernecks",
+   "home": "Indiana Hoosiers",
+   "date": "2026-12-03",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 149.81,
+     "mu": 143.66,
      "ref": true
     },
     "ttH": {
-     "mu": 82.3,
+     "mu": 90.5,
      "ref": true
     },
     "ttA": {
-     "mu": 67.59,
+     "mu": 52.81,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "O",
+     "line": 131.5,
+     "odds": -410,
+     "p": 0.8548,
+     "ev": 0.0632,
+     "ref_p": null,
+     "u": 2.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "480582e9f9baea8b1243628ffd2dc426",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "Idaho Vandals",
+   "home": "N Colorado Bears",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.84,
      "ref": true
     },
-    "h1ttH": {
-     "mu": 39.44,
+    "ttA": {
+     "mu": 74.53,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.65,
      "ref": true
     },
     "h1ttA": {
-     "mu": 31.35,
+     "mu": 34.44,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.35,
      "ref": true
     },
     "h1total": {
-     "mu": 70.54,
+     "mu": 69.44,
      "ref": true
     }
    },
@@ -87,20 +164,124 @@
     {
      "m": "total",
      "side": "U",
-     "line": 161.5,
-     "odds": -375,
-     "p": 0.8453,
-     "ev": 0.0707,
+     "line": 156.5,
+     "odds": -220,
+     "p": 0.7479,
+     "ev": 0.0879,
+     "ref_p": null,
+     "u": 2.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "c14dc8860e39223b7045b729d803006e",
+   "commence": "2026-12-04T01:00:00Z",
+   "away": "UT Rio Grande Valley Vaqueros",
+   "home": "Nicholls St Colonels",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.53,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.46,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.78,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.44,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 65.42,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 66.5,
+     "odds": -110,
+     "p": 0.5739,
+     "ev": 0.0957,
+     "ref_p": null,
+     "u": 1.0
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 32.5,
+     "odds": -110,
+     "p": 0.5691,
+     "ev": 0.0864,
+     "ref_p": null,
+     "u": 1.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "f45a80ef26ed18e359c290916be3cdf5",
+   "commence": "2026-12-04T03:00:00Z",
+   "away": "Cal Poly Mustangs",
+   "home": "CSU Northridge Matadors",
+   "date": "2026-12-03",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 173.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 84.59,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 89.41,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 40.28,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 42.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 82.64,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 181.5,
+     "odds": -230,
+     "p": 0.7574,
+     "ev": 0.0867,
      "ref_p": null,
      "u": 2.0
     },
     {
      "m": "total",
      "side": "O",
-     "line": 138.5,
-     "odds": -360,
-     "p": 0.8374,
-     "ev": 0.07,
+     "line": 165.5,
+     "odds": -230,
+     "p": 0.756,
+     "ev": 0.0846,
      "ref_p": null,
      "u": 2.0
     }

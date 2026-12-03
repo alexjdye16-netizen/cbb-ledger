@@ -15,6 +15,8 @@ th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;white-sp
 </style></head><body><main>
 <h1>CBB Alt-Line Ledger</h1><div class="sub" id="up">Loading…</div><div id="app"></div>
 <script>
+window.onerror=(m,u,l)=>{document.getElementById("up").textContent="Script error: "+m+" (line "+l+")"};
+document.getElementById("up").textContent="Script running, fetching data...";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ML={total:"Game total",h1total:"1H total",ttA:"Away TT",ttH:"Home TT",h1ttA:"1H away TT",h1ttH:"1H home TT"};
 const f=(x,d=2)=>(x>0?"+":"")+x.toFixed(d),cl=x=>x>0?"w":x<0?"l":"";
@@ -29,5 +31,5 @@ h+=`<h2>Self-calibration</h2><div class="t"><table><tr><th>Market</th><th>Games<
 h+=`<h2>Recent results</h2><div class="t"><table>${d.recent.map(p=>`<tr><td>${esc(p.date)}</td><td>${esc(p.game)}</td><td>${ML[p.m]}</td><td>${p.side=="O"?"O":"U"} ${p.line}</td><td>${p.odds>0?"+":""}${p.odds}</td><td class="${cl(p.pl)}">${p.res} ${f(p.pl)}u</td></tr>`).join("")||"<tr><td>Nothing graded yet</td></tr>"}</table></div>`;
 if(d.ungraded)h+=`<div class="sub" style="margin-top:14px">${d.ungraded} older game(s) could not be matched to a final score and are still ungraded.</div>`;
 h+=`<div class="sub" style="margin-top:22px">Method: consensus main and alt lines from reference books set the projection, then every rung at the target book is priced on a normal curve. A play needs 5% model EV and no negative EV against the other books’ no-vig price. Quarter Kelly, 0.5–2u, capped per game and per day. Past results do not guarantee future profit.</div>`;
-document.getElementById("app").innerHTML=h}).catch(e=>{document.getElementById("up").textContent="No data yet. The first daily run will create it."});
+document.getElementById("app").innerHTML=h}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
 </script></main></body></html>

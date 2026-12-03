@@ -96,7 +96,7 @@ def price_game(od, cal, bank):
                     r = L.get(b, {}).get(m, {}).get(pt) if b != book else None
                     if r and "O" in r and "U" in r: rp.append(devig(r) if side == "O" else 1 - devig(r))
                 refp = median(rp) if rp else None
-                if e >= M.MIN_EV and (refp is None or refp * d - 1 >= 0):
+                if s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
                     cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4),
                                   "ev": round(e, 4), "ref_p": None if refp is None else round(refp, 4), "d": d})
     best = {}

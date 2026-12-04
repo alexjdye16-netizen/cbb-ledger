@@ -195,7 +195,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 55,
+    "h": 93,
+    "a1": 28,
+    "h1": 44
+   }
   },
   "0469ce9d4fa1c43e1fa013744e045631": {
    "id": "0469ce9d4fa1c43e1fa013744e045631",
@@ -354,7 +359,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 69,
+    "h": 89,
+    "a1": 28,
+    "h1": 46
+   }
   },
   "b5266f575ce562f92506f4c093ecb49f": {
    "id": "b5266f575ce562f92506f4c093ecb49f",
@@ -390,7 +400,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 71,
+    "h": 81,
+    "a1": 30,
+    "h1": 35
+   }
   },
   "480582e9f9baea8b1243628ffd2dc426": {
    "id": "480582e9f9baea8b1243628ffd2dc426",
@@ -434,10 +449,18 @@
      "p": 0.7479,
      "ev": 0.0879,
      "ref_p": null,
-     "u": 2.0
+     "u": 2.0,
+     "act": 150,
+     "res": "W",
+     "pl": 0.909
     }
    ],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 76,
+    "a1": 37,
+    "h1": 25
+   }
   },
   "82cce98545aaab9a51634895ec0b346d": {
    "id": "82cce98545aaab9a51634895ec0b346d",
@@ -473,7 +496,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 86,
+    "h": 67,
+    "a1": 42,
+    "h1": 30
+   }
   },
   "e0e4f3acf2f23455ec41316417e46018": {
    "id": "e0e4f3acf2f23455ec41316417e46018",
@@ -558,7 +586,10 @@
      "p": 0.5739,
      "ev": 0.0957,
      "ref_p": null,
-     "u": 1.0
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -568,10 +599,18 @@
      "p": 0.5691,
      "ev": 0.0864,
      "ref_p": null,
-     "u": 1.0
+     "u": 1.0,
+     "act": 26,
+     "res": "W",
+     "pl": 0.909
     }
    ],
-   "final": null
+   "final": {
+    "a": 77,
+    "h": 72,
+    "a1": 44,
+    "h1": 26
+   }
   },
   "80ae13a61e00df7bfed432daae8d5806": {
    "id": "80ae13a61e00df7bfed432daae8d5806",
@@ -607,7 +646,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 98,
+    "h": 95,
+    "a1": 42,
+    "h1": 51
+   }
   },
   "e429ae49c9b35b02a5e6eeb274b881cc": {
    "id": "e429ae49c9b35b02a5e6eeb274b881cc",
@@ -643,7 +687,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 69,
+    "h": 84,
+    "a1": 40,
+    "h1": 44
+   }
   },
   "198b524f47711bdbc9d006e0e29e9b32": {
    "id": "198b524f47711bdbc9d006e0e29e9b32",
@@ -761,7 +810,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 67,
+    "h": 72,
+    "a1": 32,
+    "h1": 32
+   }
   },
   "23b633245bbe06d66ab847708b80de95": {
    "id": "23b633245bbe06d66ab847708b80de95",
@@ -797,7 +851,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 84,
+    "h": 94,
+    "a1": 35,
+    "h1": 44
+   }
   },
   "f45a80ef26ed18e359c290916be3cdf5": {
    "id": "f45a80ef26ed18e359c290916be3cdf5",
@@ -841,7 +900,10 @@
      "p": 0.7574,
      "ev": 0.0867,
      "ref_p": null,
-     "u": 2.0
+     "u": 2.0,
+     "act": 188,
+     "res": "L",
+     "pl": -2.0
     },
     {
      "m": "total",
@@ -851,10 +913,18 @@
      "p": 0.756,
      "ev": 0.0846,
      "ref_p": null,
-     "u": 2.0
+     "u": 2.0,
+     "act": 188,
+     "res": "W",
+     "pl": 0.87
     }
    ],
-   "final": null
+   "final": {
+    "a": 92,
+    "h": 96,
+    "a1": 40,
+    "h1": 45
+   }
   },
   "e8132cfc495cfcf6534d1d94af28b6b6": {
    "id": "e8132cfc495cfcf6534d1d94af28b6b6",
@@ -890,7 +960,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 71,
+    "h": 86,
+    "a1": 29,
+    "h1": 42
+   }
   },
   "f9252b8d5b3b08ec4eb8cebf42bb5bec": {
    "id": "f9252b8d5b3b08ec4eb8cebf42bb5bec",
@@ -926,7 +1001,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 68,
+    "h": 80,
+    "a1": 38,
+    "h1": 39
+   }
   },
   "39fd59d3f5d176ba1cecb09ce2d5708c": {
    "id": "39fd59d3f5d176ba1cecb09ce2d5708c",
@@ -1003,7 +1083,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 83,
+    "h": 77,
+    "a1": 31,
+    "h1": 36
+   }
   },
   "479a978794881ed9a166807143997ea7": {
    "id": "479a978794881ed9a166807143997ea7",
@@ -1709,6 +1794,168 @@
      "u": 1.0
     }
    ],
+   "final": null
+  },
+  "231f8d1d2062828c689d4b63e7490c9b": {
+   "id": "231f8d1d2062828c689d4b63e7490c9b",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Arizona St Sun Devils",
+   "home": "Oklahoma Sooners",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 141.85,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 69.97,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "7fa24002bf6357a0409a54840fbf19dd": {
+   "id": "7fa24002bf6357a0409a54840fbf19dd",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Arizona Wildcats",
+   "home": "St. John's Red Storm",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 167.78,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 81.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 85.03,
+     "ref": false
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "O",
+     "line": 159.5,
+     "odds": -220,
+     "p": 0.7316,
+     "ev": 0.0641,
+     "ref_p": null,
+     "solo": false,
+     "u": 1.5,
+     "v": 2
+    }
+   ],
+   "final": null
+  },
+  "ce83cc34e42b23a81af2e7baf079ce7b": {
+   "id": "ce83cc34e42b23a81af2e7baf079ce7b",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Memphis Tigers",
+   "home": "Baylor Bears",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 158.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 84.73,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 73.73,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "7bec2d3b979f30d49297b18cfb24514a": {
+   "id": "7bec2d3b979f30d49297b18cfb24514a",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Dayton Flyers",
+   "home": "Florida St Seminoles",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 153.85,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "7761c18707dc6cc4962a54436157af8c": {
+   "id": "7761c18707dc6cc4962a54436157af8c",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Louisville Cardinals",
+   "home": "Michigan Wolverines",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 164.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 85.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 79.73,
+     "ref": false
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 173.5,
+     "odds": -245,
+     "p": 0.7489,
+     "ev": 0.0546,
+     "ref_p": null,
+     "solo": false,
+     "u": 1.5,
+     "v": 2
+    }
+   ],
+   "final": null
+  },
+  "a72636545ee57f9eb3fe16f491364d80": {
+   "id": "a72636545ee57f9eb3fe16f491364d80",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Providence Friars",
+   "home": "Rhode Island Rams",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 73.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 68.27,
+     "ref": false
+    }
+   },
+   "plays": [],
    "final": null
   }
  }

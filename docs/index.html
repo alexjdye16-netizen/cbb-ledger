@@ -49,10 +49,22 @@ return`<div class="p"><div class="top"><span class="mk">${ML[p.m]}</span><span c
 <div class="pick">${p.side=="O"?"Over":"Under"} ${p.line}<span>${p.odds>0?"+":""}${p.odds}</span></div>
 <div class="sub">${esc(p.game)} · ${esc(p.date||"")}${tip}${p.book?" · "+esc(p.book):""}</div>
 <div class="sub" style="margin-top:4px">${p.u}u ($${(p.u*D.unit).toFixed(2)})${p.p!=null?` · We say ${(p.p*100).toFixed(0)}% · Book implies ${imp}% · Other books ${p.ref_p==null?"n/a":(p.ref_p*100).toFixed(0)+"%"}`:""}${p.act!=null?` · Actual ${p.act}`:""}</div></div>`}
-function draw(){const L=items().filter(p=>(F.m=="all"||p.m==F.m)&&(F.o=="all"||ob(p.odds)==F.o)&&(F.r=="all"||(F.r=="pend"?!p.res:F.r=="won"?p.res=="W":p.res=="L")));
-document.getElementById("flt").innerHTML=`<div class="bar"><span class="lbl">Market</span>${chips("m",Object.assign({all:"All"},ML))}</div><div class="bar"><span class="lbl">Odds</span>${chips("o",OB)}</div><div class="bar"><span class="lbl">Result</span>${chips("r",RS)}</div>`;
-document.getElementById("list").innerHTML=L.length?L.map(card).join(""):`<div class="card sub">Nothing matches these filters yet.</div>`}
-fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;
+let V="live",A=[];
+function setV(v){V=v;draw()}
+const pass=p=>(F.m=="all"||p.m==F.m)&&(F.o=="all"||ob(p.odds)==F.o)&&(F.r=="all"||(F.r=="pend"?!p.res:F.r=="won"?p.res=="W":p.res=="L"));
+const cur=()=>(V=="arch"?A:items()).filter(pass);
+function csv(){const q=x=>'"'+String(x==null?"":x).replace(/"/g,'""')+'"';
+const rows=[["date","game","book","market","side","line","odds","units","our_prob","other_books_prob","result","actual","profit_units"]].concat(cur().map(p=>[p.date,p.game,p.book,p.m,p.side,p.line,p.odds,p.u,p.p,p.ref_p,p.res||"pending",p.act,p.pl]));
+const b=new Blob([rows.map(x=>x.map(q).join(",")).join("\n")],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="cbb-plays.csv";a.click()}
+function draw(){const L=cur();
+document.getElementById("flt").innerHTML=`<div class="bar"><button class="chip ${V=="live"?"on":""}" onclick="setV('live')">Today &amp; recent</button><button class="chip ${V=="arch"?"on":""}" onclick="setV('arch')">Archive (${A.length})</button><button class="chip" onclick="csv()">Download CSV</button></div><div class="bar"><span class="lbl">Market</span>${chips("m",Object.assign({all:"All"},ML))}</div><div class="bar"><span class="lbl">Odds</span>${chips("o",OB)}</div><div class="bar"><span class="lbl">Result</span>${chips("r",RS)}</div>`;
+let h;if(!L.length)h=`<div class="card sub">${V=="arch"&&!A.length?"The archive fills in after the next daily run and then keeps every play.":"Nothing matches these filters yet."}</div>`;
+else if(V=="arch"){const by={};L.forEach(p=>(by[p.date]=by[p.date]||[]).push(p));
+h=Object.keys(by).sort().reverse().map(d=>{const a=by[d],s=a.filter(p=>p.res),w=s.filter(p=>p.res=="W").length,l=s.filter(p=>p.res=="L").length,u=s.reduce((x,p)=>x+p.pl,0);
+return`<h2 style="display:flex;justify-content:space-between"><span>${esc(d)}</span><span class="${cl(u)}">${s.length?w+"-"+l+" · "+f(u)+"u":"pending"}</span></h2>`+a.map(card).join("")}).join("")}
+else h=L.map(card).join("");
+document.getElementById("list").innerHTML=h}
+Promise.all([fetch("data.json?"+Date.now()).then(r=>r.json()),fetch("archive.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,ar])=>{D=d;A=ar;
 document.getElementById("up").textContent="Updated "+new Date(d.updated).toLocaleString()+" · $"+d.unit.toFixed(2)+" units · pregame only";
 let W=0,L=0,P=0,pl=0,st=0;Object.values(d.record).forEach(r=>{W+=r.W;L+=r.L;P+=r.P;pl+=r.pl;st+=r.st});
 const eq=[100].concat(d.equity),mn=Math.min(...eq),mx=Math.max(...eq),X=i=>i/(eq.length-1||1)*600,Y=v=>100-(v-mn)/((mx-mn)||1)*84-8,pts=eq.map((v,i)=>`${X(i)},${Y(v)}`).join(" ");

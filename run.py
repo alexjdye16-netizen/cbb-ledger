@@ -124,6 +124,9 @@ def build(h, now):
            "ungraded": sum(1 for g in G if not g.get("final") and g["plays"] and
                            dt.datetime.fromisoformat(g["commence"].replace("Z", "+00:00")) < now - dt.timedelta(hours=8))}
     json.dump(out, open("docs/data.json", "w"), indent=1)
+    arch = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"], tip=g["commence"], book=g["book"])
+            for g in sorted(G, key=lambda g: g["commence"], reverse=True) for p in g["plays"]]
+    json.dump(arch, open("docs/archive.json", "w"))
 
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)

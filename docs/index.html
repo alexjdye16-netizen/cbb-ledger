@@ -37,10 +37,7 @@ const RS={all:"All",pend:"Pending",won:"Won",lost:"Lost"};
 const f=(x,d=2)=>(x>0?"+":"")+x.toFixed(d),cl=x=>x>0?"w":x<0?"l":"",dec=o=>o>0?1+o/100:1+100/-o;
 let D,F={m:"all",o:"all",r:"all"};
 const ob=o=>o<=-150?"fav":o<200?"even":o<1000?"dog":"long";
-function items(){const seen=new Set(),out=[];
-D.today.forEach(g=>g.plays.forEach(p=>out.push(Object.assign({},p,{game:g.away+" @ "+g.home,date:g.date,tip:g.commence,book:g.book}))));
-D.recent.forEach(p=>out.push(Object.assign({},p)));
-return out.filter(p=>{const k=[p.game,p.m,p.side,p.line,p.odds].join("|");if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>(a.res?1:0)-(b.res?1:0)||String(b.date).localeCompare(String(a.date)))}
+function items(){const out=[];D.today.forEach(g=>g.plays.forEach(p=>out.push(Object.assign({},p,{game:g.away+" @ "+g.home,date:g.date,tip:g.commence,book:g.book}))));return out.sort((a,b)=>String(a.tip).localeCompare(String(b.tip)))}
 function setF(k,v){F[k]=v;draw()}
 function chips(k,o){return Object.keys(o).map(x=>`<button class="chip ${F[k]==x?"on":""}" onclick="setF('${k}','${x}')">${o[x]}</button>`).join("")}
 function card(p){const st=!p.res?"Pending":p.res=="W"?"Won":p.res=="L"?"Lost":"Push",pc=p.res=="W"?"w":p.res=="L"?"l":"";
@@ -57,8 +54,8 @@ function csv(){const q=x=>'"'+String(x==null?"":x).replace(/"/g,'""')+'"';
 const rows=[["date","game","book","market","side","line","odds","units","our_prob","other_books_prob","result","actual","profit_units"]].concat(cur().map(p=>[p.date,p.game,p.book,p.m,p.side,p.line,p.odds,p.u,p.p,p.ref_p,p.res||"pending",p.act,p.pl]));
 const b=new Blob([rows.map(x=>x.map(q).join(",")).join("\n")],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="cbb-plays.csv";a.click()}
 function draw(){const L=cur();
-document.getElementById("flt").innerHTML=`<div class="bar"><button class="chip ${V=="live"?"on":""}" onclick="setV('live')">Today &amp; recent</button><button class="chip ${V=="arch"?"on":""}" onclick="setV('arch')">Archive (${A.length})</button><button class="chip" onclick="csv()">Download CSV</button></div><div class="bar"><span class="lbl">Market</span>${chips("m",Object.assign({all:"All"},ML))}</div><div class="bar"><span class="lbl">Odds</span>${chips("o",OB)}</div><div class="bar"><span class="lbl">Result</span>${chips("r",RS)}</div>`;
-let h;if(!L.length)h=`<div class="card sub">${V=="arch"&&!A.length?"The archive fills in after the next daily run and then keeps every play.":"Nothing matches these filters yet."}</div>`;
+document.getElementById("flt").innerHTML=`<div class="bar"><button class="chip ${V=="live"?"on":""}" onclick="setV('live')">Today (${items().length})</button><button class="chip ${V=="arch"?"on":""}" onclick="setV('arch')">Archive (${A.length})</button><button class="chip" onclick="csv()">Download CSV</button></div><div class="bar"><span class="lbl">Market</span>${chips("m",Object.assign({all:"All"},ML))}</div><div class="bar"><span class="lbl">Odds</span>${chips("o",OB)}</div><div class="bar"><span class="lbl">Result</span>${chips("r",RS)}</div>`;
+let h;if(!L.length)h=`<div class="card sub">${V=="arch"&&!A.length?"The archive fills in after the next daily run and then keeps every play.":(V=="live"&&!items().length?"No plays posted yet today. The daily run posts them around 10am ET.":"Nothing matches these filters yet.")}</div>`;
 else if(V=="arch"){const by={};L.forEach(p=>(by[p.date]=by[p.date]||[]).push(p));
 h=Object.keys(by).sort().reverse().map(d=>{const a=by[d],s=a.filter(p=>p.res),w=s.filter(p=>p.res=="W").length,l=s.filter(p=>p.res=="L").length,u=s.reduce((x,p)=>x+p.pl,0);
 return`<h2 style="display:flex;justify-content:space-between"><span>${esc(d)}</span><span class="${cl(u)}">${s.length?w+"-"+l+" · "+f(u)+"u":"pending"}</span></h2>`+a.map(card).join("")}).join("")}

@@ -1,4 +1,4 @@
-import os, json, datetime as dt, urllib.request, urllib.parse
+import os, json, difflib, datetime as dt, urllib.request, urllib.parse
 from statistics import median
 from zoneinfo import ZoneInfo
 import model as M
@@ -23,6 +23,10 @@ def espn(date):
     u = f"https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={date}&groups=50&limit=400"
     with urllib.request.urlopen(u, timeout=60) as r: return json.load(r)["events"]
 
+def sim(a, b):
+    a, b = norm(a), norm(b)
+    return 1.0 if same(a, b) else difflib.SequenceMatcher(None, a, b).ratio()
+
 def grade(h, now):
     cache = {}
     for g in h["games"].values():
@@ -32,19 +36,25 @@ def grade(h, now):
         if d not in cache:
             try: cache[d] = espn(d)
             except Exception as e: print("espn fail", d, e); cache[d] = []
+        best = None
         for e in cache[d]:
             c = e["competitions"][0]
             if not c["status"]["type"].get("completed"): continue
             t = {x["homeAway"]: x for x in c["competitors"]}
-            if not (same(norm(t["home"]["team"]["displayName"]), norm(g["home"])) and
-                    same(norm(t["away"]["team"]["displayName"]), norm(g["away"]))): continue
+            s1, s2 = sim(t["home"]["team"]["displayName"], g["home"]), sim(t["away"]["team"]["displayName"], g["away"])
+            if min(s1, s2) < .65: continue
             try:
-                f = {"a": int(t["away"]["score"]), "h": int(t["home"]["score"]),
-                     "a1": int(t["away"]["linescores"][0]["value"]), "h1": int(t["home"]["linescores"][0]["value"])}
-            except Exception: continue
-            g["final"] = f
-            for p in g["plays"]: M.settle(p, f)
-            break
+                if abs(dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00")) - tip) > dt.timedelta(hours=6): continue
+            except Exception: pass
+            if best is None or s1 + s2 > best[0]: best = (s1 + s2, t)
+        if not best: print("no score match:", g["away"], "@", g["home"]); continue
+        t = best[1]
+        try:
+            f = {"a": int(t["away"]["score"]), "h": int(t["home"]["score"]),
+                 "a1": int(t["away"]["linescores"][0]["value"]), "h1": int(t["home"]["linescores"][0]["value"])}
+        except Exception: print("no half scores:", g["away"], "@", g["home"]); continue
+        g["final"] = f
+        for p in g["plays"]: M.settle(p, f)
 
 def parse(ev):
     L = {}
@@ -136,7 +146,7 @@ def main(now=None):
     cal = M.calib(list(h["games"].values())); bank = M.bank_of(list(h["games"].values()))
     fmt = "%Y-%m-%dT%H:%M:%SZ"
     evs = get(API + "/events", commenceTimeFrom=now.strftime(fmt), commenceTimeTo=(now + dt.timedelta(hours=20)).strftime(fmt))
-    pool = []
+    pool, new_ids = [], []
     for e in evs:
         if e["id"] in h["games"]: continue
         try:
@@ -149,16 +159,21 @@ def main(now=None):
         h["games"][e["id"]] = {"id": e["id"], "commence": e["commence_time"], "away": e["away_team"], "home": e["home_team"],
                                "date": dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")).astimezone(ET).strftime("%Y-%m-%d"),
                                "book": r["book"], "proj": r["proj"], "plays": [], "final": None}
-        pool += [(e["id"], c) for c in r["cands"]]
-    tot, per = 0.0, {}
+        pool += [(e["id"], c) for c in r["cands"]]; new_ids.append(e["id"])
+    tot, per, mk, new_u, newg = {}, {}, {}, 0.0, len(new_ids)
+    for g in h["games"].values():
+        for p in g["plays"]:
+            tot[g["date"]] = tot.get(g["date"], 0) + p["u"]; mk[(g["date"], p["m"])] = mk.get((g["date"], p["m"]), 0) + 1
     for gid, c in sorted(pool, key=lambda x: -x[1]["ev"]):
+        g = h["games"][gid]; d = g["date"]
         u = M.units(c["ev"], c["d"], bank)
-        if not u or tot + u > M.DAILY_CAP or per.get(gid, 0) >= M.PER_GAME: continue
         if c.get("solo"): u = min(u, 0.5)
-        c = {k: v for k, v in c.items() if k != "d"}; c["u"] = u
-        h["games"][gid]["plays"].append(c); tot += u; per[gid] = per.get(gid, 0) + 1
+        if not u or tot.get(d, 0) + u > M.DAILY_CAP or per.get(gid, 0) >= M.PER_GAME or mk.get((d, c["m"]), 0) >= M.PER_MARKET_DAY: continue
+        c = {k: v for k, v in c.items() if k != "d"}; c["u"] = u; c["v"] = M.VERSION
+        g["plays"].append(c); tot[d] = tot.get(d, 0) + u; mk[(d, c["m"])] = mk.get((d, c["m"]), 0) + 1
+        per[gid] = per.get(gid, 0) + 1; new_u += u
     json.dump(h, open(HIST, "w"), indent=1)
     build(h, now)
-    print(f"events {len(evs)}, priced {len([1 for g in h['games'].values() if g['date']])}, plays {sum(per.values())}, units {tot}")
+    print(f"events {len(evs)}, new games priced {newg}, new plays {sum(per.values())}, new units {new_u}")
 
 if __name__ == "__main__": main()

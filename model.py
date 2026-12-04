@@ -1,6 +1,6 @@
 from statistics import NormalDist
 N = NormalDist()
-MIN_EV, UNIT, START, DAILY_CAP, PER_GAME = 0.05, 2.5, 100.0, 8.0, 4
+MIN_EV, UNIT, START, DAILY_CAP, PER_GAME, PER_MARKET_DAY, VERSION = 0.05, 2.5, 100.0, 5.0, 4, 3, 2
 MIN_ODDS = -250
 def min_ev(o): return 0.05 if o <= 300 else (0.10 if o <= 1000 else 0.15)
 SD0 = {"total": 13.0, "h1total": 8.8, "ttA": 9.2, "ttH": 9.2, "h1ttA": 6.5, "h1ttH": 6.5}
@@ -41,8 +41,8 @@ def calib(games):
     for m, x in r.items():
         n = len(x); b = sum(x) / n if n else 0.0
         s = (sum((v - b) ** 2 for v in x) / (n - 1)) ** .5 if n > 1 else SD0[m]
-        w = n / (n + 30)
-        out[m] = {"n": n, "bias": b, "sd_res": s, "mu_shift": b * w, "sd": SD0[m] * (1 - w) + s * w}
+        w = n / (n + 40); wm = n / (n + 100) if n >= 40 else 0.0   # no bias correction until 40+ games
+        out[m] = {"n": n, "bias": b, "sd_res": s, "mu_shift": b * wm, "sd": SD0[m] * (1 - w) + s * w}
     return out
 
 def bank_of(games):

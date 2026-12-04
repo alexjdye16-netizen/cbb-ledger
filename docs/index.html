@@ -1,35 +1,67 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBB Alt-Line Ledger</title>
+<meta name="theme-color" content="#c2410c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏀</text></svg>">
 <style>
-:root{--bg:#f3efe4;--card:#fbf8f0;--tx:#1d1b16;--mu:#7a7566;--bd:#d8d1bc;--ac:#9a3412;--w:#166534;--l:#9f1239}
-@media(prefers-color-scheme:dark){:root{--bg:#15130f;--card:#1e1b15;--tx:#efe9d8;--mu:#a29b86;--bd:#38342a;--ac:#fb923c;--w:#4ade80;--l:#fb7185}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 Georgia,serif}
-main{max-width:860px;margin:0 auto;padding:18px 14px 40px}
-h1{font-size:26px;margin:0}h2{font:600 13px/1 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin:26px 0 8px}
-.sub,.k{color:var(--mu);font-size:13px}.n{font:600 30px/1.1 ui-monospace,monospace}
-.row{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0}
-.t{overflow-x:auto;border-top:2px solid var(--tx)}table{border-collapse:collapse;width:100%;font:13px ui-monospace,monospace}
-th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}th{color:var(--mu);font-weight:500}
-.w{color:var(--w)}.l{color:var(--l)}svg{width:100%;height:90px}
+:root{--bg:#f5f3ee;--card:#fff;--tx:#1c1917;--mu:#78716c;--bd:#e7e2d9;--ac:#c2410c;--acs:#fff1e8;--w:#15803d;--ws:#e3f5e8;--l:#be123c;--ls:#fde7ec}
+@media(prefers-color-scheme:dark){:root{--bg:#121110;--card:#1c1a18;--tx:#f2eee6;--mu:#a09a8e;--bd:#2f2c28;--ac:#fb923c;--acs:#2d1c10;--w:#4ade80;--ws:#12281a;--l:#fb7185;--ls:#2e141b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:880px;margin:0 auto;padding:20px 14px 48px}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}h1{font-size:24px;margin:0;letter-spacing:-.02em}
+.sub,.k{color:var(--mu);font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.tile,.card,.p{background:var(--card);border:1px solid var(--bd);border-radius:14px}
+.tile{padding:12px 14px}.n{font-size:26px;font-weight:700;letter-spacing:-.02em}
+.card{padding:12px 14px;margin-top:10px}svg{width:100%;height:110px;display:block}
+h2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);margin:28px 0 8px;font-weight:600}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.lbl{font-size:12px;color:var(--mu);width:56px;align-self:center}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.p{padding:12px 14px;margin-top:8px}.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mk{font-size:12px;font-weight:600;color:var(--ac);background:var(--acs);padding:2px 9px;border-radius:999px}
+.pill{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--bd);color:var(--mu)}.pill.w{background:var(--ws);color:var(--w)}.pill.l{background:var(--ls);color:var(--l)}
+.pick{font-size:20px;font-weight:700;margin:6px 0 2px;letter-spacing:-.01em}.pick span{color:var(--ac);margin-left:6px}
+.w{color:var(--w)}.l{color:var(--l)}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:7px 8px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}th{color:var(--mu);font-weight:500}
+.foot{margin-top:26px;color:var(--mu);font-size:12px}
 </style></head><body><main>
-<h1>CBB Alt-Line Ledger</h1><div class="sub" id="up">Loading…</div><div id="app"></div>
+<header><h1>🏀 CBB Alt-Line Ledger</h1></header><div class="sub" id="up">Loading…</div><div id="app"></div>
 <script>
 window.onerror=(m,u,l)=>{document.getElementById("up").textContent="Script error: "+m+" (line "+l+")"};
 document.getElementById("up").textContent="Script running, fetching data...";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const ML={total:"Game total",h1total:"1H total",ttA:"Away TT",ttH:"Home TT",h1ttA:"1H away TT",h1ttH:"1H home TT"};
-const f=(x,d=2)=>(x>0?"+":"")+x.toFixed(d),cl=x=>x>0?"w":x<0?"l":"";
-fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{
-document.getElementById("up").textContent="Updated "+new Date(d.updated).toLocaleString()+" · $2.50 units · pregame only";
+const ML={total:"Game total",h1total:"1H total",ttA:"Away team total",ttH:"Home team total",h1ttA:"1H away team total",h1ttH:"1H home team total"};
+const OB={all:"All odds",fav:"Favorites",even:"Near even",dog:"Underdogs",long:"Longshots"};
+const RS={all:"All",pend:"Pending",won:"Won",lost:"Lost"};
+const f=(x,d=2)=>(x>0?"+":"")+x.toFixed(d),cl=x=>x>0?"w":x<0?"l":"",dec=o=>o>0?1+o/100:1+100/-o;
+let D,F={m:"all",o:"all",r:"all"};
+const ob=o=>o<=-150?"fav":o<200?"even":o<1000?"dog":"long";
+function items(){const seen=new Set(),out=[];
+D.today.forEach(g=>g.plays.forEach(p=>out.push(Object.assign({},p,{game:g.away+" @ "+g.home,date:g.date,tip:g.commence,book:g.book}))));
+D.recent.forEach(p=>out.push(Object.assign({},p)));
+return out.filter(p=>{const k=[p.game,p.m,p.side,p.line,p.odds].join("|");if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>(a.res?1:0)-(b.res?1:0)||String(b.date).localeCompare(String(a.date)))}
+function setF(k,v){F[k]=v;draw()}
+function chips(k,o){return Object.keys(o).map(x=>`<button class="chip ${F[k]==x?"on":""}" onclick="setF('${k}','${x}')">${o[x]}</button>`).join("")}
+function card(p){const st=!p.res?"Pending":p.res=="W"?"Won":p.res=="L"?"Lost":"Push",pc=p.res=="W"?"w":p.res=="L"?"l":"";
+const imp=Math.round(100/dec(p.odds)),tip=p.tip?" · "+new Date(p.tip).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):"";
+return`<div class="p"><div class="top"><span class="mk">${ML[p.m]}</span><span class="pill ${pc}">${st}${p.res?" "+f(p.pl)+"u":""}</span></div>
+<div class="pick">${p.side=="O"?"Over":"Under"} ${p.line}<span>${p.odds>0?"+":""}${p.odds}</span></div>
+<div class="sub">${esc(p.game)} · ${esc(p.date||"")}${tip}${p.book?" · "+esc(p.book):""}</div>
+<div class="sub" style="margin-top:4px">${p.u}u ($${(p.u*D.unit).toFixed(2)})${p.p!=null?` · We say ${(p.p*100).toFixed(0)}% · Book implies ${imp}% · Other books ${p.ref_p==null?"n/a":(p.ref_p*100).toFixed(0)+"%"}`:""}${p.act!=null?` · Actual ${p.act}`:""}</div></div>`}
+function draw(){const L=items().filter(p=>(F.m=="all"||p.m==F.m)&&(F.o=="all"||ob(p.odds)==F.o)&&(F.r=="all"||(F.r=="pend"?!p.res:F.r=="won"?p.res=="W":p.res=="L")));
+document.getElementById("flt").innerHTML=`<div class="bar"><span class="lbl">Market</span>${chips("m",Object.assign({all:"All"},ML))}</div><div class="bar"><span class="lbl">Odds</span>${chips("o",OB)}</div><div class="bar"><span class="lbl">Result</span>${chips("r",RS)}</div>`;
+document.getElementById("list").innerHTML=L.length?L.map(card).join(""):`<div class="card sub">Nothing matches these filters yet.</div>`}
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;
+document.getElementById("up").textContent="Updated "+new Date(d.updated).toLocaleString()+" · $"+d.unit.toFixed(2)+" units · pregame only";
 let W=0,L=0,P=0,pl=0,st=0;Object.values(d.record).forEach(r=>{W+=r.W;L+=r.L;P+=r.P;pl+=r.pl;st+=r.st});
-const eq=d.equity.length?d.equity:[100],mn=Math.min(...eq,100),mx=Math.max(...eq,100),pts=eq.map((v,i)=>`${eq.length>1?i/(eq.length-1)*600:0},${86-(v-mn)/((mx-mn)||1)*80}`).join(" ");
-let h=`<div class="row"><div><div class="k">Bankroll</div><div class="n ${cl(d.bankroll-100)}">$${d.bankroll.toFixed(2)}</div></div><div><div class="k">Record</div><div class="n">${W}-${L}${P?"-"+P:""}</div></div><div><div class="k">Units</div><div class="n ${cl(pl)}">${f(pl)}</div></div><div><div class="k">ROI</div><div class="n">${st?(pl/st*100).toFixed(1)+"%":"–"}</div></div></div><svg viewBox="0 0 600 90" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--ac)" stroke-width="2"/></svg>`;
-h+=`<h2>Today’s plays</h2>`+(d.today.length?d.today.map(g=>`<div style="margin:12px 0 4px"><b>${esc(g.away)} @ ${esc(g.home)}</b> <span class="k">${esc(g.book)} · ${new Date(g.commence).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"})}</span></div><div class="t"><table><tr><th>Market</th><th>Play</th><th>Odds</th><th>Size</th><th>Model</th><th>Mkt</th><th>EV</th><th>Result</th></tr>${g.plays.map(p=>`<tr><td>${ML[p.m]}</td><td>${p.side=="O"?"Over":"Under"} ${p.line}</td><td>${p.odds>0?"+":""}${p.odds}</td><td>${p.u}u</td><td>${(p.p*100).toFixed(0)}%</td><td>${p.ref_p==null?"–":(p.ref_p*100).toFixed(0)+"%"}</td><td>${(p.ev*100).toFixed(0)}%</td><td>${p.res?`<span class="${cl(p.pl)}">${p.res} ${f(p.pl)}u</span>`:"pending"}</td></tr>`).join("")}</table></div>`).join(""):`<div class="sub">No qualifying plays yet today.</div>`);
-h+=`<h2>By market</h2><div class="t"><table><tr><th>Market</th><th>W-L-P</th><th>Units</th><th>ROI</th></tr>${Object.entries(d.record).map(([m,r])=>`<tr><td>${ML[m]}</td><td>${r.W}-${r.L}-${r.P}</td><td class="${cl(r.pl)}">${f(r.pl)}</td><td>${r.st?(r.pl/r.st*100).toFixed(0)+"%":"–"}</td></tr>`).join("")||"<tr><td>No graded plays yet</td></tr>"}</table></div>`;
-h+=`<h2>Self-calibration</h2><div class="t"><table><tr><th>Market</th><th>Games</th><th>Bias</th><th>Resid SD</th><th>SD used</th></tr>${Object.entries(d.calibration).map(([m,c])=>`<tr><td>${ML[m]}</td><td>${c.n}</td><td>${c.n?f(c.bias,1):"–"}</td><td>${c.n>1?c.sd_res.toFixed(1):"–"}</td><td>${c.sd.toFixed(1)}</td></tr>`).join("")}</table></div>`;
-h+=`<h2>Recent results</h2><div class="t"><table>${d.recent.map(p=>`<tr><td>${esc(p.date)}</td><td>${esc(p.game)}</td><td>${ML[p.m]}</td><td>${p.side=="O"?"O":"U"} ${p.line}</td><td>${p.odds>0?"+":""}${p.odds}</td><td class="${cl(p.pl)}">${p.res} ${f(p.pl)}u</td></tr>`).join("")||"<tr><td>Nothing graded yet</td></tr>"}</table></div>`;
-if(d.ungraded)h+=`<div class="sub" style="margin-top:14px">${d.ungraded} older game(s) could not be matched to a final score and are still ungraded.</div>`;
-h+=`<div class="sub" style="margin-top:22px">Method: consensus main and alt lines from reference books set the projection, then every rung at the target book is priced on a normal curve. A play needs 5% model EV and no negative EV against the other books’ no-vig price. Quarter Kelly, 0.5–2u, capped per game and per day. Past results do not guarantee future profit.</div>`;
-document.getElementById("app").innerHTML=h}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
+const eq=[100].concat(d.equity),mn=Math.min(...eq),mx=Math.max(...eq),X=i=>i/(eq.length-1||1)*600,Y=v=>100-(v-mn)/((mx-mn)||1)*84-8,pts=eq.map((v,i)=>`${X(i)},${Y(v)}`).join(" ");
+let h=`<div class="tiles"><div class="tile"><div class="k">Bankroll</div><div class="n ${cl(d.bankroll-100)}">$${d.bankroll.toFixed(2)}</div></div><div class="tile"><div class="k">Record</div><div class="n">${W}-${L}${P?"-"+P:""}</div></div><div class="tile"><div class="k">Units</div><div class="n ${cl(pl)}">${f(pl)}</div></div><div class="tile"><div class="k">ROI</div><div class="n ${cl(pl)}">${st?(pl/st*100).toFixed(1)+"%":"–"}</div></div></div>
+<div class="card"><svg viewBox="0 0 600 100" preserveAspectRatio="none"><line x1="0" x2="600" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--bd)" stroke-dasharray="4"/><polygon points="0,100 ${pts} 600,100" fill="var(--acs)"/><polyline points="${pts}" fill="none" stroke="var(--ac)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><div class="k">Bankroll over graded plays · low $${mn.toFixed(2)} · high $${mx.toFixed(2)}</div></div>
+<h2>Plays</h2><div id="flt"></div><div id="list"></div>
+<h2>By market</h2><div class="card t"><table><tr><th>Market</th><th>W-L-P</th><th>Units</th><th>ROI</th></tr>${Object.entries(d.record).map(([m,r])=>`<tr><td>${ML[m]}</td><td>${r.W}-${r.L}-${r.P}</td><td class="${cl(r.pl)}">${f(r.pl)}</td><td>${r.st?(r.pl/r.st*100).toFixed(0)+"%":"–"}</td></tr>`).join("")||"<tr><td>No graded plays yet</td></tr>"}</table></div>
+<h2>Model calibration</h2><div class="card t"><table><tr><th>Market</th><th>Games</th><th>Bias (actual − model)</th><th>Spread measured</th><th>Spread used</th></tr>${Object.entries(d.calibration).map(([m,c])=>`<tr><td>${ML[m]}</td><td>${c.n}</td><td>${c.n?f(c.bias,1):"–"}</td><td>${c.n>1?c.sd_res.toFixed(1):"–"}</td><td>${c.sd.toFixed(1)}</td></tr>`).join("")}</table></div>`;
+if(d.ungraded)h+=`<div class="sub" style="margin-top:12px">${d.ungraded} older game(s) could not be matched to a final score and are still ungraded.</div>`;
+h+=`<div class="foot">Method: other books’ lines set each game’s projection, then every rung is priced on a normal curve. A play needs enough model edge for its odds range and no negative edge against the other books. Quarter Kelly, 0.5–2u, capped per game and per day. Past results do not guarantee future profit.</div>`;
+document.getElementById("app").innerHTML=h;draw()}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
 </script></main></body></html>

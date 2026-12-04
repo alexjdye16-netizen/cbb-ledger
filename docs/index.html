@@ -25,6 +25,7 @@ h2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);m
 .w{color:var(--w)}.l{color:var(--l)}
 .t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:7px 8px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}th{color:var(--mu);font-weight:500}
 .foot{margin-top:26px;color:var(--mu);font-size:12px}
+.ch{height:auto;touch-action:pan-y;cursor:crosshair}.tip{position:absolute;top:0;pointer-events:none;background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:6px 10px;font-size:12px;display:none;box-shadow:0 2px 10px rgba(0,0,0,.18);white-space:nowrap;transform:translateX(-50%)}
 </style></head><body><main>
 <header><h1>🏀 CBB Alt-Line Ledger</h1></header><div class="sub" id="up">Loading…</div><div id="app"></div>
 <script>
@@ -38,6 +39,22 @@ const f=(x,d=2)=>(x>0?"+":"")+x.toFixed(d),cl=x=>x>0?"w":x<0?"l":"",dec=o=>o>0?1
 let D,F={m:"all",o:"all",r:"all"};
 const ob=o=>o<=-150?"fav":o<200?"even":o<1000?"dog":"long";
 function items(){const out=[];D.today.forEach(g=>g.plays.forEach(p=>out.push(Object.assign({},p,{game:g.away+" @ "+g.home,date:g.date,tip:g.commence,book:g.book}))));return out.sort((a,b)=>String(a.tip).localeCompare(String(b.tip)))}
+let S=[],LO=0,HI=1;
+const X=i=>S.length>1?46+i/(S.length-1)*528:310,Y=v=>12+(1-(v-LO)/(HI-LO))*116,fd=d=>new Date(d+"T12:00:00").toLocaleDateString([],{month:"short",day:"numeric"});
+function series(){const by={};A.forEach(p=>{if(!p.res)return;const o=by[p.date]=by[p.date]||{W:0,L:0,P:0,u:0};o[p.res]++;o.u+=p.pl});
+const ds=Object.keys(by).sort(),s=[{label:"Start",br:100,txt:"Starting bankroll"}];let c=0;
+ds.forEach(d=>{c+=by[d].u;s.push({label:fd(d),br:100+c*D.unit,txt:by[d].W+"-"+by[d].L+(by[d].P?"-"+by[d].P:"")+" · "+f(by[d].u)+"u that day"})});
+if(!ds.length)D.equity.forEach((v,i)=>s.push({label:"Play "+(i+1),br:v,txt:""}));return s}
+function chart(){S=series();const v=S.map(x=>x.br),mn=Math.min(...v,100),mx=Math.max(...v,100),pad=(mx-mn)*.18||1;LO=mn-pad;HI=mx+pad;
+const pts=S.map((x,i)=>X(i)+","+Y(x.br)).join(" "),r=S.length>40?2.5:4,tx=(x,y,a,t)=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="11" fill="var(--mu)">${t}</text>`;
+document.getElementById("cht").innerHTML=`<svg id="ch" class="ch" viewBox="0 0 600 160" onpointermove="hov(event)" onpointerdown="hov(event)" onpointerleave="hov()"><line x1="46" x2="574" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--bd)" stroke-dasharray="4"/><polygon points="${X(0)},140 ${pts} ${X(S.length-1)},140" fill="var(--acs)"/><polyline points="${pts}" fill="none" stroke="var(--ac)" stroke-width="2.5" stroke-linejoin="round"/>${S.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.br)}" r="${r}" fill="var(--card)" stroke="var(--ac)" stroke-width="2"/>`).join("")}<line id="hl" x1="0" x2="0" y1="12" y2="140" stroke="var(--mu)" style="display:none"/><circle id="hc" r="6" fill="var(--ac)" style="display:none"/>${mx>mn?tx(4,Y(mx)+4,"start","$"+mx.toFixed(0))+tx(4,Y(mn)+4,"start","$"+mn.toFixed(0)):""}${tx(46,156,"start",esc(S[0].label))}${S.length>1?tx(574,156,"end",esc(S[S.length-1].label)):""}</svg>`;
+document.getElementById("chn").textContent="Hover or tap a point to see that day. Bankroll after each day’s graded plays."}
+function hov(e){const t=document.getElementById("tip"),hl=document.getElementById("hl"),hc=document.getElementById("hc");
+if(!e||!S.length){t.style.display="none";hl.style.display="none";hc.style.display="none";return}
+const r=document.getElementById("ch").getBoundingClientRect(),x=(e.clientX-r.left)/r.width*600;let b=0;
+S.forEach((q,i)=>{if(Math.abs(X(i)-x)<Math.abs(X(b)-x))b=i});const q=S[b];
+hl.setAttribute("x1",X(b));hl.setAttribute("x2",X(b));hc.setAttribute("cx",X(b));hc.setAttribute("cy",Y(q.br));hl.style.display="";hc.style.display="";
+t.innerHTML="<b>"+esc(q.label)+"</b><br>$"+q.br.toFixed(2)+(q.txt?"<br>"+esc(q.txt):"");t.style.display="block";t.style.left=Math.min(88,Math.max(12,X(b)/600*100))+"%"}
 function setF(k,v){F[k]=v;draw()}
 function chips(k,o){return Object.keys(o).map(x=>`<button class="chip ${F[k]==x?"on":""}" onclick="setF('${k}','${x}')">${o[x]}</button>`).join("")}
 function card(p){const st=!p.res?"Pending":p.res=="W"?"Won":p.res=="L"?"Lost":"Push",pc=p.res=="W"?"w":p.res=="L"?"l":"";
@@ -64,13 +81,12 @@ document.getElementById("list").innerHTML=h}
 Promise.all([fetch("data.json?"+Date.now()).then(r=>r.json()),fetch("archive.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,ar])=>{D=d;A=ar;
 document.getElementById("up").textContent="Updated "+new Date(d.updated).toLocaleString()+" · $"+d.unit.toFixed(2)+" units · pregame only";
 let W=0,L=0,P=0,pl=0,st=0;Object.values(d.record).forEach(r=>{W+=r.W;L+=r.L;P+=r.P;pl+=r.pl;st+=r.st});
-const eq=[100].concat(d.equity),mn=Math.min(...eq),mx=Math.max(...eq),X=i=>i/(eq.length-1||1)*600,Y=v=>100-(v-mn)/((mx-mn)||1)*84-8,pts=eq.map((v,i)=>`${X(i)},${Y(v)}`).join(" ");
 let h=`<div class="tiles"><div class="tile"><div class="k">Bankroll</div><div class="n ${cl(d.bankroll-100)}">$${d.bankroll.toFixed(2)}</div></div><div class="tile"><div class="k">Record</div><div class="n">${W}-${L}${P?"-"+P:""}</div></div><div class="tile"><div class="k">Units</div><div class="n ${cl(pl)}">${f(pl)}</div></div><div class="tile"><div class="k">ROI</div><div class="n ${cl(pl)}">${st?(pl/st*100).toFixed(1)+"%":"–"}</div></div></div>
-<div class="card"><svg viewBox="0 0 600 100" preserveAspectRatio="none"><line x1="0" x2="600" y1="${Y(100)}" y2="${Y(100)}" stroke="var(--bd)" stroke-dasharray="4"/><polygon points="0,100 ${pts} 600,100" fill="var(--acs)"/><polyline points="${pts}" fill="none" stroke="var(--ac)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><div class="k">Bankroll over graded plays · low $${mn.toFixed(2)} · high $${mx.toFixed(2)}</div></div>
+<div class="card"><div style="position:relative"><div id="cht"></div><div id="tip" class="tip"></div></div><div class="k" id="chn"></div></div>
 <h2>Plays</h2><div id="flt"></div><div id="list"></div>
 <h2>By market</h2><div class="card t"><table><tr><th>Market</th><th>W-L-P</th><th>Units</th><th>ROI</th></tr>${Object.entries(d.record).map(([m,r])=>`<tr><td>${ML[m]}</td><td>${r.W}-${r.L}-${r.P}</td><td class="${cl(r.pl)}">${f(r.pl)}</td><td>${r.st?(r.pl/r.st*100).toFixed(0)+"%":"–"}</td></tr>`).join("")||"<tr><td>No graded plays yet</td></tr>"}</table></div>
 <h2>Model calibration</h2><div class="card t"><table><tr><th>Market</th><th>Games</th><th>Bias (actual − model)</th><th>Spread measured</th><th>Spread used</th></tr>${Object.entries(d.calibration).map(([m,c])=>`<tr><td>${ML[m]}</td><td>${c.n}</td><td>${c.n?f(c.bias,1):"–"}</td><td>${c.n>1?c.sd_res.toFixed(1):"–"}</td><td>${c.sd.toFixed(1)}</td></tr>`).join("")}</table></div>`;
 if(d.ungraded)h+=`<div class="sub" style="margin-top:12px">${d.ungraded} older game(s) could not be matched to a final score and are still ungraded.</div>`;
 h+=`<div class="foot">Method: other books’ lines set each game’s projection, then every rung is priced on a normal curve. A play needs enough model edge for its odds range and no negative edge against the other books. Quarter Kelly, 0.5–2u, capped per game and per day. Past results do not guarantee future profit.</div>`;
-document.getElementById("app").innerHTML=h;draw()}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
+document.getElementById("app").innerHTML=h;draw();chart()}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
 </script></main></body></html>

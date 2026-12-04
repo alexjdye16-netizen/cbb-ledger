@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:36:40.181233+00:00",
+ "updated": "2026-12-04T15:56:04.507711+00:00",
  "bankroll": 103.94,
  "unit": 2.5,
  "record": {
@@ -18,46 +18,46 @@
  ],
  "calibration": {
   "total": {
-   "n": 3,
-   "bias": 4.780000000000001,
-   "sd_res": 7.893750692794904,
-   "mu_shift": 0.4345454545454547,
-   "sd": 12.53579551752681
+   "n": 11,
+   "bias": 0.38272727272727347,
+   "sd_res": 13.751637786757685,
+   "mu_shift": 0.1026829268292685,
+   "sd": 13.201658918398403
   },
   "h1total": {
-   "n": 1,
-   "bias": -11.540000000000006,
-   "sd_res": 8.8,
-   "mu_shift": -0.37225806451612925,
-   "sd": 8.8
+   "n": 8,
+   "bias": -1.7950000000000017,
+   "sd_res": 6.124953644139453,
+   "mu_shift": -0.3778947368421056,
+   "sd": 8.236832346134623
   },
   "ttA": {
-   "n": 2,
-   "bias": 4.299999999999997,
-   "sd_res": 0.15556349186103965,
-   "mu_shift": 0.2687499999999998,
-   "sd": 8.634722718241315
+   "n": 10,
+   "bias": 2.6989999999999994,
+   "sd_res": 8.051214470155696,
+   "mu_shift": 0.6747499999999998,
+   "sd": 8.912803617538923
   },
   "ttH": {
-   "n": 2,
-   "bias": -3.8999999999999986,
-   "sd_res": 1.979898987322331,
-   "mu_shift": -0.2437499999999999,
-   "sd": 8.748743686707646
+   "n": 10,
+   "bias": -3.791999999999999,
+   "sd_res": 8.215786700682479,
+   "mu_shift": -0.9479999999999997,
+   "sd": 8.95394667517062
   },
   "h1ttA": {
-   "n": 1,
-   "bias": -2.3500000000000014,
-   "sd_res": 6.5,
-   "mu_shift": -0.07580645161290327,
-   "sd": 6.500000000000001
+   "n": 8,
+   "bias": 1.55375,
+   "sd_res": 8.100234454278821,
+   "mu_shift": 0.32710526315789473,
+   "sd": 6.8368914640586995
   },
   "h1ttH": {
-   "n": 1,
-   "bias": -9.439999999999998,
-   "sd_res": 6.5,
-   "mu_shift": -0.304516129032258,
-   "sd": 6.500000000000001
+   "n": 8,
+   "bias": -3.2200000000000006,
+   "sd_res": 7.226295237335854,
+   "mu_shift": -0.6778947368421053,
+   "sd": 6.652904260491759
   }
  },
  "recent": [
@@ -109,209 +109,351 @@
  ],
  "today": [
   {
-   "id": "eb41220c264ba40ec26945ff469374f3",
-   "commence": "2026-12-03T23:00:00Z",
-   "away": "Western Illinois Leathernecks",
-   "home": "Indiana Hoosiers",
-   "date": "2026-12-03",
+   "id": "0d7aff884b5fc337cc9638e570b4fa80",
+   "commence": "2026-12-04T23:00:00Z",
+   "away": "Tennessee St Tigers",
+   "home": "Grambling St Tigers",
+   "date": "2026-12-04",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 143.66,
+     "mu": 153.85,
      "ref": true
     },
     "ttH": {
-     "mu": 90.5,
-     "ref": true
+     "mu": 72.73,
+     "ref": false
     },
     "ttA": {
-     "mu": 52.81,
-     "ref": true
+     "mu": 80.73,
+     "ref": false
     }
    },
    "plays": [
     {
      "m": "total",
      "side": "O",
-     "line": 131.5,
-     "odds": -410,
-     "p": 0.8548,
-     "ev": 0.0632,
+     "line": 145.5,
+     "odds": -250,
+     "p": 0.7583,
+     "ev": 0.0617,
      "ref_p": null,
-     "u": 2.0,
-     "act": 145,
-     "res": "W",
-     "pl": 0.488
-    }
-   ],
-   "final": {
-    "a": 57,
-    "h": 88,
-    "a1": 24,
-    "h1": 46
-   }
-  },
-  {
-   "id": "480582e9f9baea8b1243628ffd2dc426",
-   "commence": "2026-12-04T01:00:00Z",
-   "away": "Idaho Vandals",
-   "home": "N Colorado Bears",
-   "date": "2026-12-03",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 148.84,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 74.53,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 74.65,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 34.44,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 34.35,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 69.44,
-     "ref": true
-    }
-   },
-   "plays": [
-    {
-     "m": "total",
-     "side": "U",
-     "line": 156.5,
-     "odds": -220,
-     "p": 0.7479,
-     "ev": 0.0879,
-     "ref_p": null,
-     "u": 2.0
+     "solo": false,
+     "u": 1.5
     }
    ],
    "final": null
   },
   {
-   "id": "c14dc8860e39223b7045b729d803006e",
-   "commence": "2026-12-04T01:00:00Z",
-   "away": "UT Rio Grande Valley Vaqueros",
-   "home": "Nicholls St Colonels",
-   "date": "2026-12-03",
+   "id": "602ed7870d5f48de2f5a1a8d46b4c6af",
+   "commence": "2026-12-05T00:00:00Z",
+   "away": "UConn Huskies",
+   "home": "Illinois Fighting Illini",
+   "date": "2026-12-04",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 140.66,
+     "mu": 162.85,
      "ref": true
     },
     "ttH": {
-     "mu": 69.53,
+     "mu": 83.69,
      "ref": true
     },
     "ttA": {
-     "mu": 71.46,
+     "mu": 79.6,
      "ref": true
     },
     "h1ttH": {
-     "mu": 31.78,
+     "mu": 39.26,
      "ref": true
     },
     "h1ttA": {
-     "mu": 33.44,
+     "mu": 37.11,
      "ref": true
     },
     "h1total": {
-     "mu": 65.42,
+     "mu": 76.41,
      "ref": true
     }
    },
    "plays": [
     {
-     "m": "h1total",
-     "side": "U",
-     "line": 66.5,
-     "odds": -110,
-     "p": 0.5739,
-     "ev": 0.0957,
+     "m": "ttA",
+     "side": "O",
+     "line": 78.5,
+     "odds": -120,
+     "p": 0.5788,
+     "ev": 0.0611,
      "ref_p": null,
+     "solo": false,
      "u": 1.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "64f935c7dacdb74d6f2a1129e7b5310e",
+   "commence": "2026-12-05T00:00:00Z",
+   "away": "Quinnipiac Bobcats",
+   "home": "Iona Gaels",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 133.0,
+     "ref": true
     },
+    "ttH": {
+     "mu": 68.4,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.02,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.53,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.03,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 61.89,
+     "ref": true
+    }
+   },
+   "plays": [
     {
      "m": "h1ttH",
      "side": "U",
      "line": 32.5,
-     "odds": -110,
-     "p": 0.5691,
-     "ev": 0.0864,
+     "odds": -125,
+     "p": 0.5976,
+     "ev": 0.0757,
      "ref_p": null,
+     "solo": false,
      "u": 1.0
     }
    ],
    "final": null
   },
   {
-   "id": "f45a80ef26ed18e359c290916be3cdf5",
-   "commence": "2026-12-04T03:00:00Z",
-   "away": "Cal Poly Mustangs",
-   "home": "CSU Northridge Matadors",
-   "date": "2026-12-03",
+   "id": "9b55265ef1aab154902b33d2a926ac50",
+   "commence": "2026-12-05T00:00:00Z",
+   "away": "Merrimack Warriors",
+   "home": "Siena Saints",
+   "date": "2026-12-04",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 173.5,
+     "mu": 151.18,
      "ref": true
     },
     "ttA": {
-     "mu": 84.59,
+     "mu": 73.6,
      "ref": true
     },
     "ttH": {
-     "mu": 89.41,
+     "mu": 78.03,
      "ref": true
     },
     "h1ttA": {
-     "mu": 40.28,
+     "mu": 34.43,
      "ref": true
     },
     "h1ttH": {
-     "mu": 42.5,
+     "mu": 35.97,
      "ref": true
     },
     "h1total": {
-     "mu": 82.64,
+     "mu": 70.61,
      "ref": true
     }
    },
    "plays": [
     {
-     "m": "total",
+     "m": "h1ttH",
      "side": "U",
-     "line": 181.5,
-     "odds": -230,
-     "p": 0.7574,
-     "ev": 0.0867,
+     "line": 36.5,
+     "odds": -110,
+     "p": 0.5719,
+     "ev": 0.0919,
      "ref_p": null,
-     "u": 2.0
+     "solo": false,
+     "u": 1.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
+   "commence": "2026-12-05T01:00:00Z",
+   "away": "Bradley Braves",
+   "home": "North Texas Mean Green",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 131.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 61.59,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.25,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.53,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 32.57,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 61.45,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 33.5,
+     "odds": -125,
+     "p": 0.5956,
+     "ev": 0.0721,
+     "ref_p": null,
+     "solo": false,
+     "u": 1.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "cf0ad309bff130142a1c1e7d336999e2",
+   "commence": "2026-12-05T01:30:00Z",
+   "away": "Florida A&M Rattlers",
+   "home": "Norfolk St Spartans",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 136.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.4,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.11,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.03,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.67,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 64.07,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 68.5,
+     "odds": 180,
+     "p": 0.3929,
+     "ev": 0.1001,
+     "ref_p": 0.3758,
+     "solo": false,
+     "u": 0.5
     },
     {
-     "m": "total",
-     "side": "O",
-     "line": 165.5,
-     "odds": -230,
-     "p": 0.756,
-     "ev": 0.0846,
+     "m": "h1ttH",
+     "side": "U",
+     "line": 34.5,
+     "odds": -125,
+     "p": 0.5897,
+     "ev": 0.0614,
      "ref_p": null,
-     "u": 2.0
+     "solo": false,
+     "u": 1.0
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+   "commence": "2026-12-05T03:00:00Z",
+   "away": "Hawai'i Rainbow Warriors",
+   "home": "Loyola Marymount Lions",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 144.57,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 73.79,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.89,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.41,
+     "ref": true
+    }
+   },
+   "plays": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 34.5,
+     "odds": -120,
+     "p": 0.5768,
+     "ev": 0.0575,
+     "ref_p": null,
+     "solo": false,
+     "u": 0.5
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 69.5,
+     "odds": -141,
+     "p": 0.618,
+     "ev": 0.0562,
+     "ref_p": null,
+     "solo": false,
+     "u": 1.0
     }
    ],
    "final": null
   }
  ],
- "ungraded": 0
+ "ungraded": 3
 }

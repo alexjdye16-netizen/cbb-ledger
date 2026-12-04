@@ -98,10 +98,18 @@
      "p": 0.8548,
      "ev": 0.0632,
      "ref_p": null,
-     "u": 2.0
+     "u": 2.0,
+     "act": 145,
+     "res": "W",
+     "pl": 0.488
     }
    ],
-   "final": null
+   "final": {
+    "a": 57,
+    "h": 88,
+    "a1": 24,
+    "h1": 46
+   }
   },
   "666c5f86d3a66590f5bfd9a9c81bb436": {
    "id": "666c5f86d3a66590f5bfd9a9c81bb436",
@@ -117,7 +125,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 78,
+    "h": 73,
+    "a1": 37,
+    "h1": 35
+   }
   },
   "b9e81b09a9030c0fac9f9293d9a3077d": {
    "id": "b9e81b09a9030c0fac9f9293d9a3077d",
@@ -947,6 +960,114 @@
     "h1total": {
      "mu": 69.6,
      "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "479a978794881ed9a166807143997ea7": {
+   "id": "479a978794881ed9a166807143997ea7",
+   "commence": "2026-12-04T23:00:00Z",
+   "away": "Brown Bears",
+   "home": "Bryant Bulldogs",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 137.82,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.39,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.16,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "717863657a9295fdab358f1a1381eaef": {
+   "id": "717863657a9295fdab358f1a1381eaef",
+   "commence": "2026-12-04T23:00:00Z",
+   "away": "Columbia Lions",
+   "home": "New Haven Chargers",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 133.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.73,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 62.27,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "0d7aff884b5fc337cc9638e570b4fa80": {
+   "id": "0d7aff884b5fc337cc9638e570b4fa80",
+   "commence": "2026-12-04T23:00:00Z",
+   "away": "Tennessee St Tigers",
+   "home": "Grambling St Tigers",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 153.85,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.73,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 80.73,
+     "ref": false
+    }
+   },
+   "plays": [
+    {
+     "m": "total",
+     "side": "O",
+     "line": 145.5,
+     "odds": -250,
+     "p": 0.7583,
+     "ev": 0.0617,
+     "ref_p": null,
+     "solo": false,
+     "u": 1.5
+    }
+   ],
+   "final": null
+  },
+  "d764ede801e5af1168884ebcd2dab381": {
+   "id": "d764ede801e5af1168884ebcd2dab381",
+   "commence": "2026-12-04T23:30:00Z",
+   "away": "Mt. St. Mary's Mountaineers",
+   "home": "Niagara Purple Eagles",
+   "date": "2026-12-04",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.73,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 73.97,
+     "ref": false
     }
    },
    "plays": [],

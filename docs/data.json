@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T21:11:17.177892+00:00",
- "bankroll": 103.16,
+ "updated": "2026-12-05T15:39:52.596640+00:00",
+ "bankroll": 87.95,
  "unit": 2.5,
  "record": {
   "total": {
@@ -18,11 +18,18 @@
    "st": 1.0
   },
   "h1ttH": {
-   "W": 1,
-   "L": 0,
+   "W": 2,
+   "L": 4,
    "P": 0,
-   "pl": 0.909,
-   "st": 1.0
+   "pl": -2.6740000000000004,
+   "st": 5.5
+  },
+  "ttA": {
+   "W": 0,
+   "L": 3,
+   "P": 0,
+   "pl": -2.5,
+   "st": 2.5
   }
  },
  "equity": [
@@ -33,53 +40,189 @@
   103.71,
   105.99,
   100.99,
-  103.16
+  103.16,
+  100.66,
+  98.16,
+  95.66,
+  93.16,
+  91.91,
+  89.41,
+  90.45,
+  87.95
  ],
  "calibration": {
   "total": {
-   "n": 25,
-   "bias": 4.9848,
-   "sd_res": 14.070798994134389,
-   "mu_shift": 0.0,
-   "sd": 13.411845766974764
+   "n": 42,
+   "bias": 0.9121428571428579,
+   "sd_res": 15.245961246197547,
+   "mu_shift": 0.2697887323943664,
+   "sd": 14.150370394393866
   },
   "h1total": {
-   "n": 22,
-   "bias": 1.3354545454545446,
-   "sd_res": 8.151269680399329,
+   "n": 36,
+   "bias": 0.5044444444444444,
+   "sd_res": 7.647094852461271,
    "mu_shift": 0.0,
-   "sd": 8.569805370464278
+   "sd": 8.253887035376392
   },
   "ttA": {
-   "n": 24,
-   "bias": 2.869166666666667,
-   "sd_res": 9.486068923594662,
-   "mu_shift": 0.0,
-   "sd": 9.307275846347999
+   "n": 41,
+   "bias": 0.17951219512195155,
+   "sd_res": 9.438500397631902,
+   "mu_shift": 0.05219858156028378,
+   "sd": 9.320722423492692
   },
   "ttH": {
-   "n": 24,
-   "bias": 1.5262499999999999,
-   "sd_res": 8.445279521463583,
-   "mu_shift": 0.0,
-   "sd": 8.916979820548843
+   "n": 41,
+   "bias": 0.14756097560975517,
+   "sd_res": 8.909546223149585,
+   "mu_shift": 0.042907801418439445,
+   "sd": 9.052980187026332
   },
   "h1ttA": {
-   "n": 22,
-   "bias": 1.468181818181818,
-   "sd_res": 6.36404381503252,
+   "n": 36,
+   "bias": 0.8147222222222225,
+   "sd_res": 5.422067336943465,
    "mu_shift": 0.0,
-   "sd": 6.451757482753475
+   "sd": 5.989400317499536
   },
   "h1ttH": {
-   "n": 22,
-   "bias": 0.05863636363636295,
-   "sd_res": 7.1079374112624425,
-   "mu_shift": 0.0,
-   "sd": 6.715719726576996
+   "n": 36,
+   "bias": -0.1225000000000003,
+   "sd_res": 6.755266886976836,
+   "mu_shift": -0.0,
+   "sd": 6.620915893831133
   }
  },
  "recent": [
+  {
+   "m": "h1ttH",
+   "side": "U",
+   "line": 34.5,
+   "odds": -120,
+   "p": 0.5768,
+   "ev": 0.0575,
+   "ref_p": null,
+   "solo": false,
+   "u": 0.5,
+   "act": 26,
+   "res": "W",
+   "pl": 0.417,
+   "game": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "ttA",
+   "side": "O",
+   "line": 69.5,
+   "odds": -141,
+   "p": 0.618,
+   "ev": 0.0562,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "act": 61,
+   "res": "L",
+   "pl": -1.0,
+   "game": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "ttA",
+   "side": "O",
+   "line": 68.5,
+   "odds": 180,
+   "p": 0.3929,
+   "ev": 0.1001,
+   "ref_p": 0.3758,
+   "solo": false,
+   "u": 0.5,
+   "act": 59,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Florida A&M Rattlers @ Norfolk St Spartans",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "h1ttH",
+   "side": "U",
+   "line": 34.5,
+   "odds": -125,
+   "p": 0.5897,
+   "ev": 0.0614,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "act": 37,
+   "res": "L",
+   "pl": -1.0,
+   "game": "Florida A&M Rattlers @ Norfolk St Spartans",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "h1ttH",
+   "side": "U",
+   "line": 33.5,
+   "odds": -125,
+   "p": 0.5956,
+   "ev": 0.0721,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "act": 34,
+   "res": "L",
+   "pl": -1.0,
+   "game": "Bradley Braves @ North Texas Mean Green",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "ttA",
+   "side": "O",
+   "line": 78.5,
+   "odds": -120,
+   "p": 0.5788,
+   "ev": 0.0611,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "act": 68,
+   "res": "L",
+   "pl": -1.0,
+   "game": "UConn Huskies @ Illinois Fighting Illini",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "h1ttH",
+   "side": "U",
+   "line": 32.5,
+   "odds": -125,
+   "p": 0.5976,
+   "ev": 0.0757,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "act": 35,
+   "res": "L",
+   "pl": -1.0,
+   "game": "Quinnipiac Bobcats @ Iona Gaels",
+   "date": "2026-12-04"
+  },
+  {
+   "m": "h1ttH",
+   "side": "U",
+   "line": 36.5,
+   "odds": -110,
+   "p": 0.5719,
+   "ev": 0.0919,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "act": 38,
+   "res": "L",
+   "pl": -1.0,
+   "game": "Merrimack Warriors @ Siena Saints",
+   "date": "2026-12-04"
+  },
   {
    "m": "total",
    "side": "U",
@@ -203,23 +346,23 @@
  ],
  "today": [
   {
-   "id": "0d7aff884b5fc337cc9638e570b4fa80",
-   "commence": "2026-12-04T23:00:00Z",
-   "away": "Tennessee St Tigers",
-   "home": "Grambling St Tigers",
-   "date": "2026-12-04",
+   "id": "7fa24002bf6357a0409a54840fbf19dd",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Arizona Wildcats",
+   "home": "St. John's Red Storm",
+   "date": "2026-12-05",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 153.85,
+     "mu": 167.78,
      "ref": true
     },
-    "ttH": {
-     "mu": 72.73,
+    "ttA": {
+     "mu": 81.5,
      "ref": false
     },
-    "ttA": {
-     "mu": 80.73,
+    "ttH": {
+     "mu": 85.03,
      "ref": false
     }
    },
@@ -227,327 +370,55 @@
     {
      "m": "total",
      "side": "O",
-     "line": 145.5,
-     "odds": -250,
-     "p": 0.7583,
-     "ev": 0.0617,
+     "line": 159.5,
+     "odds": -220,
+     "p": 0.7316,
+     "ev": 0.0641,
      "ref_p": null,
      "solo": false,
-     "u": 1.5
+     "u": 1.5,
+     "v": 2
     }
    ],
    "final": null
   },
   {
-   "id": "602ed7870d5f48de2f5a1a8d46b4c6af",
-   "commence": "2026-12-05T00:00:00Z",
-   "away": "UConn Huskies",
-   "home": "Illinois Fighting Illini",
-   "date": "2026-12-04",
+   "id": "7761c18707dc6cc4962a54436157af8c",
+   "commence": "2026-12-05T17:00:00Z",
+   "away": "Louisville Cardinals",
+   "home": "Michigan Wolverines",
+   "date": "2026-12-05",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 162.85,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 83.69,
+     "mu": 164.5,
      "ref": true
     },
     "ttA": {
-     "mu": 79.6,
-     "ref": true
+     "mu": 85.5,
+     "ref": false
     },
-    "h1ttH": {
-     "mu": 39.26,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 37.11,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 76.41,
-     "ref": true
+    "ttH": {
+     "mu": 79.73,
+     "ref": false
     }
    },
    "plays": [
     {
-     "m": "ttA",
-     "side": "O",
-     "line": 78.5,
-     "odds": -120,
-     "p": 0.5788,
-     "ev": 0.0611,
-     "ref_p": null,
-     "solo": false,
-     "u": 1.0
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "64f935c7dacdb74d6f2a1129e7b5310e",
-   "commence": "2026-12-05T00:00:00Z",
-   "away": "Quinnipiac Bobcats",
-   "home": "Iona Gaels",
-   "date": "2026-12-04",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 133.0,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 68.4,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 65.02,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 31.53,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 30.03,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 61.89,
-     "ref": true
-    }
-   },
-   "plays": [
-    {
-     "m": "h1ttH",
+     "m": "total",
      "side": "U",
-     "line": 32.5,
-     "odds": -125,
-     "p": 0.5976,
-     "ev": 0.0757,
+     "line": 173.5,
+     "odds": -245,
+     "p": 0.7489,
+     "ev": 0.0546,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "9b55265ef1aab154902b33d2a926ac50",
-   "commence": "2026-12-05T00:00:00Z",
-   "away": "Merrimack Warriors",
-   "home": "Siena Saints",
-   "date": "2026-12-04",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 151.18,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 73.6,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 78.03,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 34.43,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 35.97,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 70.61,
-     "ref": true
-    }
-   },
-   "plays": [
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 36.5,
-     "odds": -110,
-     "p": 0.5719,
-     "ev": 0.0919,
-     "ref_p": null,
-     "solo": false,
-     "u": 1.0
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
-   "commence": "2026-12-05T01:00:00Z",
-   "away": "Bradley Braves",
-   "home": "North Texas Mean Green",
-   "date": "2026-12-04",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 131.5,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 61.59,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 70.25,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 28.53,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 32.57,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 61.45,
-     "ref": true
-    }
-   },
-   "plays": [
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 33.5,
-     "odds": -125,
-     "p": 0.5956,
-     "ev": 0.0721,
-     "ref_p": null,
-     "solo": false,
-     "u": 1.0
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "cf0ad309bff130142a1c1e7d336999e2",
-   "commence": "2026-12-05T01:30:00Z",
-   "away": "Florida A&M Rattlers",
-   "home": "Norfolk St Spartans",
-   "date": "2026-12-04",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 136.68,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 65.4,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 72.11,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 30.03,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 33.67,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 64.07,
-     "ref": true
-    }
-   },
-   "plays": [
-    {
-     "m": "ttA",
-     "side": "O",
-     "line": 68.5,
-     "odds": 180,
-     "p": 0.3929,
-     "ev": 0.1001,
-     "ref_p": 0.3758,
-     "solo": false,
-     "u": 0.5
-    },
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 34.5,
-     "odds": -125,
-     "p": 0.5897,
-     "ev": 0.0614,
-     "ref_p": null,
-     "solo": false,
-     "u": 1.0
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
-   "commence": "2026-12-05T03:00:00Z",
-   "away": "Hawai'i Rainbow Warriors",
-   "home": "Loyola Marymount Lions",
-   "date": "2026-12-04",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 144.57,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 71.5,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 73.79,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 32.43,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 33.89,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 66.41,
-     "ref": true
-    }
-   },
-   "plays": [
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 34.5,
-     "odds": -120,
-     "p": 0.5768,
-     "ev": 0.0575,
-     "ref_p": null,
-     "solo": false,
-     "u": 0.5
-    },
-    {
-     "m": "ttA",
-     "side": "O",
-     "line": 69.5,
-     "odds": -141,
-     "p": 0.618,
-     "ev": 0.0562,
-     "ref_p": null,
-     "solo": false,
-     "u": 1.0
+     "u": 1.5,
+     "v": 2
     }
    ],
    "final": null
   }
  ],
- "ungraded": 0
+ "ungraded": 1
 }

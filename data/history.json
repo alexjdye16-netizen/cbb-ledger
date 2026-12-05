@@ -1112,7 +1112,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 67,
+    "h": 64,
+    "a1": 41,
+    "h1": 31
+   }
   },
   "717863657a9295fdab358f1a1381eaef": {
    "id": "717863657a9295fdab358f1a1381eaef",
@@ -1136,7 +1141,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 79,
+    "h": 64,
+    "a1": 24,
+    "h1": 34
+   }
   },
   "0d7aff884b5fc337cc9638e570b4fa80": {
    "id": "0d7aff884b5fc337cc9638e570b4fa80",
@@ -1196,7 +1206,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 71,
+    "a1": 23,
+    "h1": 37
+   }
   },
   "7ffdaf144caf6d5958269a1c24a56d02": {
    "id": "7ffdaf144caf6d5958269a1c24a56d02",
@@ -1232,7 +1247,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 70,
+    "h": 59,
+    "a1": 35,
+    "h1": 26
+   }
   },
   "8ebfb5b1ec8cc4e7b30a7778870c59b9": {
    "id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
@@ -1268,7 +1288,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 46,
+    "h": 78,
+    "a1": 28,
+    "h1": 35
+   }
   },
   "9d36d4750cce93f27b6557a2e1d504e9": {
    "id": "9d36d4750cce93f27b6557a2e1d504e9",
@@ -1304,7 +1329,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 70,
+    "h": 81,
+    "a1": 31,
+    "h1": 37
+   }
   },
   "40c2f1133504f3197471f5f6b25022bc": {
    "id": "40c2f1133504f3197471f5f6b25022bc",
@@ -1340,7 +1370,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 78,
+    "a1": 39,
+    "h1": 41
+   }
   },
   "b4169104373ed0ec542ef06fa6d89feb": {
    "id": "b4169104373ed0ec542ef06fa6d89feb",
@@ -1376,7 +1411,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 46,
+    "h": 79,
+    "a1": 20,
+    "h1": 37
+   }
   },
   "602ed7870d5f48de2f5a1a8d46b4c6af": {
    "id": "602ed7870d5f48de2f5a1a8d46b4c6af",
@@ -1421,10 +1461,18 @@
      "ev": 0.0611,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     }
    ],
-   "final": null
+   "final": {
+    "a": 68,
+    "h": 90,
+    "a1": 35,
+    "h1": 49
+   }
   },
   "64f935c7dacdb74d6f2a1129e7b5310e": {
    "id": "64f935c7dacdb74d6f2a1129e7b5310e",
@@ -1469,10 +1517,18 @@
      "ev": 0.0757,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
+     "u": 1.0,
+     "act": 35,
+     "res": "L",
+     "pl": -1.0
     }
    ],
-   "final": null
+   "final": {
+    "a": 82,
+    "h": 86,
+    "a1": 31,
+    "h1": 35
+   }
   },
   "9af19762d8ba8abd4f060915e666b3c8": {
    "id": "9af19762d8ba8abd4f060915e666b3c8",
@@ -1508,7 +1564,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 57,
+    "h": 72,
+    "a1": 35,
+    "h1": 34
+   }
   },
   "1b43b5a4c1db07c2d49bdc90f9b247aa": {
    "id": "1b43b5a4c1db07c2d49bdc90f9b247aa",
@@ -1544,7 +1605,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 63,
+    "h": 54,
+    "a1": 31,
+    "h1": 23
+   }
   },
   "9b55265ef1aab154902b33d2a926ac50": {
    "id": "9b55265ef1aab154902b33d2a926ac50",
@@ -1589,10 +1655,18 @@
      "ev": 0.0919,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
+     "u": 1.0,
+     "act": 38,
+     "res": "L",
+     "pl": -1.0
     }
    ],
-   "final": null
+   "final": {
+    "a": 75,
+    "h": 78,
+    "a1": 31,
+    "h1": 38
+   }
   },
   "9f2d79c5d1c17ae854971db6bd3ca2d3": {
    "id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
@@ -1637,10 +1711,18 @@
      "ev": 0.0721,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
+     "u": 1.0,
+     "act": 34,
+     "res": "L",
+     "pl": -1.0
     }
    ],
-   "final": null
+   "final": {
+    "a": 49,
+    "h": 76,
+    "a1": 25,
+    "h1": 34
+   }
   },
   "287c466528574545ebc2b79fe5f4fbf3": {
    "id": "287c466528574545ebc2b79fe5f4fbf3",
@@ -1676,7 +1758,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 71,
+    "h": 79,
+    "a1": 36,
+    "h1": 40
+   }
   },
   "cf0ad309bff130142a1c1e7d336999e2": {
    "id": "cf0ad309bff130142a1c1e7d336999e2",
@@ -1721,7 +1808,10 @@
      "ev": 0.1001,
      "ref_p": 0.3758,
      "solo": false,
-     "u": 0.5
+     "u": 0.5,
+     "act": 59,
+     "res": "L",
+     "pl": -0.5
     },
     {
      "m": "h1ttH",
@@ -1732,10 +1822,18 @@
      "ev": 0.0614,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
+     "u": 1.0,
+     "act": 37,
+     "res": "L",
+     "pl": -1.0
     }
    ],
-   "final": null
+   "final": {
+    "a": 59,
+    "h": 70,
+    "a1": 25,
+    "h1": 37
+   }
   },
   "d1c0ca9a5a1ccc50b9529a5b15c2c630": {
    "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
@@ -1780,7 +1878,10 @@
      "ev": 0.0575,
      "ref_p": null,
      "solo": false,
-     "u": 0.5
+     "u": 0.5,
+     "act": 26,
+     "res": "W",
+     "pl": 0.417
     },
     {
      "m": "ttA",
@@ -1791,10 +1892,18 @@
      "ev": 0.0562,
      "ref_p": null,
      "solo": false,
-     "u": 1.0
+     "u": 1.0,
+     "act": 61,
+     "res": "L",
+     "pl": -1.0
     }
    ],
-   "final": null
+   "final": {
+    "a": 61,
+    "h": 56,
+    "a1": 35,
+    "h1": 26
+   }
   },
   "231f8d1d2062828c689d4b63e7490c9b": {
    "id": "231f8d1d2062828c689d4b63e7490c9b",
@@ -1953,6 +2062,654 @@
     "ttH": {
      "mu": 68.27,
      "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "bc31df773931608bc79e8740bc260d5d": {
+   "id": "bc31df773931608bc79e8740bc260d5d",
+   "commence": "2026-12-05T17:30:00Z",
+   "away": "Florida Atlantic Owls",
+   "home": "St. Bonaventure Bonnies",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.12,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 77.75,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.97,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 36.74,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.82,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "b2080ebe23e2e1954d8d2abfb49c2c5b": {
+   "id": "b2080ebe23e2e1954d8d2abfb49c2c5b",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Appalachian St Mountaineers",
+   "home": "Kentucky Wildcats",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 143.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 62.6,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.79,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.5,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 39.11,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.66,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "50af733df7c1063a130be70b8eb46a3a": {
+   "id": "50af733df7c1063a130be70b8eb46a3a",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Eastern Michigan Eagles",
+   "home": "Ball State Cardinals",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 125.85,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 62.02,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 64.4,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 28.26,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.11,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 58.34,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "388a0a7286cf44bd8130c68303ad9c64": {
+   "id": "388a0a7286cf44bd8130c68303ad9c64",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Nebraska Cornhuskers",
+   "home": "Creighton Bluejays",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 156.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.18,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.65,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 36.81,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.97,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 73.16,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9eb5d6199808c422e7ce1ef400f3a393": {
+   "id": "9eb5d6199808c422e7ce1ef400f3a393",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Northern Kentucky Norse",
+   "home": "Detroit Mercy Titans",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 152.68,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.61,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.39,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.83,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 36.83,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 72.28,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "e1b19a0a2a77631c3f113ffa53b107bb": {
+   "id": "e1b19a0a2a77631c3f113ffa53b107bb",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "East Tennessee St Buccaneers",
+   "home": "VMI Keydets",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 143.82,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 73.97,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 70.27,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.66,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.17,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 68.28,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "e18d658ab1e704950a8169360ba23171": {
+   "id": "e18d658ab1e704950a8169360ba23171",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Queens University Royals",
+   "home": "Gardner-Webb Bulldogs",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 159.18,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 75.16,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 84.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 35.83,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 40.83,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 76.72,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "fe8c88ca0257cd8a55ec8187fdf1f79c": {
+   "id": "fe8c88ca0257cd8a55ec8187fdf1f79c",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Holy Cross Crusaders",
+   "home": "Stonehill Skyhawks",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 141.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 66.61,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.84,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "8f82484f2d1c3a7ddd5e0412b9244b1e": {
+   "id": "8f82484f2d1c3a7ddd5e0412b9244b1e",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Stony Brook Seawolves",
+   "home": "Maine Black Bears",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 135.68,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 65.16,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.61,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 30.17,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 33.17,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 63.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "2b26f11ddd1b81783c66f5014d244e08": {
+   "id": "2b26f11ddd1b81783c66f5014d244e08",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "Youngstown St Penguins",
+   "home": "Robert Morris Colonials",
+   "date": "2026-12-05",
+   "book": "fanduel",
+   "proj": {
+    "total": {
+     "mu": 141.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 71.79,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 71.21,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 65.82,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.03,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 32.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "7745881dbb22dfc3ee2fbb4f90f0adfd": {
+   "id": "7745881dbb22dfc3ee2fbb4f90f0adfd",
+   "commence": "2026-12-05T18:00:00Z",
+   "away": "The Citadel Bulldogs",
+   "home": "Western Carolina Catamounts",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.32,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.27,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 78.73,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 32.17,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.34,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 69.72,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "5b4e646b8f9eef60a54f369e7fca3bc3": {
+   "id": "5b4e646b8f9eef60a54f369e7fca3bc3",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Eastern Illinois Panthers",
+   "home": "Bellarmine Knights",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 133.32,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 71.84,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 61.39,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.17,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 28.17,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 62.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9fcb1a2deb1cc1e53479fdb3b5ef4cee": {
+   "id": "9fcb1a2deb1cc1e53479fdb3b5ef4cee",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Western Michigan Broncos",
+   "home": "Bowling Green Falcons",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 144.18,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.84,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.66,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 33.17,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 66.68,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "ab11f64272cb9d5a8ce34679c97d1437": {
+   "id": "ab11f64272cb9d5a8ce34679c97d1437",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "St. Thomas (MN) Tommies",
+   "home": "Bucknell Bison",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.68,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.16,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.84,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.66,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 37.17,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 68.72,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "bec2967b08eb7beb0c299672d5f0688b": {
+   "id": "bec2967b08eb7beb0c299672d5f0688b",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Norfolk St Spartans",
+   "home": "Campbell Fighting Camels",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 143.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 77.61,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.61,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 36.83,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 30.66,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 67.72,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "f884475eeded731f66cb182bc7650b9c": {
+   "id": "f884475eeded731f66cb182bc7650b9c",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Illinois St Redbirds",
+   "home": "Chicago St Cougars",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 139.32,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 62.16,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 76.84,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9e294d4afa74cc604a52533f1231791c": {
+   "id": "9e294d4afa74cc604a52533f1231791c",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Cleveland St Vikings",
+   "home": "Fort Wayne Mastodons",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 147.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.73,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 76.73,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 33.17,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.17,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 69.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "a23ba8c8aa8cda399eff9360ac7c3687": {
+   "id": "a23ba8c8aa8cda399eff9360ac7c3687",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Cornell Big Red",
+   "home": "Colgate Raiders",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 156.0,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.43,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.84,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "1679a7207b8be5a9d620add9960cd483": {
+   "id": "1679a7207b8be5a9d620add9960cd483",
+   "commence": "2026-12-05T19:00:00Z",
+   "away": "Yale Bulldogs",
+   "home": "Delaware Blue Hens",
+   "date": "2026-12-05",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 136.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.39,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.17,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 32.34,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 64.05,
+     "ref": true
     }
    },
    "plays": [],

@@ -1,4 +1,4 @@
-import os, json, difflib, datetime as dt, urllib.request, urllib.parse
+import os, json, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
 from statistics import median
 from zoneinfo import ZoneInfo
 import model as M
@@ -11,9 +11,13 @@ MKTS = {"totals": "total", "alternate_totals": "total", "totals_h1": "h1total", 
         "team_totals": "tt", "alternate_team_totals": "tt", "team_totals_h1": "h1tt", "alternate_team_totals_h1": "h1tt"}
 HIST = "data/history.json"
 
+LAST = {}
+MAX_GAMES = int(os.environ.get("MAX_GAMES", "50"))   # max new games priced per run (8 credits each)
+
 def get(url, **q):
     q["apiKey"] = os.environ["ODDS_API_KEY"]
     with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(q), timeout=60) as r:
+        LAST["remaining"] = r.headers.get("x-requests-remaining")
         return json.load(r)
 
 def norm(s): return "".join(c for c in s.lower() if c.isalnum())
@@ -36,18 +40,20 @@ def grade(h, now):
         if d not in cache:
             try: cache[d] = espn(d)
             except Exception as e: print("espn fail", d, e); cache[d] = []
-        best = None
+        best, near = None, (0, "", False, "")
         for e in cache[d]:
             c = e["competitions"][0]
-            if not c["status"]["type"].get("completed"): continue
             t = {x["homeAway"]: x for x in c["competitors"]}
             s1, s2 = sim(t["home"]["team"]["displayName"], g["home"]), sim(t["away"]["team"]["displayName"], g["away"])
-            if min(s1, s2) < .65: continue
+            done = c["status"]["type"].get("completed")
+            if s1 + s2 > near[0]: near = (s1 + s2, t["away"]["team"]["displayName"] + " @ " + t["home"]["team"]["displayName"], done, e.get("date", ""))
+            if not done or min(s1, s2) < .65: continue
             try:
                 if abs(dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00")) - tip) > dt.timedelta(hours=6): continue
             except Exception: pass
             if best is None or s1 + s2 > best[0]: best = (s1 + s2, t)
-        if not best: print("no score match:", g["away"], "@", g["home"]); continue
+        if not best:
+            print("no score match:", g["away"], "@", g["home"], "| closest ESPN:", near[1], "| sim", round(near[0], 2), "| completed", near[2], "|", near[3]); continue
         t = best[1]
         try:
             f = {"a": int(t["away"]["score"]), "h": int(t["home"]["score"]),
@@ -147,11 +153,17 @@ def main(now=None):
     fmt = "%Y-%m-%dT%H:%M:%SZ"
     evs = get(API + "/events", commenceTimeFrom=now.strftime(fmt), commenceTimeTo=(now + dt.timedelta(hours=20)).strftime(fmt))
     pool, new_ids = [], []
-    for e in evs:
+    skipped, stop = 0, False
+    for e in sorted(evs, key=lambda x: x["commence_time"]):
         if e["id"] in h["games"]: continue
+        if stop or len(new_ids) >= MAX_GAMES: skipped += 1; continue
         try:
             od = get(f"{API}/events/{e['id']}/odds", bookmakers=",".join(sorted(set(TARGET + REF))),
                      markets=",".join(MKTS), oddsFormat="american")
+        except urllib.error.HTTPError as ex:
+            if ex.code in (401, 429):
+                print(f"STOP: odds API refused the request (HTTP {ex.code}). Most likely out of monthly credits."); stop = True; skipped += 1; continue
+            print("odds fail", e["id"], ex); continue
         except Exception as ex: print("odds fail", e["id"], ex); continue
         r = price_game(od, cal, bank)
         if not r: continue
@@ -175,5 +187,6 @@ def main(now=None):
     json.dump(h, open(HIST, "w"), indent=1)
     build(h, now)
     print(f"events {len(evs)}, new games priced {newg}, new plays {sum(per.values())}, new units {new_u}")
+    print(f"not priced this run: {skipped} | odds credits remaining: {LAST.get('remaining')}")
 
 if __name__ == "__main__": main()

@@ -2853,7 +2853,1233 @@
     "a1": 29,
     "h1": 36
    }
+  },
+  "AQNr31vdkHadCvHhrCIW": {
+   "id": "AQNr31vdkHadCvHhrCIW",
+   "commence": "2026-12-06T17:00:00.000Z",
+   "away": "Tennessee Martin Skyhawks",
+   "home": "South Carolina",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 136.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 64.57,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 61.09,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 75.35,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.57,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 35.67,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "Xivqf1A6cx4kw2A824jV": {
+   "id": "Xivqf1A6cx4kw2A824jV",
+   "commence": "2026-12-06T17:00:00.000Z",
+   "away": "Vermont Catamounts",
+   "home": "Florida Gators",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.68,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 54.25,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 86.33,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 24.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 42.43,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "vs55uj1XaYNpZnYjEtyx": {
+   "id": "vs55uj1XaYNpZnYjEtyx",
+   "commence": "2026-12-06T17:00:00.000Z",
+   "away": "Maryland",
+   "home": "Ohio State Buckeyes",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 153.68,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 72.57,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 73.28,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.72,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 38.26,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "4Twz6hJ45qkUJPenuxFt": {
+   "id": "4Twz6hJ45qkUJPenuxFt",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Mount St Mary's Mountaineers",
+   "home": "Canisius Golden Griffins",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 142.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 73.39,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.84,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.34,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.66,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "BSgY19Lhd3J28u6bPrek": {
+   "id": "BSgY19Lhd3J28u6bPrek",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "American University Eagles",
+   "home": "UCF Knights",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 151.85,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 72.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.4,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 83.6,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.67,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 40.11,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "Di4EqApxjoM67mWDmzge": {
+   "id": "Di4EqApxjoM67mWDmzge",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Marist Red Foxes",
+   "home": "Iona",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 125.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 57.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 60.16,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 65.16,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 27.34,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 29.83,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "UZqnPcwJT2J3dib2Emyi": {
+   "id": "UZqnPcwJT2J3dib2Emyi",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Southern Indiana Screaming Eagles",
+   "home": "Indiana State Sycamores",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 143.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.28,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 66.03,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 77.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 30.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.34,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "ZGFWzJ2VVHkUoqbukvCy": {
+   "id": "ZGFWzJ2VVHkUoqbukvCy",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Fairfield Stags",
+   "home": "Merrimack Warriors",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 129.18,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 60.28,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 60.84,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.16,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.0,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.83,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "afQrtpPFeOs0tPdvTN3b": {
+   "id": "afQrtpPFeOs0tPdvTN3b",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Le Moyne Dolphins",
+   "home": "Clemson Tigers",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.1,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 59.41,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 85.86,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 26.81,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 41.97,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "iAgEQndWCxrrZ74iME80": {
+   "id": "iAgEQndWCxrrZ74iME80",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Princeton Tigers",
+   "home": "Northeastern",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 149.18,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.72,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.84,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.84,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 34.17,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "um0dWLKxJsJ0W6lYoxvI": {
+   "id": "um0dWLKxJsJ0W6lYoxvI",
+   "commence": "2026-12-06T18:00:00.000Z",
+   "away": "Wake Forest Demon Deacons",
+   "home": "Massachusetts Minutemen",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.82,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.61,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.51,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.4,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.57,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.74,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9ovVDiiSFmKY8RQKujJd": {
+   "id": "9ovVDiiSFmKY8RQKujJd",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Sacred Heart Pioneers",
+   "home": "St. Peters",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 135.57,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 63.28,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.39,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.16,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.34,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "Fh50h2H40GbKtlejo0Jr": {
+   "id": "Fh50h2H40GbKtlejo0Jr",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Davidson Wildcats",
+   "home": "College of Charleston",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.7,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.14,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.67,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.19,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "NQ6UAGmFREEuu70xtnFx": {
+   "id": "NQ6UAGmFREEuu70xtnFx",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Louisiana Lafayette Ragin' Cajuns",
+   "home": "Tulane",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 134.68,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 62.66,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.17,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.75,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.11,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 32.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "Q24nHcnYaQxN5une6jV5": {
+   "id": "Q24nHcnYaQxN5une6jV5",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Navy Midshipmen",
+   "home": "Air Force Falcons",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 149.82,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 70.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.61,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.39,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.96,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.34,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "RICqJzm2MaF1V829GzyO": {
+   "id": "RICqJzm2MaF1V829GzyO",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Southeast Missouri State",
+   "home": "Saint Louis Billikens",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 161.18,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 77.07,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.11,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 91.89,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.11,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 45.03,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "UZMCkcTF3xKLDZzuHd8p": {
+   "id": "UZMCkcTF3xKLDZzuHd8p",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Rider Broncs",
+   "home": "Niagara",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.32,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.28,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 67.39,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.84,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 34.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "XO4sJI2AEXblmhKoPbDK": {
+   "id": "XO4sJI2AEXblmhKoPbDK",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "North Alabama",
+   "home": "Charlotte",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.18,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 69.34,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 64.93,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 81.45,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 29.7,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 39.57,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "wS680dY9J1aOcUgn6X79": {
+   "id": "wS680dY9J1aOcUgn6X79",
+   "commence": "2026-12-06T19:00:00.000Z",
+   "away": "Siena Saints",
+   "home": "Quinnipiac",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 165.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 77.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 85.39,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.39,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 40.17,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.17,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "6oViEHMRA88HlcoQKHKr": {
+   "id": "6oViEHMRA88HlcoQKHKr",
+   "commence": "2026-12-06T20:00:00.000Z",
+   "away": "Arkansas Little Rock Trojans",
+   "home": "Arkansas State Red Wolves",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 169.68,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 81.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 90.57,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.34,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 43.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "IHlDYS5GQpFvMnWYK8XV": {
+   "id": "IHlDYS5GQpFvMnWYK8XV",
+   "commence": "2026-12-06T20:00:00.000Z",
+   "away": "Butler",
+   "home": "North Carolina Tar Heels",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 156.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 73.78,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.22,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 81.41,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 38.26,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "sPwZlWvcDFMuKnjMukYD": {
+   "id": "sPwZlWvcDFMuKnjMukYD",
+   "commence": "2026-12-06T20:30:00.000Z",
+   "away": "Brown Bears",
+   "home": "Central Connecticut State",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 131.32,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 61.72,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 67.84,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 63.16,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.66,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 29.83,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9bjGJzOOvX40NC76JKpR": {
+   "id": "9bjGJzOOvX40NC76JKpR",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "North Dakota State Bison",
+   "home": "Washington St Cougars",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 70.28,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.61,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.84,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.03,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.83,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "Eijwgq0bEwNXv6JeD7uU": {
+   "id": "Eijwgq0bEwNXv6JeD7uU",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Mississippi Valley State Delta Devils",
+   "home": "North Texas Mean Green",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 142.46,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.5,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 59.27,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 82.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 27.0,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "ExxtqzbY5iHHTZB0YvZO": {
+   "id": "ExxtqzbY5iHHTZB0YvZO",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Arkansas-Pine Bluff",
+   "home": "Texas A&M Aggies",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 169.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 81.66,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 59.67,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 109.4,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 53.19,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "gmGQlLhOe5Z5dSek3tLv": {
+   "id": "gmGQlLhOe5Z5dSek3tLv",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Eastern Kentucky Colonels",
+   "home": "Auburn Tigers",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 152.85,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 72.18,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 60.79,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 91.69,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 27.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 44.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "q1clXFZa26lCbzh6bz2D": {
+   "id": "q1clXFZa26lCbzh6bz2D",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Longwood Lancers",
+   "home": "James Madison Dukes",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 158.85,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 75.28,
+     "ref": false
+    },
+    "ttA": {
+     "mu": 74.39,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 84.61,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.83,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.17,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "sdxHA9g48kxxGWT4sS3J": {
+   "id": "sdxHA9g48kxxGWT4sS3J",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Pacific Tigers",
+   "home": "Stanford",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 134.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 62.66,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 61.55,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.97,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.33,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "t2tvecodCKLOFyBrBPvc": {
+   "id": "t2tvecodCKLOFyBrBPvc",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Murray State Racers",
+   "home": "Georgia Tech",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 168.85,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 80.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 89.6,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.6,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 42.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 37.43,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "zWw5IUvwoqJcbynnSsc1": {
+   "id": "zWw5IUvwoqJcbynnSsc1",
+   "commence": "2026-12-06T21:00:00.000Z",
+   "away": "Louisiana Tech Bulldogs",
+   "home": "Jacksonville State Gamecocks",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 133.32,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 62.05,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.84,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.61,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.17,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "UWYblTUMFjsiFR87mRdJ": {
+   "id": "UWYblTUMFjsiFR87mRdJ",
+   "commence": "2026-12-06T22:00:00.000Z",
+   "away": "Kansas Jayhawks",
+   "home": "Missouri Tigers",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 152.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.44,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 73.59,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 71.66,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.26,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.22,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "bckHNwV7IhMJu2AfWwsN": {
+   "id": "bckHNwV7IhMJu2AfWwsN",
+   "commence": "2026-12-07T00:00:00.000Z",
+   "away": "Tulsa Golden Hurricane",
+   "home": "Missouri State",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 141.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.28,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 76.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 65.14,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 30.03,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "cjIE4qtb0qNmPZ1MH5l2": {
+   "id": "cjIE4qtb0qNmPZ1MH5l2",
+   "commence": "2026-12-07T00:00:00.000Z",
+   "away": "North Carolina State Wolfpack",
+   "home": "Tennessee Volunteers",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.97,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 75.77,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.39,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.97,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 35.57,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "JtG3XE3XSSa6arGK1bQz": {
+   "id": "JtG3XE3XSSa6arGK1bQz",
+   "commence": "2026-12-07T01:00:00.000Z",
+   "away": "Vanderbilt Commodores",
+   "home": "California Golden Bears",
+   "date": "2026-12-06",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 151.18,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 71.45,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.47,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.86,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 38.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.03,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
   }
  },
- "meta": {}
+ "meta": {
+  "fetched_until": "2026-12-07T12:31:29.000Z"
+ }
 }

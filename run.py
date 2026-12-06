@@ -1,40 +1,88 @@
-import os, json, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
+import os, json, time, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
 from statistics import median
 from zoneinfo import ZoneInfo
 import model as M
 
 ET = ZoneInfo("America/New_York")
-TARGET = os.environ.get("TARGET_BOOKS", "bet365,draftkings,fanduel").split(",")
-REF = os.environ.get("REF_BOOKS", "draftkings,fanduel,betmgm,caesars").split(",")
-API = "https://api.the-odds-api.com/v4/sports/basketball_ncaab"
-MKTS = {"totals": "total", "alternate_totals": "total", "totals_h1": "h1total", "alternate_totals_h1": "h1total",
-        "team_totals": "tt", "alternate_team_totals": "tt", "team_totals_h1": "h1tt", "alternate_team_totals_h1": "h1tt"}
+KEY = os.environ.get("SGO_API_KEY") or os.environ.get("ODDS_API_KEY", "")
+BOOKS = os.environ.get("BOOKS", "draftkings,fanduel,betmgm")
+TARGET = os.environ.get("TARGET_BOOKS", "draftkings,fanduel,betmgm").split(",")
+REF = os.environ.get("REF_BOOKS", BOOKS).split(",")
+API = "https://api.sportsgameodds.com/v2/events"
+MAX_GAMES = int(os.environ.get("MAX_GAMES", "55"))   # each game returned costs 1 of your 2,500 monthly objects
+MK = {"points-all-game-ou": "total", "points-all-1h-ou": "h1total", "points-away-game-ou": "ttA",
+      "points-home-game-ou": "ttH", "points-away-1h-ou": "h1ttA", "points-home-1h-ou": "h1ttH"}
+ODDIDS = ",".join(f"{b}-{s}" for b in MK for s in ("over", "under"))
 HIST = "data/history.json"
+STOP_CODES = (401, 403, 429)
 
-LAST = {}
-MAX_GAMES = int(os.environ.get("MAX_GAMES", "50"))   # max new games priced per run (8 credits each)
+def get(**q):
+    q["apiKey"] = KEY
+    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q), headers={"User-Agent": "cbb-ledger"})
+    with urllib.request.urlopen(req, timeout=90) as r: return json.load(r)
 
-def get(url, **q):
-    q["apiKey"] = os.environ["ODDS_API_KEY"]
-    with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(q), timeout=60) as r:
-        LAST["remaining"] = r.headers.get("x-requests-remaining")
-        return json.load(r)
-
+def iso(t): return t.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+def pt_utc(s): return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
 def norm(s): return "".join(c for c in s.lower() if c.isalnum())
 def same(a, b): return a == b or a.startswith(b) or b.startswith(a)
-
-def espn(date):
-    u = f"https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={date}&groups=50&limit=400"
-    with urllib.request.urlopen(u, timeout=60) as r: return json.load(r)["events"]
-
 def sim(a, b):
     a, b = norm(a), norm(b)
     return 1.0 if same(a, b) else difflib.SequenceMatcher(None, a, b).ratio()
 
+# ---------- fetching ----------
+def fetch_events(start, end):
+    out, cur = [], None
+    while len(out) < MAX_GAMES:
+        n = min(25, MAX_GAMES - len(out))
+        q = dict(leagueID="NCAAB", started="false", oddsAvailable="true", bookmakerID=BOOKS, includeAltLines="true",
+                 startsAfter=iso(start), startsBefore=iso(end), limit=n, oddID=ODDIDS)
+        if cur: q["cursor"] = cur
+        try: d = get(**q)
+        except urllib.error.HTTPError as e:
+            if e.code == 400 and "oddID" in q:           # filter not accepted: retry without it
+                q.pop("oddID"); d = get(**q)
+            else: raise
+        page = d.get("data", []); out += page; cur = d.get("nextCursor")
+        if len(page) < n or not cur: break
+        time.sleep(7)                                   # free plan: 10 requests/minute
+    return out
+
+def parse(ev):
+    """-> {book: {market: {line: {"O": price, "U": price}}}} using each book's main line plus its alt lines."""
+    L = {}
+    for oid, o in ev.get("odds", {}).items():
+        base, _, side = oid.rpartition("-")
+        m = MK.get(base)
+        if not m or side not in ("over", "under"): continue
+        s = "O" if side == "over" else "U"
+        for b, bv in (o.get("byBookmaker") or {}).items():
+            for r in [bv] + list(bv.get("altLines") or []):
+                if r.get("available") is False or r.get("overUnder") is None or r.get("odds") is None: continue
+                try: pt = float(r["overUnder"]); pr = int(str(r["odds"]).replace("+", ""))
+                except Exception: continue
+                L.setdefault(b, {}).setdefault(m, {}).setdefault(pt, {})[s] = pr
+    return L
+
+# ---------- grading ----------
+def espn(date):
+    u = f"https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates={date}&groups=50&limit=400"
+    with urllib.request.urlopen(u, timeout=60) as r: return json.load(r)["events"]
+
+def sgo_final(ev):
+    st, r = ev.get("status", {}), ev.get("results", {})
+    if not (st.get("finalized") or st.get("completed") or st.get("ended")): return None
+    try: return {"a": int(r["game"]["away"]["points"]), "h": int(r["game"]["home"]["points"]),
+                 "a1": int(r["1h"]["away"]["points"]), "h1": int(r["1h"]["home"]["points"])}
+    except Exception: return None
+
+def settle_game(g, f):
+    g["final"] = f
+    for p in g["plays"]: M.settle(p, f)
+
 def grade(h, now):
-    cache = {}
+    cache, missed = {}, []
     for g in h["games"].values():
-        tip = dt.datetime.fromisoformat(g["commence"].replace("Z", "+00:00"))
+        tip = pt_utc(g["commence"])
         if g.get("final") or now < tip + dt.timedelta(hours=4): continue
         d = tip.astimezone(ET).strftime("%Y%m%d")
         if d not in cache:
@@ -49,38 +97,28 @@ def grade(h, now):
             if s1 + s2 > near[0]: near = (s1 + s2, t["away"]["team"]["displayName"] + " @ " + t["home"]["team"]["displayName"], done, e.get("date", ""))
             if not done or min(s1, s2) < .65: continue
             try:
-                if abs(dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00")) - tip) > dt.timedelta(hours=6): continue
+                if abs(pt_utc(e["date"]) - tip) > dt.timedelta(hours=6): continue
             except Exception: pass
             if best is None or s1 + s2 > best[0]: best = (s1 + s2, t)
-        if not best:
-            print("no score match:", g["away"], "@", g["home"], "| closest ESPN:", near[1], "| sim", round(near[0], 2), "| completed", near[2], "|", near[3]); continue
-        t = best[1]
-        try:
-            f = {"a": int(t["away"]["score"]), "h": int(t["home"]["score"]),
-                 "a1": int(t["away"]["linescores"][0]["value"]), "h1": int(t["home"]["linescores"][0]["value"])}
-        except Exception: print("no half scores:", g["away"], "@", g["home"]); continue
-        g["final"] = f
-        for p in g["plays"]: M.settle(p, f)
+        if best:
+            t = best[1]
+            try:
+                settle_game(g, {"a": int(t["away"]["score"]), "h": int(t["home"]["score"]),
+                                "a1": int(t["away"]["linescores"][0]["value"]), "h1": int(t["home"]["linescores"][0]["value"])})
+                continue
+            except Exception: print("no half scores:", g["away"], "@", g["home"])
+        print("no ESPN match:", g["away"], "@", g["home"], "| closest:", near[1], "| sim", round(near[0], 2), "| completed", near[2])
+        if g["plays"] and len(g["id"]) == 20: missed.append(g)   # only games with plays; falls back to the odds feed's own results
+    for i in range(0, min(len(missed), 20), 10):
+        chunk = missed[i:i + 10]
+        try: data = get(eventIDs=",".join(g["id"] for g in chunk), oddID="points-all-game-ou-over").get("data", [])
+        except Exception as e: print("results fallback failed:", e); return
+        by = {e["eventID"]: e for e in data}
+        for g in chunk:
+            f = sgo_final(by.get(g["id"], {}))
+            if f: settle_game(g, f); print("graded from odds feed:", g["away"], "@", g["home"])
 
-def parse(ev):
-    L = {}
-    for b in ev.get("bookmakers", []):
-        for mk in b["markets"]:
-            k = MKTS.get(mk["key"])
-            if not k: continue
-            for o in mk["outcomes"]:
-                m = k
-                if k in ("tt", "h1tt"):
-                    team = norm(o.get("description", ""))
-                    pre = "h1" if k == "h1tt" else ""
-                    if same(team, norm(ev["home_team"])): m = pre + "ttH"
-                    elif same(team, norm(ev["away_team"])): m = pre + "ttA"
-                    else: continue
-                if "point" not in o: continue
-                s = "O" if o["name"] == "Over" else "U"
-                L.setdefault(b["key"], {}).setdefault(m, {}).setdefault(o["point"], {})[s] = o["price"]
-    return L
-
+# ---------- pricing ----------
 def devig(s):
     io, iu = 1 / M.dec(s["O"]), 1 / M.dec(s["U"]); return io / (io + iu)
 
@@ -92,12 +130,11 @@ def implied_mu(lad, sd):
             if .02 < p < .98 and (best is None or abs(p - .5) < abs(best[1] - .5)): best = (pt, p)
     return None if not best else best[0] - sd * M.N.inv_cdf(1 - best[1])
 
-def price_game(od, cal, bank):
-    L = parse(od)
+def price_game(ev, cal):
+    L = parse(ev)
     book = next((b for b in TARGET if L.get(b)), None)
     if not book: return None
-    proj, cands = {}, []
-    solo_all = {}
+    proj, cands, glitch = {}, [], 0
     for m, lad in L[book].items():
         refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != book and m in L.get(b, {})) if x is not None]
         mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
@@ -113,14 +150,15 @@ def price_game(od, cal, bank):
                     r = L.get(b, {}).get(m, {}).get(pt) if b != book else None
                     if r and "O" in r and "U" in r: rp.append(devig(r) if side == "O" else 1 - devig(r))
                 refp = median(rp) if rp else None
-                if s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
-                    cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4),
-                                  "ev": round(e, 4), "ref_p": None if refp is None else round(refp, 4), "d": d, "solo": solo})
+                if e > M.MAX_EV: glitch += 1
+                elif s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
+                    cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4), "ev": round(e, 4),
+                                  "ref_p": None if refp is None else round(refp, 4), "d": d, "solo": solo})
     best = {}
     for c in cands:
-        k = c["m"]
-        if k not in best or c["ev"] > best[k]["ev"]: best[k] = c
-    return {"book": book, "books": sorted(L), "proj": proj, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+        if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c
+    rungs = sum(len(v) for v in L[book].values())
+    return {"book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
 
 def build(h, now):
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
@@ -135,10 +173,8 @@ def build(h, now):
     recent = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"]) for g in sorted(G, key=lambda g: g["commence"], reverse=True)
               for p in g["plays"] if "res" in p][:60]
     out = {"updated": now.isoformat(), "bankroll": round(bank, 2), "unit": M.UNIT, "record": rec, "equity": eq,
-           "calibration": cal, "recent": recent,
-           "today": [g for g in G if g["date"] == today and g["plays"]],
-           "ungraded": sum(1 for g in G if not g.get("final") and g["plays"] and
-                           dt.datetime.fromisoformat(g["commence"].replace("Z", "+00:00")) < now - dt.timedelta(hours=8))}
+           "calibration": cal, "recent": recent, "today": [g for g in G if g["date"] == today and g["plays"]],
+           "ungraded": sum(1 for g in G if not g.get("final") and g["plays"] and pt_utc(g["commence"]) < now - dt.timedelta(hours=8))}
     json.dump(out, open("docs/data.json", "w"), indent=1)
     arch = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"], tip=g["commence"], book=g["book"])
             for g in sorted(G, key=lambda g: g["commence"], reverse=True) for p in g["plays"]]
@@ -148,31 +184,33 @@ def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     os.makedirs("data", exist_ok=True); os.makedirs("docs", exist_ok=True)
     h = json.load(open(HIST)) if os.path.exists(HIST) else {"games": {}}
+    meta = h.setdefault("meta", {})
     grade(h, now)
-    cal = M.calib(list(h["games"].values())); bank = M.bank_of(list(h["games"].values()))
-    fmt = "%Y-%m-%dT%H:%M:%SZ"
-    evs = get(API + "/events", commenceTimeFrom=now.strftime(fmt), commenceTimeTo=(now + dt.timedelta(hours=20)).strftime(fmt))
+    G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
+    start = max(now, pt_utc(meta["fetched_until"])) if meta.get("fetched_until") else now
+    end = now + dt.timedelta(hours=20)
+    evs, stopped = [], False
+    try: evs = fetch_events(start, end) if start < end else []
+    except urllib.error.HTTPError as ex:
+        stopped = True
+        print(f"STOP: odds feed refused the request (HTTP {ex.code}). Check the API key / monthly allowance." if ex.code in STOP_CODES else f"odds fetch failed: {ex}")
+    except Exception as ex: stopped = True; print("odds fetch failed:", ex)
     pool, new_ids = [], []
-    skipped, stop = 0, False
-    for e in sorted(evs, key=lambda x: x["commence_time"]):
-        if e["id"] in h["games"]: continue
-        if stop or len(new_ids) >= MAX_GAMES: skipped += 1; continue
-        try:
-            od = get(f"{API}/events/{e['id']}/odds", bookmakers=",".join(sorted(set(TARGET + REF))),
-                     markets=",".join(MKTS), oddsFormat="american")
-        except urllib.error.HTTPError as ex:
-            if ex.code in (401, 429):
-                print(f"STOP: odds API refused the request (HTTP {ex.code}). Most likely out of monthly credits."); stop = True; skipped += 1; continue
-            print("odds fail", e["id"], ex); continue
-        except Exception as ex: print("odds fail", e["id"], ex); continue
-        r = price_game(od, cal, bank)
+    for e in evs:
+        eid = e["eventID"]
+        if eid in h["games"]: continue
+        r = price_game(e, cal)
         if not r: continue
-        print(e["away_team"], "@", e["home_team"], "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]))
-        h["games"][e["id"]] = {"id": e["id"], "commence": e["commence_time"], "away": e["away_team"], "home": e["home_team"],
-                               "date": dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")).astimezone(ET).strftime("%Y-%m-%d"),
-                               "book": r["book"], "proj": r["proj"], "plays": [], "final": None}
-        pool += [(e["id"], c) for c in r["cands"]]; new_ids.append(e["id"])
-    tot, per, mk, new_u, newg = {}, {}, {}, 0.0, len(new_ids)
+        home, away = e["teams"]["home"]["names"]["long"], e["teams"]["away"]["names"]["long"]
+        print(away, "@", home, "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]), "| rungs:", r["rungs"], "| skipped as suspicious:", r["glitch"])
+        tip = e["status"]["startsAt"]
+        h["games"][eid] = {"id": eid, "commence": tip, "away": away, "home": home, "date": pt_utc(tip).astimezone(ET).strftime("%Y-%m-%d"),
+                           "book": r["book"], "proj": r["proj"], "plays": [], "final": None}
+        pool += [(eid, c) for c in r["cands"]]; new_ids.append(eid)
+    if not stopped:
+        capped = len(evs) >= MAX_GAMES
+        meta["fetched_until"] = max((e["status"]["startsAt"] for e in evs), default=iso(end)) if capped else iso(end)
+    tot, per, mk, new_u = {}, {}, {}, 0.0
     for g in h["games"].values():
         for p in g["plays"]:
             tot[g["date"]] = tot.get(g["date"], 0) + p["u"]; mk[(g["date"], p["m"])] = mk.get((g["date"], p["m"]), 0) + 1
@@ -186,7 +224,6 @@ def main(now=None):
         per[gid] = per.get(gid, 0) + 1; new_u += u
     json.dump(h, open(HIST, "w"), indent=1)
     build(h, now)
-    print(f"events {len(evs)}, new games priced {newg}, new plays {sum(per.values())}, new units {new_u}")
-    print(f"not priced this run: {skipped} | odds credits remaining: {LAST.get('remaining')}")
+    print(f"events {len(evs)}, new games priced {len(new_ids)}, new plays {sum(per.values())}, new units {new_u}")
 
 if __name__ == "__main__": main()

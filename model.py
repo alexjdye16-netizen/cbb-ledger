@@ -1,7 +1,7 @@
 from statistics import NormalDist
 N = NormalDist()
 MIN_EV, UNIT, START, DAILY_CAP, PER_GAME, PER_MARKET_DAY, VERSION = 0.05, 2.5, 100.0, 5.0, 4, 3, 2
-MIN_ODDS = -250
+MIN_ODDS, MAX_EV = -250, 0.30   # any edge above 30% is treated as a data glitch, not a play
 def min_ev(o): return 0.05 if o <= 300 else (0.10 if o <= 1000 else 0.15)
 SD0 = {"total": 13.0, "h1total": 8.8, "ttA": 9.2, "ttH": 9.2, "h1ttA": 6.5, "h1ttH": 6.5}
 

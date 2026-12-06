@@ -4,7 +4,8 @@ from zoneinfo import ZoneInfo
 import model as M
 
 ET = ZoneInfo("America/New_York")
-KEY = os.environ.get("SGO_API_KEY") or os.environ.get("ODDS_API_KEY", "")
+KEY_SRC = "SGO_API_KEY" if os.environ.get("SGO_API_KEY") else "ODDS_API_KEY"
+KEY = (os.environ.get(KEY_SRC) or "").strip()
 BOOKS = os.environ.get("BOOKS", "draftkings,fanduel,betmgm")
 TARGET = os.environ.get("TARGET_BOOKS", "draftkings,fanduel,betmgm").split(",")
 REF = os.environ.get("REF_BOOKS", BOOKS).split(",")
@@ -17,9 +18,14 @@ HIST = "data/history.json"
 STOP_CODES = (401, 403, 429)
 
 def get(**q):
-    q["apiKey"] = KEY
-    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q), headers={"User-Agent": "cbb-ledger"})
-    with urllib.request.urlopen(req, timeout=90) as r: return json.load(r)
+    url = API + "?" + urllib.parse.urlencode(q)
+    try:
+        req = urllib.request.Request(url + "&apiKey=" + urllib.parse.quote(KEY), headers={"User-Agent": "cbb-ledger"})
+        with urllib.request.urlopen(req, timeout=90) as r: return json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code != 401: raise
+        req = urllib.request.Request(url, headers={"User-Agent": "cbb-ledger", "X-Api-Key": KEY})   # retry: key as a header
+        with urllib.request.urlopen(req, timeout=90) as r: return json.load(r)
 
 def iso(t): return t.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 def pt_utc(s): return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
@@ -92,19 +98,25 @@ def grade(h, now):
         for e in cache[d]:
             c = e["competitions"][0]
             t = {x["homeAway"]: x for x in c["competitors"]}
-            s1, s2 = sim(t["home"]["team"]["displayName"], g["home"]), sim(t["away"]["team"]["displayName"], g["away"])
+            eh, ea = t["home"]["team"]["displayName"], t["away"]["team"]["displayName"]
+            s1, s2 = sim(eh, g["home"]), sim(ea, g["away"])      # same orientation as the odds feed
+            w1, w2 = sim(eh, g["away"]), sim(ea, g["home"])      # sources disagree on who was home
+            sw = (w1 + w2) > (s1 + s2)
+            sc, mn = ((w1 + w2), min(w1, w2)) if sw else ((s1 + s2), min(s1, s2))
             done = c["status"]["type"].get("completed")
-            if s1 + s2 > near[0]: near = (s1 + s2, t["away"]["team"]["displayName"] + " @ " + t["home"]["team"]["displayName"], done, e.get("date", ""))
-            if not done or min(s1, s2) < .65: continue
+            if sc > near[0]: near = (sc, ea + " @ " + eh, done, e.get("date", ""))
+            if not done or mn < .65: continue
             try:
                 if abs(pt_utc(e["date"]) - tip) > dt.timedelta(hours=6): continue
             except Exception: pass
-            if best is None or s1 + s2 > best[0]: best = (s1 + s2, t)
+            if best is None or sc > best[0]: best = (sc, t, sw)
         if best:
-            t = best[1]
+            t, sw = best[1], best[2]
+            ta, th = (t["home"], t["away"]) if sw else (t["away"], t["home"])   # ta = the odds feed's away team
             try:
-                settle_game(g, {"a": int(t["away"]["score"]), "h": int(t["home"]["score"]),
-                                "a1": int(t["away"]["linescores"][0]["value"]), "h1": int(t["home"]["linescores"][0]["value"])})
+                settle_game(g, {"a": int(ta["score"]), "h": int(th["score"]),
+                                "a1": int(ta["linescores"][0]["value"]), "h1": int(th["linescores"][0]["value"])})
+                if sw: print("matched with home/away reversed:", g["away"], "@", g["home"])
                 continue
             except Exception: print("no half scores:", g["away"], "@", g["home"])
         print("no ESPN match:", g["away"], "@", g["home"], "| closest:", near[1], "| sim", round(near[0], 2), "| completed", near[2])
@@ -193,7 +205,7 @@ def main(now=None):
     try: evs = fetch_events(start, end) if start < end else []
     except urllib.error.HTTPError as ex:
         stopped = True
-        print(f"STOP: odds feed refused the request (HTTP {ex.code}). Check the API key / monthly allowance." if ex.code in STOP_CODES else f"odds fetch failed: {ex}")
+        print(f"STOP: odds feed refused the request (HTTP {ex.code}). Key came from secret {KEY_SRC}, length {len(KEY)}. Check the key / monthly allowance." if ex.code in STOP_CODES else f"odds fetch failed: {ex}")
     except Exception as ex: stopped = True; print("odds fetch failed:", ex)
     pool, new_ids = [], []
     for e in evs:

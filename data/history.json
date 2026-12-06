@@ -1179,10 +1179,18 @@
      "ev": 0.0617,
      "ref_p": null,
      "solo": false,
-     "u": 1.5
+     "u": 1.5,
+     "act": 120,
+     "res": "L",
+     "pl": -1.5
     }
    ],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 56,
+    "a1": 26,
+    "h1": 27
+   }
   },
   "d764ede801e5af1168884ebcd2dab381": {
    "id": "d764ede801e5af1168884ebcd2dab381",

@@ -55,6 +55,8 @@ const r=document.getElementById("ch").getBoundingClientRect(),x=(e.clientX-r.lef
 S.forEach((q,i)=>{if(Math.abs(X(i)-x)<Math.abs(X(b)-x))b=i});const q=S[b];
 hl.setAttribute("x1",X(b));hl.setAttribute("x2",X(b));hc.setAttribute("cx",X(b));hc.setAttribute("cy",Y(q.br));hl.style.display="";hc.style.display="";
 t.innerHTML="<b>"+esc(q.label)+"</b><br>$"+q.br.toFixed(2)+(q.txt?"<br>"+esc(q.txt):"");t.style.display="block";t.style.left=Math.min(88,Math.max(12,X(b)/600*100))+"%"}
+function nearTable(){const need=o=>o<=300?5:o<=1000?10:15;
+document.getElementById("near").innerHTML=N.length?`<table><tr><th>Game</th><th>Market</th><th>Pick</th><th>Odds</th><th>We say</th><th>Edge</th><th></th></tr>${N.slice(0,12).map(n=>`<tr><td>${esc(n.game)}</td><td>${ML[n.m]}</td><td>${n.side=="O"?"Over":"Under"} ${n.line}</td><td>${n.odds>0?"+":""}${n.odds}</td><td>${(n.p*100).toFixed(0)}%</td><td class="${n.ev>0?"w":"l"}">${(n.ev*100).toFixed(1)}%</td><td>${n.play?"Play":"needs "+need(n.odds)+"%"}</td></tr>`).join("")}</table>`:'<div class="sub">Nothing yet. The best rung in each market shows here after the daily run.</div>'}
 function setF(k,v){F[k]=v;draw()}
 function chips(k,o){return Object.keys(o).map(x=>`<button class="chip ${F[k]==x?"on":""}" onclick="setF('${k}','${x}')">${o[x]}</button>`).join("")}
 function card(p){const st=!p.res?"Pending":p.res=="W"?"Won":p.res=="L"?"Lost":"Push",pc=p.res=="W"?"w":p.res=="L"?"l":"";
@@ -63,7 +65,7 @@ return`<div class="p"><div class="top"><span class="mk">${ML[p.m]}</span><span c
 <div class="pick">${p.side=="O"?"Over":"Under"} ${p.line}<span>${p.odds>0?"+":""}${p.odds}</span></div>
 <div class="sub">${esc(p.game)} · ${esc(p.date||"")}${tip}${p.book?" · "+esc(p.book):""}</div>
 <div class="sub" style="margin-top:4px">${p.u}u ($${(p.u*D.unit).toFixed(2)})${p.p!=null?` · We say ${(p.p*100).toFixed(0)}% · Book implies ${imp}% · Other books ${p.ref_p==null?"n/a":(p.ref_p*100).toFixed(0)+"%"}`:""}${p.act!=null?` · Actual ${p.act}`:""}</div></div>`}
-let V="live",A=[];
+let V="live",A=[],N=[];
 function setV(v){V=v;draw()}
 const pass=p=>(F.m=="all"||p.m==F.m)&&(F.o=="all"||ob(p.odds)==F.o)&&(F.r=="all"||(F.r=="pend"?!p.res:F.r=="won"?p.res=="W":p.res=="L"));
 const cur=()=>(V=="arch"?A:items()).filter(pass);
@@ -78,15 +80,16 @@ h=Object.keys(by).sort().reverse().map(d=>{const a=by[d],s=a.filter(p=>p.res),w=
 return`<h2 style="display:flex;justify-content:space-between"><span>${esc(d)}</span><span class="${cl(u)}">${s.length?w+"-"+l+" · "+f(u)+"u":"pending"}</span></h2>`+a.map(card).join("")}).join("")}
 else h=L.map(card).join("");
 document.getElementById("list").innerHTML=h}
-Promise.all([fetch("data.json?"+Date.now()).then(r=>r.json()),fetch("archive.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,ar])=>{D=d;A=ar;
+Promise.all([fetch("data.json?"+Date.now()).then(r=>r.json()),fetch("archive.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch("near.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,ar,nr])=>{D=d;A=ar;N=nr;
 document.getElementById("up").textContent="Updated "+new Date(d.updated).toLocaleString()+" · $"+d.unit.toFixed(2)+" units · pregame only";
 let W=0,L=0,P=0,pl=0,st=0;Object.values(d.record).forEach(r=>{W+=r.W;L+=r.L;P+=r.P;pl+=r.pl;st+=r.st});
 let h=`<div class="tiles"><div class="tile"><div class="k">Bankroll</div><div class="n ${cl(d.bankroll-100)}">$${d.bankroll.toFixed(2)}</div></div><div class="tile"><div class="k">Record</div><div class="n">${W}-${L}${P?"-"+P:""}</div></div><div class="tile"><div class="k">Units</div><div class="n ${cl(pl)}">${f(pl)}</div></div><div class="tile"><div class="k">ROI</div><div class="n ${cl(pl)}">${st?(pl/st*100).toFixed(1)+"%":"–"}</div></div></div>
 <div class="card"><div style="position:relative"><div id="cht"></div><div id="tip" class="tip"></div></div><div class="k" id="chn"></div></div>
 <h2>Plays</h2><div id="flt"></div><div id="list"></div>
+<h2>Closest calls today</h2><div class="card t" id="near"></div>
 <h2>By market</h2><div class="card t"><table><tr><th>Market</th><th>W-L-P</th><th>Units</th><th>ROI</th></tr>${Object.entries(d.record).map(([m,r])=>`<tr><td>${ML[m]}</td><td>${r.W}-${r.L}-${r.P}</td><td class="${cl(r.pl)}">${f(r.pl)}</td><td>${r.st?(r.pl/r.st*100).toFixed(0)+"%":"–"}</td></tr>`).join("")||"<tr><td>No graded plays yet</td></tr>"}</table></div>
 <h2>Model calibration</h2><div class="card t"><table><tr><th>Market</th><th>Games</th><th>Bias (actual − model)</th><th>Spread measured</th><th>Spread used</th></tr>${Object.entries(d.calibration).map(([m,c])=>`<tr><td>${ML[m]}</td><td>${c.n}</td><td>${c.n?f(c.bias,1):"–"}</td><td>${c.n>1?c.sd_res.toFixed(1):"–"}</td><td>${c.sd.toFixed(1)}</td></tr>`).join("")}</table></div>`;
 if(d.ungraded)h+=`<div class="sub" style="margin-top:12px">${d.ungraded} older game(s) could not be matched to a final score and are still ungraded.</div>`;
 h+=`<div class="foot">Method: other books’ lines set each game’s projection, then every rung is priced on a normal curve. A play needs enough model edge for its odds range and no negative edge against the other books. Quarter Kelly, 0.5–2u, capped per game and per day. Past results do not guarantee future profit.</div>`;
-document.getElementById("app").innerHTML=h;draw();chart()}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
+document.getElementById("app").innerHTML=h;draw();chart();nearTable()}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
 </script></main></body></html>

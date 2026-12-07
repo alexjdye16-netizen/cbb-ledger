@@ -146,7 +146,7 @@ def price_game(ev, cal):
     L = parse(ev)
     book = next((b for b in TARGET if L.get(b)), None)
     if not book: return None
-    proj, cands, glitch = {}, [], 0
+    proj, cands, glitch, nearc = {}, [], 0, []
     for m, lad in L[book].items():
         refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != book and m in L.get(b, {})) if x is not None]
         mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
@@ -162,6 +162,9 @@ def price_game(ev, cal):
                     r = L.get(b, {}).get(m, {}).get(pt) if b != book else None
                     if r and "O" in r and "U" in r: rp.append(devig(r) if side == "O" else 1 - devig(r))
                 refp = median(rp) if rp else None
+                if s[side] >= M.MIN_ODDS and e <= M.MAX_EV:
+                    nearc.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4), "ev": round(e, 4),
+                                  "ref_p": None if refp is None else round(refp, 4)})
                 if e > M.MAX_EV: glitch += 1
                 elif s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
                     cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4), "ev": round(e, 4),
@@ -170,7 +173,12 @@ def price_game(ev, cal):
     for c in cands:
         if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c
     rungs = sum(len(v) for v in L[book].values())
-    return {"book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+    nb = {}
+    for c in nearc:
+        if c["m"] not in nb or c["ev"] > nb[c["m"]]["ev"]: nb[c["m"]] = c
+    span = {m: [min(v), max(v)] for m, v in L[book].items()}
+    longest = max((pr for v in L[book].values() for s in v.values() for pr in s.values()), default=0)
+    return {"book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "near": sorted(nb.values(), key=lambda c: -c["ev"]), "span": span, "longest": longest, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
 
 def build(h, now):
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
@@ -191,6 +199,9 @@ def build(h, now):
     arch = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"], tip=g["commence"], book=g["book"])
             for g in sorted(G, key=lambda g: g["commence"], reverse=True) for p in g["plays"]]
     json.dump(arch, open("docs/archive.json", "w"))
+    near = sorted([dict(n, game=f'{g["away"]} @ {g["home"]}', tip=g["commence"]) for g in G if g["date"] == today for n in g.get("near", [])],
+                  key=lambda n: -n["ev"])[:15]
+    json.dump(near, open("docs/near.json", "w"))
 
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -214,10 +225,11 @@ def main(now=None):
         r = price_game(e, cal)
         if not r: continue
         home, away = e["teams"]["home"]["names"]["long"], e["teams"]["away"]["names"]["long"]
-        print(away, "@", home, "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]), "| rungs:", r["rungs"], "| skipped as suspicious:", r["glitch"])
+        print(away, "@", home, "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]), "| rungs:", r["rungs"], "| skipped as suspicious:", r["glitch"],
+              "| line range:", ", ".join(f"{m} {lo:g}-{hi:g}" for m, (lo, hi) in sorted(r["span"].items())), "| longest price:", r["longest"])
         tip = e["status"]["startsAt"]
         h["games"][eid] = {"id": eid, "commence": tip, "away": away, "home": home, "date": pt_utc(tip).astimezone(ET).strftime("%Y-%m-%d"),
-                           "book": r["book"], "proj": r["proj"], "plays": [], "final": None}
+                           "book": r["book"], "proj": r["proj"], "near": r["near"], "plays": [], "final": None}
         pool += [(eid, c) for c in r["cands"]]; new_ids.append(eid)
     if not stopped:
         capped = len(evs) >= MAX_GAMES
@@ -234,6 +246,9 @@ def main(now=None):
         c = {k: v for k, v in c.items() if k != "d"}; c["u"] = u; c["v"] = M.VERSION
         g["plays"].append(c); tot[d] = tot.get(d, 0) + u; mk[(d, c["m"])] = mk.get((d, c["m"]), 0) + 1
         per[gid] = per.get(gid, 0) + 1; new_u += u
+    for gid in new_ids:
+        g = h["games"][gid]
+        for n in g.get("near", []): n["play"] = any(p["m"] == n["m"] and p["side"] == n["side"] and p["line"] == n["line"] for p in g["plays"])
     json.dump(h, open(HIST, "w"), indent=1)
     build(h, now)
     print(f"events {len(evs)}, new games priced {len(new_ids)}, new plays {sum(per.values())}, new units {new_u}")

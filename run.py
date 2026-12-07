@@ -29,7 +29,9 @@ def get(**q):
 
 def iso(t): return t.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 def pt_utc(s): return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
-def norm(s): return "".join(c for c in s.lower() if c.isalnum())
+def norm(s):
+    s = s.lower().replace("&", "and").replace("saint ", "st ").replace("state", "st").replace("college of ", "").replace("university of ", "")
+    return "".join(c for c in s if c.isalnum())
 def same(a, b): return a == b or a.startswith(b) or b.startswith(a)
 def sim(a, b):
     a, b = norm(a), norm(b)
@@ -105,10 +107,10 @@ def grade(h, now):
             sc, mn = ((w1 + w2), min(w1, w2)) if sw else ((s1 + s2), min(s1, s2))
             done = c["status"]["type"].get("completed")
             if sc > near[0]: near = (sc, ea + " @ " + eh, done, e.get("date", ""))
-            if not done or mn < .65: continue
-            try:
-                if abs(pt_utc(e["date"]) - tip) > dt.timedelta(hours=6): continue
-            except Exception: pass
+            try: gap = abs(pt_utc(e["date"]) - tip)
+            except Exception: gap = None
+            if not done or (gap is not None and gap > dt.timedelta(hours=6)): continue
+            if mn < .65 and not (sc >= 1.45 and gap is not None and gap <= dt.timedelta(hours=3)): continue   # one team exact, other loose, same start time
             if best is None or sc > best[0]: best = (sc, t, sw)
         if best:
             t, sw = best[1], best[2]

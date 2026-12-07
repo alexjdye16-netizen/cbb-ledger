@@ -2888,7 +2888,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 57,
+    "h": 64,
+    "a1": 30,
+    "h1": 31
+   }
   },
   "Xivqf1A6cx4kw2A824jV": {
    "id": "Xivqf1A6cx4kw2A824jV",
@@ -2924,7 +2929,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 47,
+    "h": 87,
+    "a1": 20,
+    "h1": 47
+   }
   },
   "vs55uj1XaYNpZnYjEtyx": {
    "id": "vs55uj1XaYNpZnYjEtyx",
@@ -2960,7 +2970,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 66,
+    "h": 65,
+    "a1": 33,
+    "h1": 38
+   }
   },
   "4Twz6hJ45qkUJPenuxFt": {
    "id": "4Twz6hJ45qkUJPenuxFt",
@@ -2996,7 +3011,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 68,
+    "h": 65,
+    "a1": 31,
+    "h1": 25
+   }
   },
   "BSgY19Lhd3J28u6bPrek": {
    "id": "BSgY19Lhd3J28u6bPrek",
@@ -3032,7 +3052,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 58,
+    "h": 86,
+    "a1": 35,
+    "h1": 43
+   }
   },
   "Di4EqApxjoM67mWDmzge": {
    "id": "Di4EqApxjoM67mWDmzge",
@@ -3068,7 +3093,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 55,
+    "h": 57,
+    "a1": 19,
+    "h1": 22
+   }
   },
   "UZqnPcwJT2J3dib2Emyi": {
    "id": "UZqnPcwJT2J3dib2Emyi",
@@ -3104,7 +3134,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 65,
+    "h": 64,
+    "a1": 30,
+    "h1": 33
+   }
   },
   "ZGFWzJ2VVHkUoqbukvCy": {
    "id": "ZGFWzJ2VVHkUoqbukvCy",
@@ -3140,7 +3175,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 60,
+    "h": 67,
+    "a1": 22,
+    "h1": 36
+   }
   },
   "afQrtpPFeOs0tPdvTN3b": {
    "id": "afQrtpPFeOs0tPdvTN3b",
@@ -3176,7 +3216,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 40,
+    "h": 64,
+    "a1": 23,
+    "h1": 26
+   }
   },
   "iAgEQndWCxrrZ74iME80": {
    "id": "iAgEQndWCxrrZ74iME80",
@@ -3212,7 +3257,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 72,
+    "h": 77,
+    "a1": 28,
+    "h1": 36
+   }
   },
   "um0dWLKxJsJ0W6lYoxvI": {
    "id": "um0dWLKxJsJ0W6lYoxvI",
@@ -3248,7 +3298,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 88,
+    "h": 59,
+    "a1": 53,
+    "h1": 28
+   }
   },
   "9ovVDiiSFmKY8RQKujJd": {
    "id": "9ovVDiiSFmKY8RQKujJd",
@@ -3356,7 +3411,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 78,
+    "h": 73,
+    "a1": 36,
+    "h1": 31
+   }
   },
   "Q24nHcnYaQxN5une6jV5": {
    "id": "Q24nHcnYaQxN5une6jV5",
@@ -3392,7 +3452,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 88,
+    "a1": 33,
+    "h1": 46
+   }
   },
   "RICqJzm2MaF1V829GzyO": {
    "id": "RICqJzm2MaF1V829GzyO",
@@ -3428,7 +3493,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 73,
+    "h": 98,
+    "a1": 41,
+    "h1": 48
+   }
   },
   "UZMCkcTF3xKLDZzuHd8p": {
    "id": "UZMCkcTF3xKLDZzuHd8p",
@@ -3464,7 +3534,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 75,
+    "h": 80,
+    "a1": 29,
+    "h1": 36
+   }
   },
   "XO4sJI2AEXblmhKoPbDK": {
    "id": "XO4sJI2AEXblmhKoPbDK",
@@ -3500,7 +3575,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 78,
+    "h": 89,
+    "a1": 38,
+    "h1": 40
+   }
   },
   "wS680dY9J1aOcUgn6X79": {
    "id": "wS680dY9J1aOcUgn6X79",
@@ -3536,7 +3616,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 99,
+    "h": 78,
+    "a1": 51,
+    "h1": 29
+   }
   },
   "6oViEHMRA88HlcoQKHKr": {
    "id": "6oViEHMRA88HlcoQKHKr",
@@ -3572,7 +3657,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 77,
+    "h": 88,
+    "a1": 44,
+    "h1": 44
+   }
   },
   "IHlDYS5GQpFvMnWYK8XV": {
    "id": "IHlDYS5GQpFvMnWYK8XV",
@@ -3608,7 +3698,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 80,
+    "h": 84,
+    "a1": 26,
+    "h1": 39
+   }
   },
   "sPwZlWvcDFMuKnjMukYD": {
    "id": "sPwZlWvcDFMuKnjMukYD",
@@ -3644,7 +3739,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 65,
+    "h": 76,
+    "a1": 20,
+    "h1": 33
+   }
   },
   "9bjGJzOOvX40NC76JKpR": {
    "id": "9bjGJzOOvX40NC76JKpR",
@@ -3680,7 +3780,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 95,
+    "h": 86,
+    "a1": 42,
+    "h1": 42
+   }
   },
   "Eijwgq0bEwNXv6JeD7uU": {
    "id": "Eijwgq0bEwNXv6JeD7uU",
@@ -3716,7 +3821,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 60,
+    "h": 67,
+    "a1": 30,
+    "h1": 41
+   }
   },
   "ExxtqzbY5iHHTZB0YvZO": {
    "id": "ExxtqzbY5iHHTZB0YvZO",
@@ -3752,7 +3862,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 42,
+    "h": 120,
+    "a1": 25,
+    "h1": 61
+   }
   },
   "gmGQlLhOe5Z5dSek3tLv": {
    "id": "gmGQlLhOe5Z5dSek3tLv",
@@ -3788,7 +3903,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 60,
+    "h": 95,
+    "a1": 36,
+    "h1": 57
+   }
   },
   "q1clXFZa26lCbzh6bz2D": {
    "id": "q1clXFZa26lCbzh6bz2D",
@@ -3824,7 +3944,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 81,
+    "h": 79,
+    "a1": 43,
+    "h1": 48
+   }
   },
   "sdxHA9g48kxxGWT4sS3J": {
    "id": "sdxHA9g48kxxGWT4sS3J",
@@ -3860,7 +3985,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 49,
+    "h": 62,
+    "a1": 27,
+    "h1": 22
+   }
   },
   "t2tvecodCKLOFyBrBPvc": {
    "id": "t2tvecodCKLOFyBrBPvc",
@@ -3896,7 +4026,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 88,
+    "h": 77,
+    "a1": 49,
+    "h1": 33
+   }
   },
   "zWw5IUvwoqJcbynnSsc1": {
    "id": "zWw5IUvwoqJcbynnSsc1",
@@ -3932,7 +4067,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 55,
+    "a1": 31,
+    "h1": 29
+   }
   },
   "UWYblTUMFjsiFR87mRdJ": {
    "id": "UWYblTUMFjsiFR87mRdJ",
@@ -3968,7 +4108,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 97,
+    "h": 64,
+    "a1": 43,
+    "h1": 34
+   }
   },
   "bckHNwV7IhMJu2AfWwsN": {
    "id": "bckHNwV7IhMJu2AfWwsN",
@@ -4004,7 +4149,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 75,
+    "h": 50,
+    "a1": 23,
+    "h1": 15
+   }
   },
   "cjIE4qtb0qNmPZ1MH5l2": {
    "id": "cjIE4qtb0qNmPZ1MH5l2",
@@ -4040,7 +4190,12 @@
     }
    },
    "plays": [],
-   "final": null
+   "final": {
+    "a": 79,
+    "h": 78,
+    "a1": 35,
+    "h1": 41
+   }
   },
   "JtG3XE3XSSa6arGK1bQz": {
    "id": "JtG3XE3XSSa6arGK1bQz",
@@ -4076,10 +4231,519 @@
     }
    },
    "plays": [],
+   "final": {
+    "a": 87,
+    "h": 70,
+    "a1": 38,
+    "h1": 33
+   }
+  },
+  "3OYXT90k6iZ81dW3PSed": {
+   "id": "3OYXT90k6iZ81dW3PSed",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "Pennsylvania Quakers",
+   "home": "Lafayette College Leopards",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 150.82,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.56,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 73.6,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 70.57,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.11,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "7C3XGLoU110ZnyYzsgYB": {
+   "id": "7C3XGLoU110ZnyYzsgYB",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "East Texas A&M",
+   "home": "Lamar Cardinals",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 151.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 71.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.21,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 81.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.43,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 39.03,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "9FC4pjJskXmiUKM5ZHG0": {
+   "id": "9FC4pjJskXmiUKM5ZHG0",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "Alabama A&M Bulldogs",
+   "home": "Mississippi State Bulldogs",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.77,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 85.4,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 59.4,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 26.81,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 41.89,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "IQcYY6P6eyfU20xuA1wP": {
+   "id": "IQcYY6P6eyfU20xuA1wP",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "Fairleigh Dickinson Knights",
+   "home": "Fordham Rams",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 139.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 60.98,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 78.46,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.07,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 37.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "PnswpiUPmpIobWrrfZCn": {
+   "id": "PnswpiUPmpIobWrrfZCn",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "Mercyhurst Lakers",
+   "home": "Coppin State Eagles",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 129.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.69,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 64.31,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 59.66,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 29.26,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "R7ieg0GXvegYggrHQhMF": {
+   "id": "R7ieg0GXvegYggrHQhMF",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "NJIT Highlanders",
+   "home": "Seton Hall",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 136.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 55.52,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.86,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 64.55,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 25.11,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 39.43,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "iVQtl0WLMsw9hDjpnawg": {
+   "id": "iVQtl0WLMsw9hDjpnawg",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "North Carolina Central Eagles",
+   "home": "VCU Rams",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 54.82,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 85.33,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.66,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 24.67,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 41.89,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "vQzyuDE8MSSpEW27C8Vw": {
+   "id": "vQzyuDE8MSSpEW27C8Vw",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "Indiana",
+   "home": "Iowa Hawkeyes",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 137.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 63.66,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.4,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.6,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.11,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 32.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "vVL1KcPLDezv6wAyxNCy": {
+   "id": "vVL1KcPLDezv6wAyxNCy",
+   "commence": "2026-12-08T00:00:00.000Z",
+   "away": "Houston Baptist Huskies",
+   "home": "SE Louisiana",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.32,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.91,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.75,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 65.34,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.03,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 32.11,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "Hu4SPX0J6sGEJEV1IXfn": {
+   "id": "Hu4SPX0J6sGEJEV1IXfn",
+   "commence": "2026-12-08T00:30:00.000Z",
+   "away": "Incarnate Word",
+   "home": "McNeese State Cowboys",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 143.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 62.73,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 80.94,
+     "ref": false
+    },
+    "h1total": {
+     "mu": 67.72,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.66,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.83,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "KWcVwFir2JOjGdbX9qpz": {
+   "id": "KWcVwFir2JOjGdbX9qpz",
+   "commence": "2026-12-08T00:30:00.000Z",
+   "away": "Texas A&M-Corpus Christi Islanders",
+   "home": "New Orleans Privateers",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.68,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.07,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 71.91,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.03,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.5,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "eKkNyspyI7EetkgaOmcG": {
+   "id": "eKkNyspyI7EetkgaOmcG",
+   "commence": "2026-12-08T00:30:00.000Z",
+   "away": "Florida Gulf Coast Eagles",
+   "home": "Loyola Marymount Lions",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.28,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 76.86,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.78,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.03,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 36.43,
+     "ref": true
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "tFpIqjAahuYcW3uqauI2": {
+   "id": "tFpIqjAahuYcW3uqauI2",
+   "commence": "2026-12-08T01:00:00.000Z",
+   "away": "William And Mary Tribe",
+   "home": "Ole Miss",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 155.85,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 74.55,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 66.89,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 88.6,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.66,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 43.5,
+     "ref": false
+    }
+   },
+   "plays": [],
+   "final": null
+  },
+  "t8KY3W33yDRGmDX4aaVu": {
+   "id": "t8KY3W33yDRGmDX4aaVu",
+   "commence": "2026-12-08T02:00:00.000Z",
+   "away": "Alabama State Hornets",
+   "home": "Oklahoma",
+   "date": "2026-12-07",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 140.85,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 57.69,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 83.11,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.05,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 26.26,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 40.43,
+     "ref": true
+    }
+   },
+   "plays": [],
    "final": null
   }
  },
  "meta": {
-  "fetched_until": "2026-12-07T12:31:29.000Z"
+  "fetched_until": "2026-12-08T11:58:16.000Z"
  }
 }

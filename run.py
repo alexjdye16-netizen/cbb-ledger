@@ -148,12 +148,13 @@ def price_game(ev, cal):
     L = parse(ev)
     book = next((b for b in TARGET if L.get(b)), None)
     if not book: return None
-    proj, cands, glitch, nearc = {}, [], 0, []
+    proj, cands, glitch, nearc, bad = {}, [], 0, [], set()
     for m, lad in L[book].items():
         refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != book and m in L.get(b, {})) if x is not None]
         mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
         if mu is None: continue
         proj[m] = {"mu": round(mu, 2), "ref": bool(refs)}; solo = not refs
+        if len(refs) >= 2 and max(refs) - min(refs) > M.TOL[m]: bad.add(m)      # reference books disagree with each other
         mu2, sd = mu + cal[m]["mu_shift"], cal[m]["sd"]
         for pt, s in lad.items():
             for side in "OU":
@@ -174,13 +175,17 @@ def price_game(ev, cal):
     best = {}
     for c in cands:
         if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c
+    pm = lambda k: proj.get(k, {}).get("mu")
+    if all(pm(k) for k in ("total", "ttA", "ttH")) and abs(pm("ttA") + pm("ttH") - pm("total")) > 2.5: bad |= {"ttA", "ttH"}          # team totals must add up to the game total
+    if all(pm(k) for k in ("h1total", "h1ttA", "h1ttH")) and abs(pm("h1ttA") + pm("h1ttH") - pm("h1total")) > 2.0: bad |= {"h1ttA", "h1ttH"}
+    cands = [c for c in cands if c["m"] not in bad]; nearc = [c for c in nearc if c["m"] not in bad]
     rungs = sum(len(v) for v in L[book].values())
     nb = {}
     for c in nearc:
         if c["m"] not in nb or c["ev"] > nb[c["m"]]["ev"]: nb[c["m"]] = c
     span = {m: [min(v), max(v)] for m, v in L[book].items()}
     longest = max((pr for v in L[book].values() for s in v.values() for pr in s.values()), default=0)
-    return {"book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "near": sorted(nb.values(), key=lambda c: -c["ev"]), "span": span, "longest": longest, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+    return {"book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": sorted(bad), "near": sorted(nb.values(), key=lambda c: -c["ev"]), "span": span, "longest": longest, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
 
 def build(h, now):
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
@@ -228,7 +233,7 @@ def main(now=None):
         if not r: continue
         home, away = e["teams"]["home"]["names"]["long"], e["teams"]["away"]["names"]["long"]
         print(away, "@", home, "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]), "| rungs:", r["rungs"], "| skipped as suspicious:", r["glitch"],
-              "| line range:", ", ".join(f"{m} {lo:g}-{hi:g}" for m, (lo, hi) in sorted(r["span"].items())), "| longest price:", r["longest"])
+              "| line range:", ", ".join(f"{m} {lo:g}-{hi:g}" for m, (lo, hi) in sorted(r["span"].items())), "| longest price:", r["longest"], "| flagged:", r["flagged"] or "-")
         tip = e["status"]["startsAt"]
         h["games"][eid] = {"id": eid, "commence": tip, "away": away, "home": home, "date": pt_utc(tip).astimezone(ET).strftime("%Y-%m-%d"),
                            "book": r["book"], "proj": r["proj"], "near": r["near"], "plays": [], "final": None}

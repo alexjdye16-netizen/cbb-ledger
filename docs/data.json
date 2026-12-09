@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:56:16.842132+00:00",
- "bankroll": 81.98,
+ "updated": "2026-12-09T16:37:25.296503+00:00",
+ "bankroll": 81.3,
  "unit": 2.5,
  "record": {
   "total": {
@@ -12,10 +12,10 @@
   },
   "h1total": {
    "W": 0,
-   "L": 1,
+   "L": 2,
    "P": 0,
-   "pl": -1.0,
-   "st": 1.0
+   "pl": -1.5,
+   "st": 1.5
   },
   "h1ttH": {
    "W": 2,
@@ -26,10 +26,24 @@
   },
   "ttA": {
    "W": 0,
-   "L": 3,
+   "L": 4,
    "P": 0,
-   "pl": -2.5,
-   "st": 2.5
+   "pl": -3.0,
+   "st": 3.0
+  },
+  "h1ttA": {
+   "W": 1,
+   "L": 1,
+   "P": 0,
+   "pl": -0.524,
+   "st": 1.5
+  },
+  "ttH": {
+   "W": 1,
+   "L": 0,
+   "P": 0,
+   "pl": 1.25,
+   "st": 2.0
   }
  },
  "equity": [
@@ -51,53 +65,143 @@
   86.7,
   84.2,
   80.45,
-  81.98
+  81.98,
+  80.73,
+  78.23,
+  81.36,
+  80.11,
+  81.3
  ],
  "calibration": {
   "total": {
-   "n": 116,
-   "bias": 0.2905172413793105,
-   "sd_res": 17.075745109203368,
-   "mu_shift": 0.1560185185185186,
-   "sd": 16.030682260689684
+   "n": 159,
+   "bias": -1.3428930817610063,
+   "sd_res": 17.14356436602495,
+   "mu_shift": -0.8244015444015445,
+   "sd": 16.310687106522447
   },
   "h1total": {
-   "n": 100,
-   "bias": 0.5386000000000009,
-   "sd_res": 9.354501646293352,
-   "mu_shift": 0.26930000000000043,
-   "sd": 9.196072604495251
+   "n": 137,
+   "bias": -0.448248175182481,
+   "sd_res": 10.180801128321228,
+   "mu_shift": -0.2591139240506325,
+   "sd": 9.868755675593267
   },
   "ttA": {
-   "n": 114,
-   "bias": 0.20938596491228037,
-   "sd_res": 10.645924832950298,
-   "mu_shift": 0.11154205607476617,
-   "sd": 10.270359941274895
+   "n": 157,
+   "bias": -0.7656050955414014,
+   "sd_res": 10.426295426959198,
+   "mu_shift": -0.46770428015564214,
+   "sd": 10.177301431637533
   },
   "ttH": {
-   "n": 114,
-   "bias": -0.3833333333333336,
-   "sd_res": 9.540448187712089,
-   "mu_shift": -0.20420560747663563,
-   "sd": 9.45202008700765
+   "n": 157,
+   "bias": -0.9399363057324844,
+   "sd_res": 9.862354447713146,
+   "mu_shift": -0.5742023346303504,
+   "sd": 9.727866234979512
   },
   "h1ttA": {
-   "n": 100,
-   "bias": 0.5346000000000001,
-   "sd_res": 6.34438945968496,
-   "mu_shift": 0.26730000000000004,
-   "sd": 6.388849614060685
+   "n": 137,
+   "bias": 0.13474452554744532,
+   "sd_res": 6.194211135299205,
+   "mu_shift": 0.07789029535864983,
+   "sd": 6.263315963480175
   },
   "h1ttH": {
-   "n": 100,
-   "bias": 0.19529999999999983,
-   "sd_res": 6.442865830599851,
-   "mu_shift": 0.09764999999999992,
-   "sd": 6.459189878999894
+   "n": 137,
+   "bias": -0.4186131386861316,
+   "sd_res": 6.870751541057481,
+   "mu_shift": -0.24198312236286934,
+   "sd": 6.78696588206144
   }
  },
  "recent": [
+  {
+   "m": "h1ttA",
+   "side": "O",
+   "line": 30.5,
+   "odds": -105,
+   "p": 0.5409,
+   "ev": 0.0561,
+   "ref_p": 0.5239,
+   "solo": false,
+   "u": 0.5,
+   "v": 2,
+   "act": 31,
+   "res": "W",
+   "pl": 0.476,
+   "game": "Mercer Bears @ Arizona State",
+   "date": "2026-12-08"
+  },
+  {
+   "m": "ttH",
+   "side": "U",
+   "line": 90.5,
+   "odds": -160,
+   "p": 0.7976,
+   "ev": 0.2961,
+   "ref_p": null,
+   "solo": false,
+   "u": 2.0,
+   "v": 2,
+   "act": 88,
+   "res": "W",
+   "pl": 1.25,
+   "game": "Queens Royals @ Colorado State Rams",
+   "date": "2026-12-08"
+  },
+  {
+   "m": "h1total",
+   "side": "O",
+   "line": 62.5,
+   "odds": -110,
+   "p": 0.5509,
+   "ev": 0.0518,
+   "ref_p": null,
+   "solo": false,
+   "u": 0.5,
+   "v": 2,
+   "act": 51,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Maine Black Bears @ DePaul",
+   "date": "2026-12-08"
+  },
+  {
+   "m": "h1ttA",
+   "side": "O",
+   "line": 31.5,
+   "odds": -125,
+   "p": 0.6023,
+   "ev": 0.0841,
+   "ref_p": null,
+   "solo": false,
+   "u": 1.0,
+   "v": 2,
+   "act": 24,
+   "res": "L",
+   "pl": -1.0,
+   "game": "Texas San Antonio Roadrunners @ Southern Methodist Mustangs",
+   "date": "2026-12-08"
+  },
+  {
+   "m": "ttA",
+   "side": "O",
+   "line": 75.5,
+   "odds": 267,
+   "p": 0.2929,
+   "ev": 0.0749,
+   "ref_p": 0.2933,
+   "solo": false,
+   "u": 0.5,
+   "v": 2,
+   "act": 51,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Bucknell Bison @ Maryland Baltimore County Retrievers",
+   "date": "2026-12-08"
+  },
   {
    "m": "total",
    "side": "O",
@@ -399,556 +503,112 @@
  ],
  "today": [
   {
-   "id": "O3xXsMbhwKcRYUHrrOpk",
-   "commence": "2026-12-08T23:00:00.000Z",
-   "away": "Bucknell Bison",
-   "home": "Maryland Baltimore County Retrievers",
-   "date": "2026-12-08",
+   "id": "brPv0YeABoTFEyGUKZyH",
+   "commence": "2026-12-10T02:00:00.000Z",
+   "away": "California Baptist Lancers",
+   "home": "Utah Utes",
+   "date": "2026-12-09",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 141.68,
+     "mu": 136.0,
      "ref": true
     },
     "h1total": {
-     "mu": 67.45,
+     "mu": 64.05,
      "ref": true
     },
     "ttA": {
-     "mu": 69.79,
+     "mu": 61.62,
      "ref": true
     },
     "ttH": {
-     "mu": 72.69,
+     "mu": 74.33,
      "ref": true
     },
     "h1ttA": {
-     "mu": 32.57,
+     "mu": 28.43,
      "ref": true
     },
     "h1ttH": {
-     "mu": 34.57,
+     "mu": 35.19,
      "ref": true
     }
    },
    "near": [
     {
      "m": "ttA",
-     "side": "O",
-     "line": 75.5,
-     "odds": 267,
-     "p": 0.2929,
-     "ev": 0.0749,
-     "ref_p": 0.2933,
-     "play": true
-    },
-    {
-     "m": "ttH",
      "side": "U",
-     "line": 73.5,
-     "odds": -120,
-     "p": 0.5425,
-     "ev": -0.0053,
+     "line": 51.5,
+     "odds": 534,
+     "p": 0.1714,
+     "ev": 0.0869,
      "ref_p": null,
      "play": false
     },
     {
      "m": "total",
-     "side": "O",
-     "line": 134.5,
-     "odds": -230,
-     "p": 0.6763,
-     "ev": -0.0296,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 32.5,
-     "odds": -120,
-     "p": 0.5209,
-     "ev": -0.045,
-     "ref_p": 0.5042,
-     "play": false
-    },
-    {
-     "m": "h1total",
      "side": "U",
-     "line": 67.5,
-     "odds": -110,
-     "p": 0.4903,
-     "ev": -0.064,
-     "ref_p": 0.5021,
-     "play": false
-    },
-    {
-     "m": "h1ttH",
-     "side": "O",
-     "line": 34.5,
-     "odds": -120,
-     "p": 0.5102,
-     "ev": -0.0646,
-     "ref_p": 0.5042,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "ttA",
-     "side": "O",
-     "line": 75.5,
-     "odds": 267,
-     "p": 0.2929,
-     "ev": 0.0749,
-     "ref_p": 0.2933,
-     "solo": false,
-     "u": 0.5,
-     "v": 2
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "HrLk4B5lI9fKaUuNjxDg",
-   "commence": "2026-12-09T01:00:00.000Z",
-   "away": "Texas San Antonio Roadrunners",
-   "home": "Southern Methodist Mustangs",
-   "date": "2026-12-08",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 158.32,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 69.86,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 88.33,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 75.43,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 32.89,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 42.81,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 31.5,
-     "odds": -125,
-     "p": 0.6023,
-     "ev": 0.0841,
-     "ref_p": null,
-     "play": true
-    },
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 74.5,
-     "odds": -120,
-     "p": 0.5521,
-     "ev": 0.0121,
+     "line": 124.5,
+     "odds": 300,
+     "p": 0.2564,
+     "ev": 0.0256,
      "ref_p": null,
      "play": false
     },
     {
      "m": "ttH",
      "side": "U",
-     "line": 92.5,
-     "odds": -218,
-     "p": 0.6782,
-     "ev": -0.0107,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "total",
-     "side": "O",
-     "line": 150.5,
-     "odds": -238,
-     "p": 0.6907,
-     "ev": -0.0191,
+     "line": 75.5,
+     "odds": -134,
+     "p": 0.5711,
+     "ev": -0.0026,
      "ref_p": null,
      "play": false
     },
     {
      "m": "h1ttH",
-     "side": "O",
-     "line": 42.5,
+     "side": "U",
+     "line": 35.5,
      "odds": -120,
-     "p": 0.5249,
-     "ev": -0.0377,
+     "p": 0.5322,
+     "ev": -0.0244,
      "ref_p": 0.5188,
      "play": false
     },
     {
-     "m": "ttA",
-     "side": "O",
-     "line": 70.5,
-     "odds": -101,
-     "p": 0.4797,
-     "ev": -0.0454,
-     "ref_p": null,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 31.5,
-     "odds": -125,
-     "p": 0.6023,
-     "ev": 0.0841,
-     "ref_p": null,
-     "solo": false,
-     "u": 1.0,
-     "v": 2
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "0KoeZ8IcZbnLvpvvzm2T",
-   "commence": "2026-12-09T02:00:00.000Z",
-   "away": "Queens Royals",
-   "home": "Colorado State Rams",
-   "date": "2026-12-08",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 165.5,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 78.5,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 77.44,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 82.83,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 36.5,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 41.97,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 90.5,
-     "odds": -160,
-     "p": 0.7976,
-     "ev": 0.2961,
-     "ref_p": null,
-     "play": true
-    },
-    {
-     "m": "total",
-     "side": "O",
-     "line": 157.5,
-     "odds": -245,
-     "p": 0.6945,
-     "ev": -0.022,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 36.5,
-     "odds": -115,
-     "p": 0.5167,
-     "ev": -0.034,
-     "ref_p": 0.5,
-     "play": false
-    },
-    {
-     "m": "ttA",
-     "side": "O",
-     "line": 75.5,
-     "odds": -150,
-     "p": 0.5793,
-     "ev": -0.0345,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 42.5,
-     "odds": -125,
-     "p": 0.5266,
-     "ev": -0.0522,
-     "ref_p": null,
-     "play": false
-    },
-    {
      "m": "h1total",
-     "side": "O",
-     "line": 78.5,
+     "side": "U",
+     "line": 64.5,
      "odds": -120,
-     "p": 0.5117,
-     "ev": -0.0619,
-     "ref_p": 0.5,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 90.5,
-     "odds": -160,
-     "p": 0.7976,
-     "ev": 0.2961,
-     "ref_p": null,
-     "solo": false,
-     "u": 2.0,
-     "v": 2
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "3cMzBDs4WPhhK6SmArcj",
-   "commence": "2026-12-09T02:00:00.000Z",
-   "away": "Maine Black Bears",
-   "home": "DePaul",
-   "date": "2026-12-08",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 133.18,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 63.41,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 51.41,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 81.6,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 22.74,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 40.43,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 62.5,
-     "odds": -110,
-     "p": 0.5509,
-     "ev": 0.0518,
-     "ref_p": null,
-     "play": true
-    },
-    {
-     "m": "h1ttH",
-     "side": "O",
-     "line": 37.5,
-     "odds": -190,
-     "p": 0.6805,
-     "ev": 0.0387,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 86.5,
-     "odds": -229,
-     "p": 0.7052,
-     "ev": 0.0132,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttA",
-     "side": "O",
-     "line": 58.5,
-     "odds": 306,
-     "p": 0.2484,
-     "ev": 0.0086,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "total",
-     "side": "U",
-     "line": 129.5,
-     "odds": 140,
-     "p": 0.4055,
-     "ev": -0.0267,
-     "ref_p": null,
+     "p": 0.5287,
+     "ev": -0.0308,
+     "ref_p": 0.5101,
      "play": false
     },
     {
      "m": "h1ttA",
-     "side": "O",
-     "line": 21.5,
-     "odds": -191,
-     "p": 0.5931,
-     "ev": -0.0964,
-     "ref_p": null,
+     "side": "U",
+     "line": 28.5,
+     "odds": -110,
+     "p": 0.4994,
+     "ev": -0.0467,
+     "ref_p": 0.5042,
      "play": false
     }
    ],
    "plays": [
     {
-     "m": "h1total",
-     "side": "O",
-     "line": 62.5,
-     "odds": -110,
-     "p": 0.5509,
-     "ev": 0.0518,
+     "m": "ttA",
+     "side": "U",
+     "line": 55.5,
+     "odds": 263,
+     "p": 0.2893,
+     "ev": 0.0501,
      "ref_p": null,
      "solo": false,
      "u": 0.5,
-     "v": 2
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "PILc12z5QtMh7afY0XWN",
-   "commence": "2026-12-09T03:00:00.000Z",
-   "away": "Mercer Bears",
-   "home": "Arizona State",
-   "date": "2026-12-08",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 151.57,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 72.5,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 65.77,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 85.75,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 30.89,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 41.43,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 30.5,
-     "odds": -105,
-     "p": 0.5409,
-     "ev": 0.0561,
-     "ref_p": 0.5239,
-     "play": true
-    },
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 71.5,
-     "odds": -120,
-     "p": 0.5549,
-     "ev": 0.0173,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 90.5,
-     "odds": -233,
-     "p": 0.6999,
-     "ev": 0.0002,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "total",
-     "side": "O",
-     "line": 147.5,
-     "odds": -166,
-     "p": 0.604,
-     "ev": -0.0322,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttA",
-     "side": "O",
-     "line": 65.5,
-     "odds": -115,
-     "p": 0.5147,
-     "ev": -0.0377,
-     "ref_p": 0.5116,
-     "play": false
-    },
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 44.5,
-     "odds": -245,
-     "p": 0.6772,
-     "ev": -0.0464,
-     "ref_p": null,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 30.5,
-     "odds": -105,
-     "p": 0.5409,
-     "ev": 0.0561,
-     "ref_p": 0.5239,
-     "solo": false,
-     "u": 0.5,
-     "v": 2
+     "v": 3
     }
    ],
    "final": null

@@ -199,7 +199,7 @@ def build(h, now):
             run += p["pl"] * M.UNIT; eq.append(round(run, 2))
     recent = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"]) for g in sorted(G, key=lambda g: g["commence"], reverse=True)
               for p in g["plays"] if "res" in p][:60]
-    out = {"updated": now.isoformat(), "bankroll": round(bank, 2), "unit": M.UNIT, "record": rec, "equity": eq,
+    out = {"updated": now.isoformat(), "scanned": sum(1 for g in G if g["date"] == today), "bankroll": round(bank, 2), "unit": M.UNIT, "record": rec, "equity": eq,
            "calibration": cal, "recent": recent, "today": [g for g in G if g["date"] == today and g["plays"]],
            "ungraded": sum(1 for g in G if not g.get("final") and g["plays"] and pt_utc(g["commence"]) < now - dt.timedelta(hours=8))}
     json.dump(out, open("docs/data.json", "w"), indent=1)

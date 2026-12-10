@@ -9175,7 +9175,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 75,
+    "h": 76,
+    "a1": 31,
+    "h1": 42
+   }
   },
   "JecKQaAIJLj8dkbry2B7": {
    "id": "JecKQaAIJLj8dkbry2B7",
@@ -9273,7 +9278,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 77,
+    "a1": 33,
+    "h1": 34
+   }
   },
   "IEI5j7YlScpgb0GVfYTr": {
    "id": "IEI5j7YlScpgb0GVfYTr",
@@ -12633,9 +12643,65 @@
    ],
    "plays": [],
    "final": null
+  },
+  "ThhouzfipnVd38uxTRds": {
+   "id": "ThhouzfipnVd38uxTRds",
+   "commence": "2026-12-10T21:00:00.000Z",
+   "away": "Lamar Cardinals",
+   "home": "Portland",
+   "date": "2026-12-10",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 161.32,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 80.73,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 161.5,
+     "odds": -110,
+     "p": 0.5258,
+     "ev": 0.0038,
+     "ref_p": 0.5054,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 85.5,
+     "odds": -241,
+     "p": 0.7093,
+     "ev": 0.0037,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 83.5,
+     "odds": -181,
+     "p": 0.6357,
+     "ev": -0.0131,
+     "ref_p": null,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
   }
  },
  "meta": {
-  "fetched_until": "2026-12-10T12:37:25.000Z"
+  "fetched_until": "2026-12-10T22:49:14.000Z"
  }
 }

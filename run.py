@@ -1,4 +1,4 @@
-import os, json, time, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
+import os, json, gzip, time, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
 from statistics import median
 from zoneinfo import ZoneInfo
 import model as M
@@ -10,6 +10,7 @@ BOOKS = os.environ.get("BOOKS", "draftkings,fanduel,betmgm")
 TARGET = os.environ.get("TARGET_BOOKS", "draftkings,fanduel,betmgm").split(",")
 REF = os.environ.get("REF_BOOKS", BOOKS).split(",")
 API = "https://api.sportsgameodds.com/v2/events"
+MODE = os.environ.get("MODE", "daily")           # "closing" = late re-price of games that already have plays
 MAX_GAMES = int(os.environ.get("MAX_GAMES", "55"))   # each game returned costs 1 of your 2,500 monthly objects
 MK = {"points-all-game-ou": "total", "points-all-1h-ou": "h1total", "points-away-game-ou": "ttA",
       "points-home-game-ou": "ttH", "points-away-1h-ou": "h1ttA", "points-home-1h-ou": "h1ttH"}
@@ -171,7 +172,8 @@ def price_game(ev, cal):
                 if e > M.MAX_EV: glitch += 1
                 elif s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
                     cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4), "ev": round(e, 4),
-                                  "ref_p": None if refp is None else round(refp, 4), "d": d, "solo": solo})
+                                  "ref_p": None if refp is None else round(refp, 4), "d": d, "solo": solo,
+                                  "nv0": None if ("O" not in s or "U" not in s) else round(devig(s) if side == "O" else 1 - devig(s), 4)})
     best = {}
     for c in cands:
         if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c
@@ -185,7 +187,52 @@ def price_game(ev, cal):
         if c["m"] not in nb or c["ev"] > nb[c["m"]]["ev"]: nb[c["m"]] = c
     span = {m: [min(v), max(v)] for m, v in L[book].items()}
     longest = max((pr for v in L[book].values() for s in v.values() for pr in s.values()), default=0)
-    return {"book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": sorted(bad), "near": sorted(nb.values(), key=lambda c: -c["ev"]), "span": span, "longest": longest, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+    return {"L": L, "book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": sorted(bad), "near": sorted(nb.values(), key=lambda c: -c["ev"]), "span": span, "longest": longest, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+
+def save_snapshots(day, entries):
+    """Keep every rung from every book (compact, gzipped) so ideas can be back-tested on all of them later."""
+    if not entries: return
+    os.makedirs("data/snapshots", exist_ok=True)
+    path = f"data/snapshots/{day}.json.gz"
+    old = []
+    if os.path.exists(path):
+        try: old = json.load(gzip.open(path, "rt"))
+        except Exception: old = []
+    have = {e["id"] for e in old}
+    with gzip.open(path, "wt") as fh: json.dump(old + [e for e in entries if e["id"] not in have], fh, separators=(",", ":"))
+
+def closing(h, now):
+    """Late price check: for games with plays that have not started, re-fetch and record where each pick's market moved."""
+    todo = [g for g in h["games"].values() if g["plays"] and not g.get("final") and pt_utc(g["commence"]) > now and len(g["id"]) == 20][:20]
+    if not todo: print("closing check: no unstarted games with plays"); return
+    data = []
+    for i in range(0, len(todo), 10):
+        q = dict(eventIDs=",".join(g["id"] for g in todo[i:i + 10]), bookmakerID=BOOKS, includeAltLines="true", oddID=ODDIDS)
+        try: data += get(**q).get("data", [])
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                q.pop("oddID"); data += get(**q).get("data", [])
+            else: raise
+    n = 0
+    for e in data:
+        g = h["games"].get(e["eventID"])
+        if not g or pt_utc(g["commence"]) <= now: continue
+        L = parse(e); tgt = L.get(g["book"], {})
+        g["close_mu"] = {}
+        for m, lad in tgt.items():
+            refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != g["book"] and m in L.get(b, {})) if x is not None]
+            mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
+            if mu is not None: g["close_mu"][m] = round(mu, 2)
+        for p in g["plays"]:
+            row = tgt.get(p["m"], {}).get(p["line"]); c = {"t": iso(now)}
+            if row and p["side"] in row:
+                c["odds"] = row[p["side"]]
+                c["clvp"] = round(M.dec(p["odds"]) / M.dec(c["odds"]) - 1, 4)           # >0: we got a better price than the late price
+                if "O" in row and "U" in row:
+                    nv = devig(row) if p["side"] == "O" else 1 - devig(row); c["nv"] = round(nv, 4)
+                    if p.get("nv0") is not None: c["clv"] = round(nv - p["nv0"], 4)       # >0: market moved toward our pick
+            p["close"] = c; n += 1
+    print(f"closing check: updated {n} plays across {len(data)} games")
 
 def build(h, now):
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
@@ -199,7 +246,8 @@ def build(h, now):
             run += p["pl"] * M.UNIT; eq.append(round(run, 2))
     recent = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"]) for g in sorted(G, key=lambda g: g["commence"], reverse=True)
               for p in g["plays"] if "res" in p][:60]
-    out = {"updated": now.isoformat(), "scanned": sum(1 for g in G if g["date"] == today), "bankroll": round(bank, 2), "unit": M.UNIT, "record": rec, "equity": eq,
+    cl = [p["close"]["clv"] for g in G for p in g["plays"] if p.get("close", {}).get("clv") is not None]
+    out = {"clv": {"n": len(cl), "avg": round(sum(cl) / len(cl), 4) if cl else None, "pos": sum(1 for x in cl if x > 0)}, "updated": now.isoformat(), "scanned": sum(1 for g in G if g["date"] == today), "bankroll": round(bank, 2), "unit": M.UNIT, "record": rec, "equity": eq,
            "calibration": cal, "recent": recent, "today": [g for g in G if g["date"] == today and g["plays"]],
            "ungraded": sum(1 for g in G if not g.get("final") and g["plays"] and pt_utc(g["commence"]) < now - dt.timedelta(hours=8))}
     json.dump(out, open("docs/data.json", "w"), indent=1)
@@ -215,6 +263,10 @@ def main(now=None):
     os.makedirs("data", exist_ok=True); os.makedirs("docs", exist_ok=True)
     h = json.load(open(HIST)) if os.path.exists(HIST) else {"games": {}}
     meta = h.setdefault("meta", {})
+    if MODE == "closing":
+        try: closing(h, now)
+        except Exception as ex: print("closing check failed:", ex)
+        json.dump(h, open(HIST, "w"), indent=1); build(h, now); return
     grade(h, now)
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
     start = max(now, pt_utc(meta["fetched_until"])) if meta.get("fetched_until") else now
@@ -225,7 +277,7 @@ def main(now=None):
         stopped = True
         print(f"STOP: odds feed refused the request (HTTP {ex.code}). Key came from secret {KEY_SRC}, length {len(KEY)}. Check the key / monthly allowance." if ex.code in STOP_CODES else f"odds fetch failed: {ex}")
     except Exception as ex: stopped = True; print("odds fetch failed:", ex)
-    pool, new_ids = [], []
+    pool, new_ids, snaps = [], [], []
     for e in evs:
         eid = e["eventID"]
         if eid in h["games"]: continue
@@ -238,6 +290,8 @@ def main(now=None):
         h["games"][eid] = {"id": eid, "commence": tip, "away": away, "home": home, "date": pt_utc(tip).astimezone(ET).strftime("%Y-%m-%d"),
                            "book": r["book"], "proj": r["proj"], "near": r["near"], "plays": [], "final": None}
         pool += [(eid, c) for c in r["cands"]]; new_ids.append(eid)
+        snaps.append({"id": eid, "tip": tip, "away": away, "home": home, "t": iso(now),
+                      "b": {b: {m: [[pt, s.get("O"), s.get("U")] for pt, s in sorted(lad.items())] for m, lad in mk.items()} for b, mk in r["L"].items()}})
     if not stopped:
         capped = len(evs) >= MAX_GAMES
         meta["fetched_until"] = max((e["status"]["startsAt"] for e in evs), default=iso(end)) if capped else iso(end)
@@ -256,6 +310,7 @@ def main(now=None):
     for gid in new_ids:
         g = h["games"][gid]
         for n in g.get("near", []): n["play"] = any(p["m"] == n["m"] and p["side"] == n["side"] and p["line"] == n["line"] for p in g["plays"])
+    save_snapshots(now.astimezone(ET).strftime("%Y-%m-%d"), snaps)
     json.dump(h, open(HIST, "w"), indent=1)
     build(h, now)
     print(f"events {len(evs)}, new games priced {len(new_ids)}, new plays {sum(per.values())}, new units {new_u}")

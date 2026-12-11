@@ -15084,10 +15084,25 @@
      "solo": false,
      "nv0": 0.3126,
      "u": 0.5,
-     "v": 3
+     "v": 3,
+     "close": {
+      "t": "2026-12-11T23:31:59.000Z",
+      "odds": 194,
+      "clvp": 0.017,
+      "nv": 0.3179,
+      "clv": 0.0053
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "total": 136.68,
+    "h1total": 62.94,
+    "ttA": 69.94,
+    "ttH": 67.14,
+    "h1ttA": 32.03,
+    "h1ttH": 30.57
+   }
   },
   "Gp0PL651raCKc5LiJO2c": {
    "id": "Gp0PL651raCKc5LiJO2c",

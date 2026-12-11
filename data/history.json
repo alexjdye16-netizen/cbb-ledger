@@ -12876,7 +12876,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 79,
+    "h": 88,
+    "a1": 38,
+    "h1": 48
+   }
   },
   "1BtH6WlOR1RbsnT0vjfL": {
    "id": "1BtH6WlOR1RbsnT0vjfL",
@@ -12974,7 +12979,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 60,
+    "h": 77,
+    "a1": 25,
+    "h1": 41
+   }
   },
   "2MhhtuBokLk1FCUeL1eF": {
    "id": "2MhhtuBokLk1FCUeL1eF",
@@ -13090,10 +13100,18 @@
       "clvp": 0.1424,
       "nv": 0.2717,
       "clv": 0.0338
-     }
+     },
+     "act": 54,
+     "res": "W",
+     "pl": 1.465
     }
    ],
-   "final": null,
+   "final": {
+    "a": 54,
+    "h": 78,
+    "a1": 33,
+    "h1": 45
+   },
    "close_mu": {
     "total": 136.85,
     "h1total": 64.61,
@@ -13199,7 +13217,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 84,
+    "h": 74,
+    "a1": 44,
+    "h1": 35
+   }
   },
   "PnOo8yVMNhEvyWzJ2jXY": {
    "id": "PnOo8yVMNhEvyWzJ2jXY",
@@ -13297,7 +13320,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 60,
+    "h": 63,
+    "a1": 29,
+    "h1": 28
+   }
   },
   "VNeFANYebrxp2dsVXSzU": {
    "id": "VNeFANYebrxp2dsVXSzU",
@@ -13395,7 +13423,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 69,
+    "h": 84,
+    "a1": 38,
+    "h1": 47
+   }
   },
   "hsbjVNS80Qvve5fCS4dC": {
    "id": "hsbjVNS80Qvve5fCS4dC",
@@ -13511,10 +13544,18 @@
       "clvp": -0.0568,
       "nv": 0.1769,
       "clv": -0.0106
-     }
+     },
+     "act": 51,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 51,
+    "h": 83,
+    "a1": 27,
+    "h1": 46
+   },
    "close_mu": {
     "total": 132.85,
     "ttA": 49.35,
@@ -13620,7 +13661,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 73,
+    "h": 61,
+    "a1": 32,
+    "h1": 23
+   }
   },
   "pIT5ZoGkobfcJFHZB9Nd": {
    "id": "pIT5ZoGkobfcJFHZB9Nd",
@@ -13718,7 +13764,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 68,
+    "h": 83,
+    "a1": 32,
+    "h1": 43
+   }
   },
   "AT8QGF8FyYDfR7llTOPq": {
    "id": "AT8QGF8FyYDfR7llTOPq",
@@ -13816,7 +13867,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 68,
+    "h": 76,
+    "a1": 27,
+    "h1": 38
+   }
   },
   "HEUE4vBPb5P7N65480P7": {
    "id": "HEUE4vBPb5P7N65480P7",
@@ -13914,7 +13970,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 59,
+    "h": 88,
+    "a1": 35,
+    "h1": 47
+   }
   },
   "nAGMbIvtxNZcpZQeDR42": {
    "id": "nAGMbIvtxNZcpZQeDR42",
@@ -14012,7 +14073,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 71,
+    "h": 61,
+    "a1": 41,
+    "h1": 26
+   }
   },
   "vkc4WMVkTUUEUJWNqZhP": {
    "id": "vkc4WMVkTUUEUJWNqZhP",
@@ -14110,7 +14176,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 75,
+    "h": 82,
+    "a1": 36,
+    "h1": 40
+   }
   },
   "WecsfcpowcDGYCfxMMYH": {
    "id": "WecsfcpowcDGYCfxMMYH",
@@ -14208,7 +14279,12 @@
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 81,
+    "h": 51,
+    "a1": 31,
+    "h1": 24
+   }
   },
   "NjcIGksW21QlHhpfrt5k": {
    "id": "NjcIGksW21QlHhpfrt5k",
@@ -14306,10 +14382,1401 @@
     }
    ],
    "plays": [],
+   "final": {
+    "a": 62,
+    "h": 77,
+    "a1": 26,
+    "h1": 34
+   }
+  },
+  "tYl3kLdjtVEpqAmRlmYl": {
+   "id": "tYl3kLdjtVEpqAmRlmYl",
+   "commence": "2026-12-11T17:00:00.000Z",
+   "away": "Denver",
+   "home": "Texas San Antonio Roadrunners",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 66.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.65,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 73.77,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.81,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 33.74,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 145.5,
+     "odds": -105,
+     "p": 0.5069,
+     "ev": -0.0104,
+     "ref_p": 0.4859,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 73.5,
+     "odds": -110,
+     "p": 0.5172,
+     "ev": -0.0126,
+     "ref_p": 0.4884,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 66.5,
+     "odds": -110,
+     "p": 0.5152,
+     "ev": -0.0164,
+     "ref_p": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 33.5,
+     "odds": -115,
+     "p": 0.5094,
+     "ev": -0.0476,
+     "ref_p": 0.4854,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 72.5,
+     "odds": -115,
+     "p": 0.509,
+     "ev": -0.0484,
+     "ref_p": 0.4933,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": -125,
+     "p": 0.5256,
+     "ev": -0.0539,
+     "ref_p": 0.5188,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "4AmtisDHSpTV4skKLbIJ": {
+   "id": "4AmtisDHSpTV4skKLbIJ",
+   "commence": "2026-12-12T00:00:00.000Z",
+   "away": "Tennessee State Tigers",
+   "home": "Western Illinois Leathernecks",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.82,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.6,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.21,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.26,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 31.19,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 146.5,
+     "odds": -115,
+     "p": 0.5358,
+     "ev": 0.0018,
+     "ref_p": 0.5108,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 78.5,
+     "odds": -105,
+     "p": 0.5112,
+     "ev": -0.0019,
+     "ref_p": 0.4958,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 69.5,
+     "odds": -176,
+     "p": 0.621,
+     "ev": -0.0262,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -105,
+     "p": 0.4913,
+     "ev": -0.0408,
+     "ref_p": 0.4854,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 68.5,
+     "odds": -120,
+     "p": 0.5152,
+     "ev": -0.0554,
+     "ref_p": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 30.5,
+     "odds": -105,
+     "p": 0.4822,
+     "ev": -0.0585,
+     "ref_p": null,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "TpSGJICAtQrp2ojm1rv6": {
+   "id": "TpSGJICAtQrp2ojm1rv6",
+   "commence": "2026-12-12T00:00:00.000Z",
+   "away": "South Carolina State Bulldogs",
+   "home": "Northern Kentucky",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.96,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.95,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.79,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 77.21,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.03,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 36.11,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 80.5,
+     "odds": -184,
+     "p": 0.6597,
+     "ev": 0.0182,
+     "ref_p": 0.6306,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 146.5,
+     "odds": -115,
+     "p": 0.5324,
+     "ev": -0.0047,
+     "ref_p": 0.5108,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -125,
+     "p": 0.5396,
+     "ev": -0.0287,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 61.5,
+     "odds": 286,
+     "p": 0.2478,
+     "ev": -0.0434,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 35.5,
+     "odds": -105,
+     "p": 0.4872,
+     "ev": -0.0488,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 67.5,
+     "odds": -110,
+     "p": 0.4969,
+     "ev": -0.0513,
+     "ref_p": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "Y9cS9fXkjU6EREFCkfN0": {
+   "id": "Y9cS9fXkjU6EREFCkfN0",
+   "commence": "2026-12-12T00:00:00.000Z",
+   "away": "Army Black Knights",
+   "home": "Columbia Lions",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 138.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 64.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 63.5,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.56,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 29.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.97,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 56.5,
+     "odds": 306,
+     "p": 0.257,
+     "ev": 0.0435,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 138.5,
+     "odds": -115,
+     "p": 0.5315,
+     "ev": -0.0063,
+     "ref_p": 0.5108,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 75.5,
+     "odds": -134,
+     "p": 0.5669,
+     "ev": -0.01,
+     "ref_p": 0.5385,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 34.5,
+     "odds": -105,
+     "p": 0.4955,
+     "ev": -0.0326,
+     "ref_p": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 64.5,
+     "odds": -115,
+     "p": 0.5152,
+     "ev": -0.0367,
+     "ref_p": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 29.5,
+     "odds": -110,
+     "p": 0.4956,
+     "ev": -0.0539,
+     "ref_p": 0.4896,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "w3JFiyZnW5U2DCIsklFu": {
+   "id": "w3JFiyZnW5U2DCIsklFu",
+   "commence": "2026-12-12T00:00:00.000Z",
+   "away": "North Carolina Greensboro Spartans",
+   "home": "North Carolina State Wolfpack",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.85,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 70.95,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 62.31,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 86.21,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.17,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 42.17,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 90.5,
+     "odds": -221,
+     "p": 0.6968,
+     "ev": 0.012,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 55.5,
+     "odds": 273,
+     "p": 0.2632,
+     "ev": -0.0181,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 148.5,
+     "odds": -109,
+     "p": 0.5105,
+     "ev": -0.0212,
+     "ref_p": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 42.5,
+     "odds": -125,
+     "p": 0.5432,
+     "ev": -0.0222,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 28.5,
+     "odds": -105,
+     "p": 0.4854,
+     "ev": -0.0523,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 70.5,
+     "odds": -115,
+     "p": 0.5032,
+     "ev": -0.0593,
+     "ref_p": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "96v23Ztw6IxKkjvinR9B": {
+   "id": "96v23Ztw6IxKkjvinR9B",
+   "commence": "2026-12-12T00:30:00.000Z",
+   "away": "North Carolina Central Eagles",
+   "home": "Drake Bulldogs",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 138.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 64.45,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 60.09,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 77.91,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 27.5,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 36.57,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 52.5,
+     "odds": 332,
+     "p": 0.2387,
+     "ev": 0.0313,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 126.5,
+     "odds": 300,
+     "p": 0.2538,
+     "ev": 0.0151,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 36.5,
+     "odds": -105,
+     "p": 0.5195,
+     "ev": 0.0143,
+     "ref_p": 0.4958,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 82.5,
+     "odds": -240,
+     "p": 0.7073,
+     "ev": 0.002,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 64.5,
+     "odds": -115,
+     "p": 0.5171,
+     "ev": -0.0333,
+     "ref_p": 0.5021,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 27.5,
+     "odds": -110,
+     "p": 0.4937,
+     "ev": -0.0575,
+     "ref_p": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "2X1LxiiKK35mCVbjps7A": {
+   "id": "2X1LxiiKK35mCVbjps7A",
+   "commence": "2026-12-12T01:00:00.000Z",
+   "away": "Tennessee Volunteers",
+   "home": "Purdue Boilermakers",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 136.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 62.93,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.35,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.23,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 30.26,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 25.5,
+     "odds": 321,
+     "p": 0.2572,
+     "ev": 0.083,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 124.5,
+     "odds": 300,
+     "p": 0.2538,
+     "ev": 0.0151,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 63.5,
+     "odds": -115,
+     "p": 0.5381,
+     "ev": 0.006,
+     "ref_p": 0.5101,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 61.5,
+     "odds": 321,
+     "p": 0.2309,
+     "ev": -0.0281,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 35.5,
+     "odds": -244,
+     "p": 0.6866,
+     "ev": -0.032,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 70.5,
+     "odds": -218,
+     "p": 0.6587,
+     "ev": -0.0391,
+     "ref_p": 0.6242,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 27.5,
+     "odds": 199,
+     "p": 0.3619,
+     "ev": 0.0821,
+     "ref_p": null,
+     "solo": false,
+     "nv0": 0.3126,
+     "u": 0.5,
+     "v": 3
+    }
+   ],
+   "final": null
+  },
+  "Gp0PL651raCKc5LiJO2c": {
+   "id": "Gp0PL651raCKc5LiJO2c",
+   "commence": "2026-12-12T01:00:00.000Z",
+   "away": "Wyoming Cowboys",
+   "home": "Colorado State Rams",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 148.5,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 70.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.4,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.58,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.11,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 35.33,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 148.5,
+     "odds": -107,
+     "p": 0.5192,
+     "ev": 0.0044,
+     "ref_p": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": -214,
+     "p": 0.6662,
+     "ev": -0.0225,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 78.5,
+     "odds": -219,
+     "p": 0.6709,
+     "ev": -0.0227,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 37.5,
+     "odds": -200,
+     "p": 0.6491,
+     "ev": -0.0263,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 78.5,
+     "odds": -240,
+     "p": 0.6831,
+     "ev": -0.0323,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 70.5,
+     "odds": -115,
+     "p": 0.5152,
+     "ev": -0.0367,
+     "ref_p": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "M3B3jHm6EiXeevB1ClP3": {
+   "id": "M3B3jHm6EiXeevB1ClP3",
+   "commence": "2026-12-12T01:00:00.000Z",
+   "away": "Grand Canyon Antelopes",
+   "home": "Memphis",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 161.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.18,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 81.7,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 75.89,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 38.26,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 41.5,
+     "odds": -223,
+     "p": 0.7062,
+     "ev": 0.0229,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 86.5,
+     "odds": -245,
+     "p": 0.7148,
+     "ev": 0.0065,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 40.5,
+     "odds": -224,
+     "p": 0.6942,
+     "ev": 0.0041,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 168.5,
+     "odds": -215,
+     "p": 0.6847,
+     "ev": 0.0031,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 76.5,
+     "odds": -120,
+     "p": 0.54,
+     "ev": -0.0101,
+     "ref_p": 0.5101,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 84.5,
+     "odds": -238,
+     "p": 0.6784,
+     "ev": -0.0366,
+     "ref_p": null,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "UrB5FebNuE18Inqy9b1X": {
+   "id": "UrB5FebNuE18Inqy9b1X",
+   "commence": "2026-12-12T01:30:00.000Z",
+   "away": "Wichita State Shockers",
+   "home": "Kansas State",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 154.82,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 72.89,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.4,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.31,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 38.03,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 34.5,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 35.5,
+     "odds": -132,
+     "p": 0.5825,
+     "ev": 0.0238,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 155.5,
+     "odds": -111,
+     "p": 0.5358,
+     "ev": 0.0186,
+     "ref_p": 0.5108,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 73.5,
+     "odds": -115,
+     "p": 0.54,
+     "ev": 0.0095,
+     "ref_p": 0.5101,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 41.5,
+     "odds": -234,
+     "p": 0.7034,
+     "ev": 0.004,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 79.5,
+     "odds": 109,
+     "p": 0.4795,
+     "ev": 0.0022,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 78.5,
+     "odds": -228,
+     "p": 0.6932,
+     "ev": -0.0027,
+     "ref_p": null,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "3oIWHWK3QdZKlPOTiEx7": {
+   "id": "3oIWHWK3QdZKlPOTiEx7",
+   "commence": "2026-12-12T02:30:00.000Z",
+   "away": "Lamar Cardinals",
+   "home": "Oregon State",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 167.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 79.11,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 76.28,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 90.82,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 44.19,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 95.5,
+     "odds": -219,
+     "p": 0.7108,
+     "ev": 0.0354,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 172.5,
+     "odds": -180,
+     "p": 0.651,
+     "ev": 0.0127,
+     "ref_p": 0.6231,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 35.5,
+     "odds": 100,
+     "p": 0.487,
+     "ev": -0.026,
+     "ref_p": 0.4812,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 43.5,
+     "odds": -115,
+     "p": 0.5178,
+     "ev": -0.032,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 80.5,
+     "odds": -240,
+     "p": 0.6749,
+     "ev": -0.0438,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 78.5,
+     "odds": -110,
+     "p": 0.4904,
+     "ev": -0.0637,
+     "ref_p": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "VPtGEzFPTxpFNde6rwNi": {
+   "id": "VPtGEzFPTxpFNde6rwNi",
+   "commence": "2026-12-12T02:30:00.000Z",
+   "away": "Prairie View A&M Panthers",
+   "home": "San Diego Toreros",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 137.68,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 65.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 59.4,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 78.28,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 27.57,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 37.74,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 78.5,
+     "odds": -115,
+     "p": 0.5372,
+     "ev": 0.0043,
+     "ref_p": 0.5095,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 27.5,
+     "odds": -105,
+     "p": 0.5106,
+     "ev": -0.0031,
+     "ref_p": 0.5042,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 137.5,
+     "odds": -109,
+     "p": 0.5148,
+     "ev": -0.0128,
+     "ref_p": 0.4946,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 37.5,
+     "odds": -110,
+     "p": 0.5094,
+     "ev": -0.0275,
+     "ref_p": 0.4854,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 51.5,
+     "odds": 323,
+     "p": 0.2294,
+     "ev": -0.0296,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 65.5,
+     "odds": -120,
+     "p": 0.5152,
+     "ev": -0.0554,
+     "ref_p": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "Fd7dUfCYGKVAd1HJOEJE": {
+   "id": "Fd7dUfCYGKVAd1HJOEJE",
+   "commence": "2026-12-12T03:00:00.000Z",
+   "away": "Northern Iowa Panthers",
+   "home": "UC Irvine Anteaters",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.82,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.94,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 67.22,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.68,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.11,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 37.5,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 37.5,
+     "odds": -110,
+     "p": 0.5236,
+     "ev": -0.0005,
+     "ref_p": 0.5,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 62.5,
+     "odds": 194,
+     "p": 0.3344,
+     "ev": -0.017,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 82.5,
+     "odds": -191,
+     "p": 0.6416,
+     "ev": -0.0225,
+     "ref_p": 0.618,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 146.5,
+     "odds": -110,
+     "p": 0.5112,
+     "ev": -0.024,
+     "ref_p": 0.4946,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 68.5,
+     "odds": -110,
+     "p": 0.4975,
+     "ev": -0.0502,
+     "ref_p": 0.4826,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -105,
+     "p": 0.4817,
+     "ev": -0.0595,
+     "ref_p": 0.4761,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "GvMsG6JZdUsuB0h4VmA4": {
+   "id": "GvMsG6JZdUsuB0h4VmA4",
+   "commence": "2026-12-12T03:00:00.000Z",
+   "away": "Montana State",
+   "home": "San Diego State",
+   "date": "2026-12-11",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 146.0,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 68.94,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 65.69,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.31,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 30.81,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 37.89,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 146.5,
+     "odds": -110,
+     "p": 0.5315,
+     "ev": 0.0147,
+     "ref_p": 0.5108,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 58.5,
+     "odds": 302,
+     "p": 0.2509,
+     "ev": 0.0085,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 38.5,
+     "odds": -125,
+     "p": 0.5597,
+     "ev": 0.0075,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 84.5,
+     "odds": -225,
+     "p": 0.6932,
+     "ev": 0.0013,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 30.5,
+     "odds": -115,
+     "p": 0.5256,
+     "ev": -0.0173,
+     "ref_p": 0.5188,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 68.5,
+     "odds": -105,
+     "p": 0.4975,
+     "ev": -0.0286,
+     "ref_p": 0.4854,
+     "play": false
+    }
+   ],
+   "plays": [],
    "final": null
   }
  },
  "meta": {
-  "fetched_until": "2026-12-11T12:33:35.000Z"
+  "fetched_until": "2026-12-12T12:27:28.000Z"
  }
 }

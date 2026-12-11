@@ -4,9 +4,9 @@
   "avg": 0.0116,
   "pos": 1
  },
- "updated": "2026-12-11T02:38:57.633898+00:00",
- "scanned": 15,
- "bankroll": 80.05,
+ "updated": "2026-12-11T16:27:28.268959+00:00",
+ "scanned": 14,
+ "bankroll": 82.46,
  "unit": 2.5,
  "record": {
   "total": {
@@ -31,11 +31,11 @@
    "st": 5.5
   },
   "ttA": {
-   "W": 0,
-   "L": 5,
+   "W": 1,
+   "L": 6,
    "P": 0,
-   "pl": -3.5,
-   "st": 3.5
+   "pl": -2.535,
+   "st": 4.5
   },
   "h1ttA": {
    "W": 1,
@@ -77,53 +77,105 @@
   81.36,
   80.11,
   81.3,
-  80.05
+  80.05,
+  83.71,
+  82.46
  ],
  "calibration": {
   "total": {
-   "n": 196,
-   "bias": -0.9763775510204085,
-   "sd_res": 16.942801228758988,
-   "mu_shift": -0.6465202702702705,
-   "sd": 16.274529834054075
+   "n": 211,
+   "bias": -1.1479620853080572,
+   "sd_res": 16.782307921154956,
+   "mu_shift": -0.7788424437299037,
+   "sd": 16.17954968670795
   },
   "h1total": {
-   "n": 173,
-   "bias": -0.7260115606936408,
-   "sd_res": 9.904993322602282,
-   "mu_shift": -0.46007326007325955,
-   "sd": 9.697482839484483
+   "n": 187,
+   "bias": -0.5764705882352934,
+   "sd_res": 10.060473029823584,
+   "mu_shift": -0.3756097560975605,
+   "sd": 9.838363244832642
   },
   "ttA": {
-   "n": 194,
-   "bias": -0.5105670103092783,
-   "sd_res": 10.455275693747819,
-   "mu_shift": -0.3369047619047619,
-   "sd": 10.240698652081525
+   "n": 209,
+   "bias": -0.5646889952153109,
+   "sd_res": 10.321828020115888,
+   "mu_shift": -0.38194174757281546,
+   "sd": 10.141614683551087
   },
   "ttH": {
-   "n": 193,
-   "bias": -0.9107253886010366,
-   "sd_res": 9.715592627116001,
-   "mu_shift": -0.599897610921502,
-   "sd": 9.627078871387932
+   "n": 208,
+   "bias": -1.0130769230769234,
+   "sd_res": 9.749324324604489,
+   "mu_shift": -0.6841558441558444,
+   "sd": 9.660723627087634
   },
   "h1ttA": {
-   "n": 172,
-   "bias": 0.10372093023255816,
-   "sd_res": 6.260809888478992,
-   "mu_shift": 0.06558823529411766,
-   "sd": 6.305940098199937
+   "n": 186,
+   "bias": 0.15344086021505385,
+   "sd_res": 6.272937067103012,
+   "mu_shift": 0.09979020979020983,
+   "sd": 6.313125196819293
   },
   "h1ttH": {
-   "n": 172,
-   "bias": -0.7041279069767442,
-   "sd_res": 6.68126505564463,
-   "mu_shift": -0.44525735294117647,
-   "sd": 6.647064101749417
+   "n": 186,
+   "bias": -0.6085483870967743,
+   "sd_res": 6.7412293802470105,
+   "mu_shift": -0.3957692307692308,
+   "sd": 6.698533914716566
   }
  },
  "recent": [
+  {
+   "m": "ttA",
+   "side": "U",
+   "line": 55.5,
+   "odds": 293,
+   "p": 0.2701,
+   "ev": 0.0614,
+   "ref_p": null,
+   "solo": false,
+   "nv0": 0.2379,
+   "u": 0.5,
+   "v": 3,
+   "close": {
+    "t": "2026-12-10T23:45:35.000Z",
+    "odds": 244,
+    "clvp": 0.1424,
+    "nv": 0.2717,
+    "clv": 0.0338
+   },
+   "act": 54,
+   "res": "W",
+   "pl": 1.465,
+   "game": "Long Beach State @ Illinois State Redbirds",
+   "date": "2026-12-10"
+  },
+  {
+   "m": "ttA",
+   "side": "U",
+   "line": 40.5,
+   "odds": 398,
+   "p": 0.2236,
+   "ev": 0.1135,
+   "ref_p": null,
+   "solo": false,
+   "nv0": 0.1875,
+   "u": 0.5,
+   "v": 3,
+   "close": {
+    "t": "2026-12-10T23:45:35.000Z",
+    "odds": 428,
+    "clvp": -0.0568,
+    "nv": 0.1769,
+    "clv": -0.0106
+   },
+   "act": 51,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Maryland Eastern Shore Hawks @ Virginia Tech",
+   "date": "2026-12-10"
+  },
   {
    "m": "ttA",
    "side": "U",
@@ -527,258 +579,116 @@
  ],
  "today": [
   {
-   "id": "2MhhtuBokLk1FCUeL1eF",
-   "commence": "2026-12-11T00:00:00.000Z",
-   "away": "Long Beach State",
-   "home": "Illinois State Redbirds",
-   "date": "2026-12-10",
+   "id": "2X1LxiiKK35mCVbjps7A",
+   "commence": "2026-12-12T01:00:00.000Z",
+   "away": "Tennessee Volunteers",
+   "home": "Purdue Boilermakers",
+   "date": "2026-12-11",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 139.36,
+     "mu": 136.0,
      "ref": true
     },
     "h1total": {
-     "mu": 65.66,
+     "mu": 62.93,
      "ref": true
     },
     "ttA": {
-     "mu": 62.11,
+     "mu": 69.35,
      "ref": true
     },
     "ttH": {
-     "mu": 77.11,
+     "mu": 67.23,
      "ref": true
     },
     "h1ttA": {
-     "mu": 28.96,
+     "mu": 32.33,
      "ref": true
     },
     "h1ttH": {
-     "mu": 36.5,
+     "mu": 30.26,
      "ref": true
     }
    },
    "near": [
     {
-     "m": "ttA",
-     "side": "U",
-     "line": 52.5,
-     "odds": 494,
-     "p": 0.1826,
-     "ev": 0.0846,
-     "ref_p": null,
-     "play": false
-    },
-    {
      "m": "h1ttH",
      "side": "U",
-     "line": 38.5,
-     "odds": -162,
-     "p": 0.6435,
-     "ev": 0.0407,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1total",
-     "side": "U",
-     "line": 66.5,
-     "odds": -120,
-     "p": 0.5534,
-     "ev": 0.0146,
+     "line": 25.5,
+     "odds": 321,
+     "p": 0.2572,
+     "ev": 0.083,
      "ref_p": null,
      "play": false
     },
     {
      "m": "total",
      "side": "U",
-     "line": 130.5,
-     "odds": 230,
-     "p": 0.3069,
-     "ev": 0.0128,
-     "ref_p": 0.2924,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 79.5,
-     "odds": -163,
-     "p": 0.6219,
-     "ev": 0.0035,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttA",
-     "side": "U",
-     "line": 29.5,
-     "odds": -125,
-     "p": 0.53,
-     "ev": -0.0461,
-     "ref_p": 0.5331,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 55.5,
-     "odds": 293,
-     "p": 0.2701,
-     "ev": 0.0614,
-     "ref_p": null,
-     "solo": false,
-     "nv0": 0.2379,
-     "u": 0.5,
-     "v": 3,
-     "close": {
-      "t": "2026-12-10T23:45:35.000Z",
-      "odds": 244,
-      "clvp": 0.1424,
-      "nv": 0.2717,
-      "clv": 0.0338
-     }
-    }
-   ],
-   "final": null,
-   "close_mu": {
-    "total": 136.85,
-    "h1total": 64.61,
-    "ttA": 60.99,
-    "ttH": 76.11,
-    "h1ttA": 28.19,
-    "h1ttH": 36.11
-   }
-  },
-  {
-   "id": "hsbjVNS80Qvve5fCS4dC",
-   "commence": "2026-12-11T00:00:00.000Z",
-   "away": "Maryland Eastern Shore Hawks",
-   "home": "Virginia Tech",
-   "date": "2026-12-10",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 131.85,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 48.62,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 83.02,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 62.55,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 21.97,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 40.5,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 39.5,
-     "odds": 473,
-     "p": 0.1955,
-     "ev": 0.1203,
-     "ref_p": 0.1648,
-     "play": false
-    },
-    {
-     "m": "total",
-     "side": "U",
-     "line": 120.5,
-     "odds": 310,
-     "p": 0.2553,
-     "ev": 0.0468,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 43.5,
-     "odds": -208,
-     "p": 0.6979,
-     "ev": 0.0334,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 23.5,
-     "odds": 148,
-     "p": 0.4083,
-     "ev": 0.0125,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 87.5,
-     "odds": -234,
-     "p": 0.701,
-     "ev": 0.0006,
+     "line": 124.5,
+     "odds": 300,
+     "p": 0.2538,
+     "ev": 0.0151,
      "ref_p": null,
      "play": false
     },
     {
      "m": "h1total",
      "side": "U",
-     "line": 62.5,
+     "line": 63.5,
      "odds": -115,
-     "p": 0.517,
-     "ev": -0.0334,
-     "ref_p": 0.4979,
+     "p": 0.5381,
+     "ev": 0.006,
+     "ref_p": 0.5101,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 61.5,
+     "odds": 321,
+     "p": 0.2309,
+     "ev": -0.0281,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 35.5,
+     "odds": -244,
+     "p": 0.6866,
+     "ev": -0.032,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 70.5,
+     "odds": -218,
+     "p": 0.6587,
+     "ev": -0.0391,
+     "ref_p": 0.6242,
      "play": false
     }
    ],
    "plays": [
     {
-     "m": "ttA",
+     "m": "h1ttH",
      "side": "U",
-     "line": 40.5,
-     "odds": 398,
-     "p": 0.2236,
-     "ev": 0.1135,
+     "line": 27.5,
+     "odds": 199,
+     "p": 0.3619,
+     "ev": 0.0821,
      "ref_p": null,
      "solo": false,
-     "nv0": 0.1875,
+     "nv0": 0.3126,
      "u": 0.5,
-     "v": 3,
-     "close": {
-      "t": "2026-12-10T23:45:35.000Z",
-      "odds": 428,
-      "clvp": -0.0568,
-      "nv": 0.1769,
-      "clv": -0.0106
-     }
+     "v": 3
     }
    ],
-   "final": null,
-   "close_mu": {
-    "total": 132.85,
-    "ttA": 49.35,
-    "ttH": 83.49,
-    "h1total": 63.34,
-    "h1ttA": 22.03,
-    "h1ttH": 41.15
-   }
+   "final": null
   }
  ],
  "ungraded": 0

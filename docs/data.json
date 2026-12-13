@@ -4,9 +4,9 @@
   "avg": 0.0095,
   "pos": 2
  },
- "updated": "2026-12-13T02:34:15.709953+00:00",
- "scanned": 55,
- "bankroll": 81.21,
+ "updated": "2026-12-13T15:57:42.742813+00:00",
+ "scanned": 28,
+ "bankroll": 83.22,
  "unit": 2.5,
  "record": {
   "total": {
@@ -25,10 +25,10 @@
   },
   "h1ttH": {
    "W": 2,
-   "L": 5,
+   "L": 6,
    "P": 0,
-   "pl": -3.1740000000000004,
-   "st": 6.0
+   "pl": -3.6740000000000004,
+   "st": 6.5
   },
   "ttA": {
    "W": 1,
@@ -38,11 +38,11 @@
    "st": 4.5
   },
   "h1ttA": {
-   "W": 1,
+   "W": 3,
    "L": 1,
    "P": 0,
-   "pl": -0.524,
-   "st": 1.5
+   "pl": 0.7809999999999999,
+   "st": 3.0
   },
   "ttH": {
    "W": 1,
@@ -80,53 +80,110 @@
   80.05,
   83.71,
   82.46,
-  81.21
+  81.21,
+  79.96,
+  82.14,
+  83.22
  ],
  "calibration": {
   "total": {
-   "n": 225,
-   "bias": -0.5074222222222226,
-   "sd_res": 17.01475739522177,
-   "mu_shift": -0.3512923076923079,
-   "sd": 16.40875627896188
+   "n": 280,
+   "bias": -0.22982142857142876,
+   "sd_res": 17.073588008818756,
+   "mu_shift": -0.16934210526315802,
+   "sd": 16.564389507716413
   },
   "h1total": {
-   "n": 201,
-   "bias": -0.2753731343283576,
-   "sd_res": 10.248591951340176,
-   "mu_shift": -0.18388704318936835,
-   "sd": 10.008161751947616
+   "n": 252,
+   "bias": -0.08063492063492013,
+   "sd_res": 10.516436404744274,
+   "mu_shift": -0.05772727272727237,
+   "sd": 10.28130813012177
   },
   "ttA": {
-   "n": 223,
-   "bias": -0.3447533632286996,
-   "sd_res": 10.319946216738428,
-   "mu_shift": -0.23801857585139322,
-   "sd": 10.14961219137897
+   "n": 278,
+   "bias": -0.4598920863309353,
+   "sd_res": 10.36411942561726,
+   "mu_shift": -0.33822751322751327,
+   "sd": 10.217689309187415
   },
   "ttH": {
-   "n": 222,
-   "bias": -0.5653153153153155,
-   "sd_res": 9.931418750959688,
-   "mu_shift": -0.3897515527950312,
-   "sd": 9.819751766080346
+   "n": 277,
+   "bias": -0.13259927797833967,
+   "sd_res": 9.969715324624744,
+   "mu_shift": -0.097427055702918,
+   "sd": 9.872590362526985
   },
   "h1ttA": {
-   "n": 200,
-   "bias": 0.2105000000000001,
-   "sd_res": 6.259785726099849,
-   "mu_shift": 0.1403333333333334,
-   "sd": 6.29982143841654
+   "n": 251,
+   "bias": 0.09872509960159367,
+   "sd_res": 6.437795210173083,
+   "mu_shift": 0.07059829059829063,
+   "sd": 6.44634569674723
   },
   "h1ttH": {
-   "n": 200,
-   "bias": -0.3580500000000001,
-   "sd_res": 6.84912206511273,
-   "mu_shift": -0.23870000000000005,
-   "sd": 6.790935054260608
+   "n": 251,
+   "bias": -0.0383665338645419,
+   "sd_res": 7.034005638405157,
+   "mu_shift": -0.027435897435897486,
+   "sd": 6.960602801510977
   }
  },
  "recent": [
+  {
+   "m": "h1ttA",
+   "side": "O",
+   "line": 28.5,
+   "odds": -115,
+   "p": 0.5676,
+   "ev": 0.0612,
+   "ref_p": null,
+   "solo": false,
+   "nv0": 0.5,
+   "u": 0.5,
+   "v": 3,
+   "act": 32,
+   "res": "W",
+   "pl": 0.435,
+   "game": "Indiana State Sycamores @ Oregon",
+   "date": "2026-12-12"
+  },
+  {
+   "m": "h1ttA",
+   "side": "O",
+   "line": 34.5,
+   "odds": -115,
+   "p": 0.5823,
+   "ev": 0.0887,
+   "ref_p": null,
+   "solo": false,
+   "nv0": 0.5,
+   "u": 1.0,
+   "v": 3,
+   "act": 41,
+   "res": "W",
+   "pl": 0.87,
+   "game": "Tennessee Tech Golden Eagles @ Arizona Wildcats",
+   "date": "2026-12-12"
+  },
+  {
+   "m": "h1ttH",
+   "side": "U",
+   "line": 28.5,
+   "odds": 236,
+   "p": 0.314,
+   "ev": 0.0552,
+   "ref_p": null,
+   "solo": false,
+   "nv0": 0.2782,
+   "u": 0.5,
+   "v": 3,
+   "act": 31,
+   "res": "L",
+   "pl": -0.5,
+   "game": "St. Bonaventure Bonnies @ Temple",
+   "date": "2026-12-12"
+  },
   {
    "m": "h1ttH",
    "side": "U",
@@ -605,335 +662,124 @@
  ],
  "today": [
   {
-   "id": "xAsjKyLvAxAJLtus3pej",
-   "commence": "2026-12-12T19:00:00.000Z",
-   "away": "St. Bonaventure Bonnies",
-   "home": "Temple",
-   "date": "2026-12-12",
+   "id": "84LshktNzPksmXFhaTjm",
+   "commence": "2026-12-13T23:00:00.000Z",
+   "away": "Western Illinois Leathernecks",
+   "home": "Iowa Hawkeyes",
+   "date": "2026-12-13",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 142.85,
+     "mu": 131.82,
      "ref": true
     },
     "h1total": {
-     "mu": 66.61,
+     "mu": 62.5,
      "ref": true
     },
     "ttA": {
-     "mu": 72.82,
+     "mu": 49.09,
      "ref": true
     },
     "ttH": {
-     "mu": 70.59,
+     "mu": 82.46,
      "ref": true
     },
     "h1ttA": {
-     "mu": 34.26,
+     "mu": 22.33,
      "ref": true
     },
     "h1ttH": {
-     "mu": 32.03,
+     "mu": 39.89,
      "ref": true
     }
    },
    "near": [
     {
-     "m": "h1ttH",
+     "m": "ttA",
      "side": "U",
-     "line": 27.5,
-     "odds": 304,
-     "p": 0.2638,
-     "ev": 0.0658,
+     "line": 39.5,
+     "odds": 539,
+     "p": 0.1826,
+     "ev": 0.167,
+     "ref_p": 0.1567,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 120.5,
+     "odds": 325,
+     "p": 0.2504,
+     "ev": 0.064,
      "ref_p": null,
      "play": false
     },
     {
-     "m": "h1total",
+     "m": "ttH",
      "side": "U",
-     "line": 66.5,
-     "odds": -105,
-     "p": 0.5029,
-     "ev": -0.0182,
-     "ref_p": 0.4949,
+     "line": 86.5,
+     "odds": -214,
+     "p": 0.6625,
+     "ev": -0.028,
+     "ref_p": null,
      "play": false
     },
     {
      "m": "h1ttA",
      "side": "O",
-     "line": 31.5,
-     "odds": -226,
-     "p": 0.6775,
-     "ev": -0.0227,
-     "ref_p": null,
+     "line": 22.5,
+     "odds": -105,
+     "p": 0.4939,
+     "ev": -0.0358,
+     "ref_p": 0.4896,
      "play": false
     },
     {
-     "m": "total",
+     "m": "h1total",
      "side": "U",
-     "line": 142.5,
-     "odds": -106,
-     "p": 0.5,
-     "ev": -0.0284,
-     "ref_p": 0.4892,
+     "line": 62.5,
+     "odds": -115,
+     "p": 0.5022,
+     "ev": -0.061,
+     "ref_p": 0.5,
      "play": false
     },
     {
-     "m": "ttH",
+     "m": "h1ttH",
      "side": "O",
-     "line": 69.5,
-     "odds": -120,
-     "p": 0.5284,
-     "ev": -0.0313,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 77.5,
-     "odds": -250,
-     "p": 0.6862,
-     "ev": -0.0394,
-     "ref_p": null,
+     "line": 39.5,
+     "odds": -125,
+     "p": 0.5207,
+     "ev": -0.0627,
+     "ref_p": 0.5239,
      "play": false
     }
    ],
    "plays": [
     {
-     "m": "h1ttH",
+     "m": "ttA",
      "side": "U",
-     "line": 28.5,
-     "odds": 236,
-     "p": 0.314,
-     "ev": 0.0552,
-     "ref_p": null,
+     "line": 39.5,
+     "odds": 539,
+     "p": 0.1826,
+     "ev": 0.167,
+     "ref_p": 0.1567,
      "solo": false,
-     "nv0": 0.2782,
+     "nv0": 0.1462,
      "u": 0.5,
      "v": 3
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "jtzR5nKwtxs6rbjFH9dX",
-   "commence": "2026-12-12T19:30:00.000Z",
-   "away": "Tennessee Tech Golden Eagles",
-   "home": "Arizona Wildcats",
-   "date": "2026-12-12",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 175.18,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 83.89,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 75.75,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 99.23,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 35.67,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 48.74,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 34.5,
-     "odds": -115,
-     "p": 0.5823,
-     "ev": 0.0887,
-     "ref_p": null,
-     "play": true
-    },
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 82.5,
-     "odds": -110,
-     "p": 0.5479,
-     "ev": 0.046,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 104.5,
-     "odds": -225,
-     "p": 0.7177,
-     "ev": 0.0367,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttH",
-     "side": "O",
-     "line": 47.5,
-     "odds": -120,
-     "p": 0.5585,
-     "ev": 0.0238,
-     "ref_p": null,
-     "play": false
     },
     {
      "m": "total",
      "side": "U",
-     "line": 182.5,
-     "odds": -215,
-     "p": 0.68,
-     "ev": -0.0037,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 79.5,
-     "odds": -218,
-     "p": 0.6528,
-     "ev": -0.0478,
-     "ref_p": null,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 34.5,
-     "odds": -115,
-     "p": 0.5823,
-     "ev": 0.0887,
+     "line": 121.5,
+     "odds": 290,
+     "p": 0.2699,
+     "ev": 0.0527,
      "ref_p": null,
      "solo": false,
-     "nv0": 0.5,
-     "u": 1.0,
-     "v": 3
-    }
-   ],
-   "final": null
-  },
-  {
-   "id": "idSmr7LtQ2bmMUnCp0nq",
-   "commence": "2026-12-12T21:00:00.000Z",
-   "away": "Indiana State Sycamores",
-   "home": "Oregon",
-   "date": "2026-12-12",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 146.68,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 69.39,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 62.89,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 83.5,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 29.43,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 39.97,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 28.5,
-     "odds": -115,
-     "p": 0.5676,
-     "ev": 0.0612,
-     "ref_p": null,
-     "play": true
-    },
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 43.5,
-     "odds": -230,
-     "p": 0.7105,
-     "ev": 0.0193,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "U",
-     "line": 88.5,
-     "odds": -243,
-     "p": 0.7085,
-     "ev": -0.0,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "total",
-     "side": "U",
-     "line": 147.5,
-     "odds": -115,
-     "p": 0.5285,
-     "ev": -0.0119,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 58.5,
-     "odds": 188,
-     "p": 0.3413,
-     "ev": -0.0172,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 69.5,
-     "odds": -105,
-     "p": 0.4882,
-     "ev": -0.0468,
-     "ref_p": 0.4949,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 28.5,
-     "odds": -115,
-     "p": 0.5676,
-     "ev": 0.0612,
-     "ref_p": null,
-     "solo": false,
-     "nv0": 0.5,
+     "nv0": 0.2418,
      "u": 0.5,
      "v": 3
     }

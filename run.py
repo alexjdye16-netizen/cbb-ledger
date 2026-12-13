@@ -234,6 +234,26 @@ def closing(h, now):
             p["close"] = c; n += 1
     print(f"closing check: updated {n} plays across {len(data)} games")
 
+def settle_near(h):
+    """Quietly grade every saved close call at a flat 1 unit (not shown on the site). Also back-fills games graded before this existed."""
+    for g in h["games"].values():
+        f = g.get("final")
+        if f:
+            for n in g.get("near", []):
+                if "res" not in n: n["u"] = 1.0; M.settle(n, f)
+
+def near_summary(h):
+    grp = {"became_plays": [], "just_missed": [], "below_break_even": []}
+    for g in h["games"].values():
+        for n in g.get("near", []):
+            if "res" in n: grp["became_plays" if n.get("play") else ("just_missed" if n["ev"] >= 0 else "below_break_even")].append(n)
+    out = {}
+    for k, L in grp.items():
+        w, l = sum(n["res"] == "W" for n in L), sum(n["res"] == "L" for n in L); pl = sum(n["pl"] for n in L)
+        out[k] = {"n": len(L), "W": w, "L": l, "P": len(L) - w - l, "units_flat_1u": round(pl, 2), "roi": round(pl / (w + l), 3) if w + l else None}
+    json.dump(out, open("data/near_summary.json", "w"), indent=1)
+    print("close calls, flat 1u (kept off the site):", {k: f'{v["W"]}-{v["L"]} {v["units_flat_1u"]:+}u' for k, v in out.items()})
+
 def build(h, now):
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
     today = now.astimezone(ET).strftime("%Y-%m-%d")
@@ -268,6 +288,7 @@ def main(now=None):
         except Exception as ex: print("closing check failed:", ex)
         json.dump(h, open(HIST, "w"), indent=1); build(h, now); return
     grade(h, now)
+    settle_near(h); near_summary(h)
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
     start = max(now, pt_utc(meta["fetched_until"])) if meta.get("fetched_until") else now
     end = now + dt.timedelta(hours=20)

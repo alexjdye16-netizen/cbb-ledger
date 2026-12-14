@@ -1,0 +1,26 @@
+{
+ "became_plays": {
+  "n": 8,
+  "W": 4,
+  "L": 4,
+  "P": 0,
+  "units_flat_1u": -0.68,
+  "roi": -0.085
+ },
+ "just_missed": {
+  "n": 188,
+  "W": 81,
+  "L": 107,
+  "P": 0,
+  "units_flat_1u": -41.75,
+  "roi": -0.222
+ },
+ "below_break_even": {
+  "n": 902,
+  "W": 458,
+  "L": 444,
+  "P": 0,
+  "units_flat_1u": -96.12,
+  "roi": -0.107
+ }
+}

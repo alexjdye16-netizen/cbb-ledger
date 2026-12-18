@@ -43464,10 +43464,25 @@
      "solo": false,
      "nv0": 0.1708,
      "u": 0.5,
-     "v": 3
+     "v": 3,
+     "close": {
+      "t": "2026-12-18T22:58:50.000Z",
+      "odds": 462,
+      "clvp": -0.0267,
+      "nv": 0.1662,
+      "clv": -0.0046
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "total": 133.0,
+    "h1total": 62.71,
+    "ttA": 81.4,
+    "ttH": 51.36,
+    "h1ttA": 39.67,
+    "h1ttH": 23.03
+   }
   },
   "6gVGNqs8aojR49LsA5Q9": {
    "id": "6gVGNqs8aojR49LsA5Q9",

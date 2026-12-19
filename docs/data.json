@@ -4,9 +4,9 @@
   "avg": 0.0205,
   "pos": 4
  },
- "updated": "2026-12-19T01:43:30.036831+00:00",
- "scanned": 32,
- "bankroll": 81.97,
+ "updated": "2026-12-19T15:25:34.136042+00:00",
+ "scanned": 55,
+ "bankroll": 87.56,
  "unit": 2.5,
  "record": {
   "total": {
@@ -24,11 +24,11 @@
    "st": 1.5
   },
   "h1ttH": {
-   "W": 2,
+   "W": 3,
    "L": 6,
    "P": 0,
-   "pl": -3.6740000000000004,
-   "st": 6.5
+   "pl": -1.4390000000000005,
+   "st": 7.0
   },
   "ttA": {
    "W": 1,
@@ -86,53 +86,79 @@
   83.22,
   81.97,
   80.72,
-  81.97
+  81.97,
+  87.56
  ],
  "calibration": {
   "total": {
-   "n": 411,
-   "bias": 0.5528467153284667,
-   "sd_res": 16.817484714437796,
-   "mu_shift": 0.444657534246575,
-   "sd": 16.478905138877902
+   "n": 443,
+   "bias": 0.9711738148984194,
+   "sd_res": 17.174983490386808,
+   "mu_shift": 0.7923204419889499,
+   "sd": 16.829229164060777
   },
   "h1total": {
-   "n": 365,
-   "bias": 0.04547945205479503,
-   "sd_res": 10.519404236814754,
-   "mu_shift": 0.0356989247311832,
-   "sd": 10.349586534413298
+   "n": 392,
+   "bias": 0.1864030612244903,
+   "sd_res": 10.787438824371419,
+   "mu_shift": 0.14851626016260203,
+   "sd": 10.603416711003696
   },
   "ttA": {
-   "n": 409,
-   "bias": 0.0987775061124693,
-   "sd_res": 10.24365329438532,
-   "mu_shift": 0.07937131630648318,
-   "sd": 10.15067749978529
+   "n": 440,
+   "bias": 0.29374999999999996,
+   "sd_res": 10.283127932396441,
+   "mu_shift": 0.23935185185185182,
+   "sd": 10.192867271363404
   },
   "ttH": {
-   "n": 408,
-   "bias": 0.1790686274509803,
-   "sd_res": 9.95623435693522,
-   "mu_shift": 0.1438188976377952,
-   "sd": 9.88871343220886
+   "n": 439,
+   "bias": 0.30268792710706144,
+   "sd_res": 10.253617028392725,
+   "mu_shift": 0.2465306122448979,
+   "sd": 10.165632307858885
   },
   "h1ttA": {
-   "n": 364,
-   "bias": 0.19271978021978023,
-   "sd_res": 6.772085958536004,
-   "mu_shift": 0.1511853448275862,
-   "sd": 6.745146754720558
+   "n": 391,
+   "bias": 0.16941176470588237,
+   "sd_res": 6.883515642592087,
+   "mu_shift": 0.134908350305499,
+   "sd": 6.847922543511615
   },
   "h1ttH": {
-   "n": 364,
-   "bias": -0.00881868131868131,
-   "sd_res": 6.991740146850607,
-   "mu_shift": -0.006918103448275856,
-   "sd": 6.943053003598072
+   "n": 391,
+   "bias": 0.1603324808184143,
+   "sd_res": 7.126443579675718,
+   "mu_shift": 0.12767820773930752,
+   "sd": 7.068304964392588
   }
  },
  "recent": [
+  {
+   "m": "h1ttH",
+   "side": "O",
+   "line": 29.5,
+   "odds": 447,
+   "p": 0.203,
+   "ev": 0.1104,
+   "ref_p": null,
+   "solo": false,
+   "nv0": 0.1708,
+   "u": 0.5,
+   "v": 3,
+   "close": {
+    "t": "2026-12-19T01:43:30.000Z",
+    "odds": 402,
+    "clvp": 0.0896,
+    "nv": 0.186,
+    "clv": 0.0152
+   },
+   "act": 32,
+   "res": "W",
+   "pl": 2.235,
+   "game": "Iowa State Cyclones @ Missouri State",
+   "date": "2026-12-18"
+  },
   {
    "m": "h1ttA",
    "side": "O",
@@ -726,131 +752,340 @@
  ],
  "today": [
   {
-   "id": "3eGHSFiRaaQLcTh5Vt13",
-   "commence": "2026-12-19T02:30:00.000Z",
-   "away": "Iowa State Cyclones",
-   "home": "Missouri State",
-   "date": "2026-12-18",
+   "id": "AfixVoq64zvPT0DauZGz",
+   "commence": "2026-12-19T19:00:00.000Z",
+   "away": "Presbyterian",
+   "home": "Navy Midshipmen",
+   "date": "2026-12-19",
    "book": "draftkings",
    "proj": {
     "total": {
-     "mu": 133.68,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 63.39,
+     "mu": 134.5,
      "ref": true
     },
     "ttA": {
-     "mu": 82.1,
+     "mu": 69.39,
      "ref": true
     },
     "ttH": {
-     "mu": 51.47,
+     "mu": 65.16,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 63.28,
      "ref": true
     },
     "h1ttA": {
-     "mu": 39.57,
-     "ref": true
+     "mu": 32.66,
+     "ref": false
     },
     "h1ttH": {
-     "mu": 23.74,
-     "ref": true
+     "mu": 30.5,
+     "ref": false
     }
    },
    "near": [
     {
-     "m": "h1ttH",
+     "m": "total",
      "side": "O",
-     "line": 29.5,
-     "odds": 447,
-     "p": 0.203,
-     "ev": 0.1104,
+     "line": 143.5,
+     "odds": 240,
+     "p": 0.3129,
+     "ev": 0.0638,
      "ref_p": null,
      "play": true
     },
     {
-     "m": "total",
+     "m": "ttH",
      "side": "O",
-     "line": 144.5,
-     "odds": 280,
-     "p": 0.2644,
-     "ev": 0.0047,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 62.5,
-     "odds": -120,
-     "p": 0.5356,
-     "ev": -0.0181,
+     "line": 69.5,
+     "odds": 199,
+     "p": 0.3436,
+     "ev": 0.0274,
      "ref_p": null,
      "play": false
     },
     {
      "m": "ttA",
      "side": "O",
-     "line": 77.5,
-     "odds": -228,
-     "p": 0.6778,
-     "ev": -0.025,
+     "line": 71.5,
+     "odds": 127,
+     "p": 0.4271,
+     "ev": -0.0305,
      "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 63.5,
+     "odds": -110,
+     "p": 0.4972,
+     "ev": -0.0508,
+     "ref_p": 0.4899,
      "play": false
     },
     {
      "m": "h1ttA",
      "side": "O",
-     "line": 36.5,
-     "odds": -241,
-     "p": 0.6834,
-     "ev": -0.033,
+     "line": 32.5,
+     "odds": -120,
+     "p": 0.5175,
+     "ev": -0.0513,
      "ref_p": null,
      "play": false
     },
     {
-     "m": "ttH",
-     "side": "U",
-     "line": 44.5,
-     "odds": 307,
-     "p": 0.2358,
-     "ev": -0.0403,
+     "m": "h1ttH",
+     "side": "O",
+     "line": 30.5,
+     "odds": -115,
+     "p": 0.5072,
+     "ev": -0.0517,
      "ref_p": null,
      "play": false
     }
    ],
    "plays": [
     {
-     "m": "h1ttH",
+     "m": "total",
      "side": "O",
-     "line": 29.5,
-     "odds": 447,
-     "p": 0.203,
-     "ev": 0.1104,
+     "line": 143.5,
+     "odds": 240,
+     "p": 0.3129,
+     "ev": 0.0638,
      "ref_p": null,
      "solo": false,
-     "nv0": 0.1708,
+     "nv0": 0.2771,
      "u": 0.5,
-     "v": 3,
-     "close": {
-      "t": "2026-12-19T01:43:30.000Z",
-      "odds": 402,
-      "clvp": 0.0896,
-      "nv": 0.186,
-      "clv": 0.0152
-     }
+     "v": 3
     }
    ],
-   "final": null,
-   "close_mu": {
-    "total": 134.0,
-    "h1total": 63.39,
-    "ttA": 82.14,
-    "ttH": 51.83,
-    "h1ttA": 39.97,
-    "h1ttH": 23.33
-   }
+   "final": null
+  },
+  {
+   "id": "cbM8VPYYNNbHkRyuYWxn",
+   "commence": "2026-12-19T21:00:00.000Z",
+   "away": "Wisconsin Badgers",
+   "home": "Auburn Tigers",
+   "date": "2026-12-19",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 145.18,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 67.77,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.48,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 76.0,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.19,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 35.57,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 74.5,
+     "odds": 229,
+     "p": 0.3194,
+     "ev": 0.0508,
+     "ref_p": null,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 149.5,
+     "odds": 145,
+     "p": 0.4169,
+     "ev": 0.0214,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 73.5,
+     "odds": -165,
+     "p": 0.6064,
+     "ev": -0.0261,
+     "ref_p": 0.6048,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 38.5,
+     "odds": -208,
+     "p": 0.6542,
+     "ev": -0.0312,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": -105,
+     "p": 0.49,
+     "ev": -0.0432,
+     "ref_p": 0.4812,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 68.5,
+     "odds": -125,
+     "p": 0.5218,
+     "ev": -0.0608,
+     "ref_p": 0.5203,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 74.5,
+     "odds": 229,
+     "p": 0.3194,
+     "ev": 0.0508,
+     "ref_p": null,
+     "solo": false,
+     "nv0": 0.2841,
+     "u": 0.5,
+     "v": 3
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "drlofUjRDfHlm9LK32XS",
+   "commence": "2026-12-19T21:30:00.000Z",
+   "away": "Jacksonville Dolphins",
+   "home": "USC",
+   "date": "2026-12-19",
+   "book": "draftkings",
+   "proj": {
+    "total": {
+     "mu": 150.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 60.83,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 88.65,
+     "ref": true
+    },
+    "h1total": {
+     "mu": 72.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.33,
+     "ref": true
+    },
+    "h1ttH": {
+     "mu": 44.11,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 27.5,
+     "odds": -110,
+     "p": 0.5561,
+     "ev": 0.0616,
+     "ref_p": null,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 70.5,
+     "odds": -125,
+     "p": 0.5803,
+     "ev": 0.0445,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 161.5,
+     "odds": 280,
+     "p": 0.2721,
+     "ev": 0.0339,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 43.5,
+     "odds": -115,
+     "p": 0.5416,
+     "ev": 0.0126,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 93.5,
+     "odds": -222,
+     "p": 0.6748,
+     "ev": -0.0212,
+     "ref_p": null,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 61.5,
+     "odds": -105,
+     "p": 0.4832,
+     "ev": -0.0567,
+     "ref_p": 0.4853,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 27.5,
+     "odds": -110,
+     "p": 0.5561,
+     "ev": 0.0616,
+     "ref_p": null,
+     "solo": false,
+     "nv0": 0.4899,
+     "u": 0.5,
+     "v": 3
+    }
+   ],
+   "final": null
   }
  ],
  "ungraded": 0

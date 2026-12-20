@@ -2,8 +2,9 @@ name: daily
 on:
   schedule:
     - cron: "0 15 * * *"
-    - cron: "30 22 * * *"
-    - cron: "0 1 * * *"
+    - cron: "30 15 * * *"
+    - cron: "*/30 16-23 * * *"
+    - cron: "*/30 0-4 * * *"
   workflow_dispatch:
 permissions:
   contents: write

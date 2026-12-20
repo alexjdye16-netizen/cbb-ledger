@@ -11,6 +11,7 @@ TARGET = os.environ.get("TARGET_BOOKS", "draftkings,fanduel,betmgm").split(",")
 REF = os.environ.get("REF_BOOKS", BOOKS).split(",")
 API = "https://api.sportsgameodds.com/v2/events"
 MODE = os.environ.get("MODE", "daily")           # "closing" = late re-price of games that already have plays
+CLOSE_WINDOW_MIN = int(os.environ.get("CLOSE_WINDOW_MIN", "60"))   # re-price a pick's game when it is this close to tip-off
 MAX_GAMES = int(os.environ.get("MAX_GAMES", "55"))   # each game returned costs 1 of your 2,500 monthly objects
 MK = {"points-all-game-ou": "total", "points-all-1h-ou": "h1total", "points-away-game-ou": "ttA",
       "points-home-game-ou": "ttH", "points-away-1h-ou": "h1ttA", "points-home-1h-ou": "h1ttH"}
@@ -202,9 +203,11 @@ def save_snapshots(day, entries):
     with gzip.open(path, "wt") as fh: json.dump(old + [e for e in entries if e["id"] not in have], fh, separators=(",", ":"))
 
 def closing(h, now):
-    """Late price check: for games with plays that have not started, re-fetch and record where each pick's market moved."""
-    todo = [g for g in h["games"].values() if g["plays"] and not g.get("final") and pt_utc(g["commence"]) > now and len(g["id"]) == 20][:20]
-    if not todo: print("closing check: no unstarted games with plays"); return
+    """Late price check: runs every 30 minutes, but only calls the odds feed for games with plays that tip within the next hour.
+    Each run overwrites the last reading, so the final value is the latest price before tip-off."""
+    soon = now + dt.timedelta(minutes=CLOSE_WINDOW_MIN)
+    todo = [g for g in h["games"].values() if g["plays"] and not g.get("final") and now < pt_utc(g["commence"]) <= soon and len(g["id"]) == 20][:20]
+    if not todo: print("closing check: no picks tipping in the next", CLOSE_WINDOW_MIN, "minutes"); return
     data = []
     for i in range(0, len(todo), 10):
         q = dict(eventIDs=",".join(g["id"] for g in todo[i:i + 10]), bookmakerID=BOOKS, includeAltLines="true", oddID=ODDIDS)
@@ -231,6 +234,8 @@ def closing(h, now):
                 if "O" in row and "U" in row:
                     nv = devig(row) if p["side"] == "O" else 1 - devig(row); c["nv"] = round(nv, 4)
                     if p.get("nv0") is not None: c["clv"] = round(nv - p["nv0"], 4)       # >0: market moved toward our pick
+            m0, m1 = g["proj"].get(p["m"], {}).get("mu"), g["close_mu"].get(p["m"])
+            if m0 is not None and m1 is not None: c["mu_move"] = round((m1 - m0) * (1 if p["side"] == "O" else -1), 2)   # >0: the market's expected score moved our way (works even if the rung is gone)
             p["close"] = c; n += 1
     print(f"closing check: updated {n} plays across {len(data)} games")
 

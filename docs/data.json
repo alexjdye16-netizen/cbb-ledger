@@ -4,8 +4,8 @@
   "avg": 0.0205,
   "pos": 4
  },
- "updated": "2026-12-21T04:20:16.305962+00:00",
- "scanned": 33,
+ "updated": "2026-12-21T05:23:53.450191+00:00",
+ "scanned": 0,
  "bankroll": 83.81,
  "unit": 2.5,
  "record": {
@@ -807,119 +807,6 @@
    "date": "2026-12-02"
   }
  ],
- "today": [
-  {
-   "id": "3TLeuLDHWEz8vXdv04xA",
-   "commence": "2026-12-20T17:00:00.000Z",
-   "away": "New Haven Chargers",
-   "home": "Boston College",
-   "date": "2026-12-20",
-   "book": "draftkings",
-   "proj": {
-    "total": {
-     "mu": 127.18,
-     "ref": true
-    },
-    "h1total": {
-     "mu": 59.45,
-     "ref": true
-    },
-    "ttA": {
-     "mu": 50.6,
-     "ref": true
-    },
-    "ttH": {
-     "mu": 76.11,
-     "ref": true
-    },
-    "h1ttA": {
-     "mu": 23.03,
-     "ref": true
-    },
-    "h1ttH": {
-     "mu": 36.11,
-     "ref": true
-    }
-   },
-   "near": [
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 41.5,
-     "odds": 512,
-     "p": 0.1783,
-     "ev": 0.0914,
-     "ref_p": 0.1635,
-     "play": false
-    },
-    {
-     "m": "total",
-     "side": "U",
-     "line": 116.5,
-     "odds": 300,
-     "p": 0.2489,
-     "ev": -0.0045,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "ttH",
-     "side": "O",
-     "line": 72.5,
-     "odds": -212,
-     "p": 0.6435,
-     "ev": -0.053,
-     "ref_p": null,
-     "play": false
-    },
-    {
-     "m": "h1ttA",
-     "side": "O",
-     "line": 23.5,
-     "odds": 100,
-     "p": 0.4704,
-     "ev": -0.0592,
-     "ref_p": 0.4711,
-     "play": false
-    },
-    {
-     "m": "h1total",
-     "side": "O",
-     "line": 59.5,
-     "odds": -115,
-     "p": 0.5007,
-     "ev": -0.064,
-     "ref_p": 0.4979,
-     "play": false
-    },
-    {
-     "m": "h1ttH",
-     "side": "U",
-     "line": 36.5,
-     "odds": -120,
-     "p": 0.5102,
-     "ev": -0.0645,
-     "ref_p": 0.5239,
-     "play": false
-    }
-   ],
-   "plays": [
-    {
-     "m": "ttA",
-     "side": "U",
-     "line": 44.5,
-     "odds": 300,
-     "p": 0.2663,
-     "ev": 0.0652,
-     "ref_p": 0.2525,
-     "solo": false,
-     "nv0": 0.2337,
-     "u": 0.5,
-     "v": 3
-    }
-   ],
-   "final": null
-  }
- ],
+ "today": [],
  "ungraded": 1
 }

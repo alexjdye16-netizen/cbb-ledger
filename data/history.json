@@ -55956,10 +55956,26 @@
      "solo": false,
      "nv0": 0.2807,
      "u": 0.5,
-     "v": 3
+     "v": 3,
+     "close": {
+      "t": "2026-12-21T18:40:00.000Z",
+      "odds": 233,
+      "clvp": 0.0,
+      "nv": 0.2807,
+      "clv": -0.0,
+      "mu_move": -0.29
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "total": 137.57,
+    "h1total": 64.05,
+    "ttA": 71.11,
+    "ttH": 67.21,
+    "h1ttA": 33.43,
+    "h1ttH": 30.5
+   }
   },
   "XMvDjCCCRCldOS9hUHAq": {
    "id": "XMvDjCCCRCldOS9hUHAq",

@@ -6,7 +6,8 @@ import model as M
 ET = ZoneInfo("America/New_York")
 KEY_SRC = "SGO_API_KEY" if os.environ.get("SGO_API_KEY") else "ODDS_API_KEY"
 KEY = (os.environ.get(KEY_SRC) or "").strip()
-BOOKS = os.environ.get("BOOKS", "draftkings,fanduel,betmgm")
+BOOKS = os.environ.get("BOOKS", "draftkings,fanduel,betmgm,caesars,espnbet,bovada,unibet,pointsbet,williamhill")
+BOOKS_SAFE = "draftkings,fanduel,betmgm,caesars,espnbet,unibet"   # used if the feed rejects the long list
 TARGET = os.environ.get("TARGET_BOOKS", "draftkings,fanduel,betmgm").split(",")
 REF = os.environ.get("REF_BOOKS", BOOKS).split(",")
 API = "https://api.sportsgameodds.com/v2/events"
@@ -40,18 +41,27 @@ def sim(a, b):
     return 1.0 if same(a, b) else difflib.SequenceMatcher(None, a, b).ratio()
 
 # ---------- fetching ----------
+def get_variants(**q):
+    """Try all books + oddID filter first; if the feed answers 400, relax one thing at a time."""
+    last = None
+    for books in (BOOKS, BOOKS_SAFE):
+        for odd in (ODDIDS, None):
+            qq = dict(q, bookmakerID=books)
+            if odd: qq["oddID"] = odd
+            try: return get(**qq)
+            except urllib.error.HTTPError as e:
+                if e.code == 400: last = e; continue
+                raise
+    raise last
+
 def fetch_events(start, end):
     out, cur = [], None
     while len(out) < MAX_GAMES:
         n = min(25, MAX_GAMES - len(out))
-        q = dict(leagueID="NCAAB", started="false", oddsAvailable="true", bookmakerID=BOOKS, includeAltLines="true",
-                 startsAfter=iso(start), startsBefore=iso(end), limit=n, oddID=ODDIDS)
+        q = dict(leagueID="NCAAB", started="false", oddsAvailable="true", includeAltLines="true",
+                 startsAfter=iso(start), startsBefore=iso(end), limit=n)
         if cur: q["cursor"] = cur
-        try: d = get(**q)
-        except urllib.error.HTTPError as e:
-            if e.code == 400 and "oddID" in q:           # filter not accepted: retry without it
-                q.pop("oddID"); d = get(**q)
-            else: raise
+        d = get_variants(**q)
         page = d.get("data", []); out += page; cur = d.get("nextCursor")
         if len(page) < n or not cur: break
         time.sleep(7)                                   # free plan: 10 requests/minute
@@ -146,49 +156,59 @@ def implied_mu(lad, sd):
             if .02 < p < .98 and (best is None or abs(p - .5) < abs(best[1] - .5)): best = (pt, p)
     return None if not best else best[0] - sd * M.N.inv_cdf(1 - best[1])
 
-def price_game(ev, cal):
+def nvside(pair, side):
+    p = devig(pair); return p if side == "O" else 1 - p
+
+def imean_lad(lad):
+    """Score at which a book's no-vig P(over) crosses 50%, interpolated across its paired rungs."""
+    pts = sorted((ln, devig(s)) for ln, s in lad.items() if "O" in s and "U" in s)
+    for (l0, p0), (l1, p1) in zip(pts, pts[1:]):
+        if p0 >= .5 >= p1 and p0 > p1: return l0 + (p0 - .5) / (p0 - p1) * (l1 - l0)
+    return None
+
+def price_game(ev, cal=None):
+    """Shopping model: for every rung and side, take the best price among all books and compare it with the
+    median no-vig probability of the OTHER books that price both sides of that rung."""
     L = parse(ev)
-    book = next((b for b in TARGET if L.get(b)), None)
-    if not book: return None
-    proj, cands, glitch, nearc, bad = {}, [], 0, [], set()
-    for m, lad in L[book].items():
-        refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != book and m in L.get(b, {})) if x is not None]
-        mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
-        if mu is None: continue
-        proj[m] = {"mu": round(mu, 2), "ref": bool(refs)}; solo = not refs
-        if len(refs) >= 2 and max(refs) - min(refs) > M.TOL[m]: bad.add(m)      # reference books disagree with each other
-        mu2, sd = mu + cal[m]["mu_shift"], cal[m]["sd"]
-        for pt, s in lad.items():
+    if not L: return None
+    proj, cands, nearc, glitch = {}, [], [], 0
+    markets = sorted({m for b in L for m in L[b]})
+    for m in markets:
+        lines = sorted({ln for b in L for ln in L[b].get(m, {})})
+        mus = [x for x in (imean_lad(L[b][m]) for b in L if m in L[b]) if x is not None]
+        if not mus:
+            mus = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in L if m in L[b]) if x is not None]
+        if mus: proj[m] = {"mu": round(median(mus), 2), "ref": len(mus) >= 2}
+        for ln in lines:
+            if ln == int(ln): continue                                    # whole-number lines can push; skip them
+            rows = {b: L[b][m][ln] for b in L if ln in L[b].get(m, {})}
+            paired = {b: s for b, s in rows.items() if "O" in s and "U" in s}
             for side in "OU":
-                if side not in s: continue
-                d = M.dec(s[side]); pwin, plose = M.pw(mu2, sd, side, pt); e = M.ev(pwin, plose, d)
-                rp = []
-                for b in REF:
-                    r = L.get(b, {}).get(m, {}).get(pt) if b != book else None
-                    if r and "O" in r and "U" in r: rp.append(devig(r) if side == "O" else 1 - devig(r))
-                refp = median(rp) if rp else None
-                if s[side] >= M.MIN_ODDS and e <= M.MAX_EV:
-                    nearc.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4), "ev": round(e, 4),
-                                  "ref_p": None if refp is None else round(refp, 4)})
-                if e > M.MAX_EV: glitch += 1
-                elif s[side] >= M.MIN_ODDS and e >= M.min_ev(s[side]) and (refp is None or refp * d - 1 >= 0):
-                    cands.append({"m": m, "side": side, "line": pt, "odds": s[side], "p": round(pwin, 4), "ev": round(e, 4),
-                                  "ref_p": None if refp is None else round(refp, 4), "d": d, "solo": solo,
-                                  "nv0": None if ("O" not in s or "U" not in s) else round(devig(s) if side == "O" else 1 - devig(s), 4)})
+                px = {b: s[side] for b, s in rows.items() if side in s}
+                if not px: continue
+                bb = max(px, key=lambda b: M.dec(px[b]))
+                others = [nvside(paired[b], side) for b in paired if b != bb]
+                if not others: continue
+                pc = median(others); d = M.dec(px[bb]); e = pc * d - 1
+                if px[bb] < M.MIN_ODDS: continue
+                rec = {"m": m, "side": side, "line": ln, "odds": px[bb], "book": bb, "p": round(pc, 4), "ev": round(e, 4),
+                       "ref_p": round(pc, 4), "n_others": len(others), "shop": 1,
+                       "nv0": round(nvside(paired[bb], side), 4) if bb in paired else None}
+                if e > M.MAX_EV: glitch += 1; continue
+                nearc.append(rec)
+                if e >= M.SHOP_MIN_EDGE: cands.append(dict(rec, d=d, solo=False))
     best = {}
     for c in cands:
         if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c
-    pm = lambda k: proj.get(k, {}).get("mu")
-    if all(pm(k) for k in ("total", "ttA", "ttH")) and abs(pm("ttA") + pm("ttH") - pm("total")) > 2.5: bad |= {"ttA", "ttH"}          # team totals must add up to the game total
-    if all(pm(k) for k in ("h1total", "h1ttA", "h1ttH")) and abs(pm("h1ttA") + pm("h1ttH") - pm("h1total")) > 2.0: bad |= {"h1ttA", "h1ttH"}
-    cands = [c for c in cands if c["m"] not in bad]; nearc = [c for c in nearc if c["m"] not in bad]
-    rungs = sum(len(v) for v in L[book].values())
     nb = {}
     for c in nearc:
         if c["m"] not in nb or c["ev"] > nb[c["m"]]["ev"]: nb[c["m"]] = c
-    span = {m: [min(v), max(v)] for m, v in L[book].items()}
-    longest = max((pr for v in L[book].values() for s in v.values() for pr in s.values()), default=0)
-    return {"L": L, "book": book, "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": sorted(bad), "near": sorted(nb.values(), key=lambda c: -c["ev"]), "span": span, "longest": longest, "cands": sorted(best.values(), key=lambda c: -c["ev"])}
+    rungs = sum(len(v) for mk in L.values() for v in mk.values())
+    longest = max((pr for mk in L.values() for v in mk.values() for s in v.values() for pr in s.values()), default=0)
+    return {"L": L, "book": "shop", "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": [],
+            "near": sorted(nb.values(), key=lambda c: -c["ev"]), "longest": longest,
+            "span": {m: [min(ln for b in L for ln in L[b].get(m, {})), max(ln for b in L for ln in L[b].get(m, {}))] for m in markets},
+            "cands": sorted(best.values(), key=lambda c: -c["ev"])}
 
 def save_snapshots(day, entries):
     """Keep every rung from every book (compact, gzipped) so ideas can be back-tested on all of them later."""
@@ -210,30 +230,29 @@ def closing(h, now):
     if not todo: print("closing check: no picks tipping in the next", CLOSE_WINDOW_MIN, "minutes"); return
     data = []
     for i in range(0, len(todo), 10):
-        q = dict(eventIDs=",".join(g["id"] for g in todo[i:i + 10]), bookmakerID=BOOKS, includeAltLines="true", oddID=ODDIDS)
-        try: data += get(**q).get("data", [])
-        except urllib.error.HTTPError as e:
-            if e.code == 400:
-                q.pop("oddID"); data += get(**q).get("data", [])
-            else: raise
+        data += get_variants(eventIDs=",".join(g["id"] for g in todo[i:i + 10]), includeAltLines="true").get("data", [])
     n = 0
     for e in data:
         g = h["games"].get(e["eventID"])
         if not g or pt_utc(g["commence"]) <= now: continue
-        L = parse(e); tgt = L.get(g["book"], {})
-        g["close_mu"] = {}
-        for m, lad in tgt.items():
-            refs = [x for x in (implied_mu(L[b][m], M.SD0[m]) for b in REF if b != g["book"] and m in L.get(b, {})) if x is not None]
-            mu = median(refs) if refs else implied_mu(lad, M.SD0[m])
-            if mu is not None: g["close_mu"][m] = round(mu, 2)
+        L = parse(e); g["close_mu"] = {}
+        for m in {m for b in L for m in L[b]}:
+            mus = [x for x in (imean_lad(L[b][m]) for b in L if m in L[b]) if x is not None]
+            if mus: g["close_mu"][m] = round(median(mus), 2)
         for p in g["plays"]:
-            row = tgt.get(p["m"], {}).get(p["line"]); c = {"t": iso(now)}
+            bk = p.get("book") if p.get("book") in L else g["book"]
+            row = L.get(bk, {}).get(p["m"], {}).get(p["line"]); c = {"t": iso(now)}
             if row and p["side"] in row:
                 c["odds"] = row[p["side"]]
                 c["clvp"] = round(M.dec(p["odds"]) / M.dec(c["odds"]) - 1, 4)           # >0: we got a better price than the late price
-                if "O" in row and "U" in row:
-                    nv = devig(row) if p["side"] == "O" else 1 - devig(row); c["nv"] = round(nv, 4)
-                    if p.get("nv0") is not None: c["clv"] = round(nv - p["nv0"], 4)       # >0: market moved toward our pick
+            if p.get("shop"):                                                           # shopping plays: did the other books' fair price move our way?
+                oth = [nvside(s, p["side"]) for b, ms in L.items() if b != bk for s in [ms.get(p["m"], {}).get(p["line"])] if s and "O" in s and "U" in s]
+                if oth:
+                    c["pc"] = round(median(oth), 4)
+                    if p.get("p") is not None: c["clv"] = round(c["pc"] - p["p"], 4)
+            elif row and p["side"] in row and "O" in row and "U" in row:
+                nv = devig(row) if p["side"] == "O" else 1 - devig(row); c["nv"] = round(nv, 4)
+                if p.get("nv0") is not None: c["clv"] = round(nv - p["nv0"], 4)
             m0, m1 = g["proj"].get(p["m"], {}).get("mu"), g["close_mu"].get(p["m"])
             if m0 is not None and m1 is not None: c["mu_move"] = round((m1 - m0) * (1 if p["side"] == "O" else -1), 2)   # >0: the market's expected score moved our way (works even if the rung is gone)
             p["close"] = c; n += 1
@@ -276,7 +295,7 @@ def build(h, now):
            "calibration": cal, "recent": recent, "today": [g for g in G if g["date"] == today and g["plays"]],
            "ungraded": sum(1 for g in G if not g.get("final") and g["plays"] and pt_utc(g["commence"]) < now - dt.timedelta(hours=8))}
     json.dump(out, open("docs/data.json", "w"), indent=1)
-    arch = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"], tip=g["commence"], book=g["book"])
+    arch = [dict(p, game=f'{g["away"]} @ {g["home"]}', date=g["date"], tip=g["commence"], book=p.get("book", g["book"]))
             for g in sorted(G, key=lambda g: g["commence"], reverse=True) for p in g["plays"]]
     json.dump(arch, open("docs/archive.json", "w"))
     near = sorted([dict(n, game=f'{g["away"]} @ {g["home"]}', tip=g["commence"]) for g in G if g["date"] == today for n in g.get("near", [])],
@@ -310,8 +329,9 @@ def main(now=None):
         r = price_game(e, cal)
         if not r: continue
         home, away = e["teams"]["home"]["names"]["long"], e["teams"]["away"]["names"]["long"]
-        print(away, "@", home, "| target:", r["book"], "| books:", r["books"], "| markets:", sorted(r["proj"]), "| rungs:", r["rungs"], "| skipped as suspicious:", r["glitch"],
-              "| line range:", ", ".join(f"{m} {lo:g}-{hi:g}" for m, (lo, hi) in sorted(r["span"].items())), "| longest price:", r["longest"], "| flagged:", r["flagged"] or "-")
+        best = max((c["ev"] for c in r["near"]), default=None)
+        print(away, "@", home, "| books:", len(r["books"]), r["books"], "| markets:", len(r["proj"]), "| rungs:", r["rungs"], "| suspicious skipped:", r["glitch"],
+              "| longest price:", r["longest"], "| best edge:", "n/a" if best is None else f"{best*100:+.1f}%", "| qualifying:", len(r["cands"]))
         tip = e["status"]["startsAt"]
         h["games"][eid] = {"id": eid, "commence": tip, "away": away, "home": home, "date": pt_utc(tip).astimezone(ET).strftime("%Y-%m-%d"),
                            "book": r["book"], "proj": r["proj"], "near": r["near"], "plays": [], "final": None}

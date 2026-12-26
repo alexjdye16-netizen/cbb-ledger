@@ -79,8 +79,8 @@ const SD0={total:13,h1total:8.8,ttA:9.2,ttH:9.2,h1ttA:6.5,h1ttH:6.5};
 const f=(x,d=2)=>(x>0?"+":"")+x.toFixed(d),cl=x=>x>0?"w":x<0?"l":"",dec=o=>o>0?1+o/100:1+100/-o,ob=o=>o<=-150?"fav":o<200?"even":o<1000?"dog":"long";
 const fd=d=>new Date(d+"T12:00:00").toLocaleDateString([],{month:"short",day:"numeric"}),p2=n=>String(n).padStart(2,"0"),dk=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate());
 let D,A=[],N=[],V="all",U="d",VIEW="today",F={m:"all",o:"all",r:"all",d:""},OPEN={},FOPEN=false,S=[],LO=0,HI=1;
-const pv=p=>p.v||1,inV=p=>V=="all"||(V=="cur"?pv(p)>=3:pv(p)<3);
-function todayItems(){const o=[];D.today.forEach(g=>g.plays.forEach(p=>o.push(Object.assign({},p,{game:g.away+" @ "+g.home,date:g.date,tip:g.commence,book:g.book}))));return o.sort((a,b)=>String(a.tip).localeCompare(String(b.tip)))}
+const pv=p=>p.v||1,inV=p=>V=="all"||(V=="cur"?pv(p)>=4:pv(p)<4);
+function todayItems(){const o=[];D.today.forEach(g=>g.plays.forEach(p=>o.push(Object.assign({},p,{game:g.away+" @ "+g.home,date:g.date,tip:g.commence,book:p.book||g.book}))));return o.sort((a,b)=>String(a.tip).localeCompare(String(b.tip)))}
 const base=()=>A.length?A:D.recent.concat(todayItems()),PV=()=>base().filter(inV);
 const pass=p=>(F.m=="all"||p.m==F.m)&&(F.o=="all"||ob(p.odds)==F.o)&&(F.r=="all"||(F.r=="pend"?!p.res:F.r=="won"?p.res=="W":p.res=="L"));
 function stats(L){const s={W:0,L:0,P:0,pl:0,st:0,by:{}};L.forEach(p=>{if(!p.res)return;s[p.res]++;s.pl+=p.pl;const u=p.res=="P"?0:p.u;s.st+=u;const b=s.by[p.m]=s.by[p.m]||{W:0,L:0,P:0,pl:0,st:0};b[p.res]++;b.pl+=p.pl;b.st+=u});return s}
@@ -88,12 +88,14 @@ function setV(v){V=v;render()}function setU(u){U=u;render()}function setW(v){VIE
 function theme(){const r=document.documentElement,n=r.dataset.theme=="clu"?"cyan":"clu";r.dataset.theme=n;try{localStorage.setItem("th2",n)}catch(e){}}
 function go(id){const e=document.getElementById("sec-"+id);if(!e)return;if(e.tagName=="DETAILS"){e.open=true;OPEN[id]=true}e.scrollIntoView({behavior:"smooth",block:"start"})}
 const chips=(k,o)=>Object.keys(o).map(x=>`<button class="chip ${F[k]==x?"on":""}" onclick="setF('${k}','${x}')">${o[x]}</button>`).join("");
+const am=d=>d>1?(d>=2?"+"+Math.round((d-1)*100):String(-Math.round(100/(d-1)))):"–";
 function card(p){const st=!p.res?"Pending":p.res=="W"?"Won":p.res=="L"?"Lost":"Push",pc=p.res=="W"?"w":p.res=="L"?"l":"",imp=Math.round(100/dec(p.odds)),us=p.p==null?null:Math.round(p.p*100),tip=p.tip?" · "+new Date(p.tip).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):"";
 return`<div class="p"><div class="top"><span class="mk">${ML[p.m]}</span><span class="pill ${pc}">${st}${p.res?" "+f(p.pl)+"u":""}</span></div>
 <div class="pick">${p.side=="O"?"Over":"Under"} ${p.line}<span>${p.odds>0?"+":""}${p.odds}</span></div>
 <div class="sub">${esc(p.game)} · ${esc(p.date||"")}${tip}${p.book?" · "+esc(p.book):""}</div>
 <div class="sub" style="margin-top:3px">${p.u}u ($${(p.u*D.unit).toFixed(2)})${p.act!=null?" · Actual "+p.act:""}${p.close&&p.close.odds!=null?" · Late price "+(p.close.odds>0?"+":"")+p.close.odds+(p.close.clv!=null?" ("+f(p.close.clv*100,1)+" pts vs close)":""):""}${p.v?" · v"+p.v:" · v1"}</div>
-${us==null?"":`<div class="eb"><span>Book</span><div class="tr"><i class="bk" style="width:${imp}%"></i></div><b>${imp}%</b></div><div class="eb"><span>Us</span><div class="tr"><i class="us" style="width:${us}%"></i></div><b>${us}%</b></div>`}</div>`}
+${p.shop&&p.p>0?`<div class="sub" style="margin-top:3px">Fair price ${am(1/p.p)} · take it at ${am(1.03/p.p)} or better, at any book</div>`:""}
+${us==null?"":`<div class="eb"><span>${p.shop?"Price":"Book"}</span><div class="tr"><i class="bk" style="width:${imp}%"></i></div><b>${imp}%</b></div><div class="eb"><span>${p.shop?"Fair":"Us"}</span><div class="tr"><i class="us" style="width:${us}%"></i></div><b>${us}%</b></div>`}</div>`}
 function csv(){const q=x=>'"'+String(x==null?"":x).replace(/"/g,'""')+'"',L=(VIEW=="arch"?PV():todayItems()).filter(pass);
 const rows=[["date","game","book","market","side","line","odds","units","our_prob","other_books_prob","version","late_price","clv_pts","result","actual","profit_units"]].concat(L.map(p=>[p.date,p.game,p.book,p.m,p.side,p.line,p.odds,p.u,p.p,p.ref_p,pv(p),p.close?p.close.odds:"",p.close&&p.close.clv!=null?(p.close.clv*100).toFixed(2):"",p.res||"pending",p.act,p.pl]));
 const b=new Blob([rows.map(x=>x.map(q).join(",")).join("\n")],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="cbb-plays.csv";a.click()}
@@ -108,7 +110,7 @@ ds.forEach(d=>{c+=by[d].u;s.push({label:fd(d),raw:d,br:U=="d"?100+c*D.unit:c,txt
 const X=i=>S.length>1?46+i/(S.length-1)*528:310,Y=v=>12+(1-(v-LO)/(HI-LO))*116,fm=v=>U=="d"?"$"+v.toFixed(2):f(v)+"u";
 function chart(){S=series(PV());const n=S.length,base0=U=="d"?100:0,v=S.map(x=>x.br),mn=Math.min(...v,base0),mx=Math.max(...v,base0),pad=(mx-mn)*.2||1;LO=mn-pad;HI=mx+pad;
 const pts=S.map((x,i)=>X(i)+","+Y(x.br)).join(" "),r=n>40?2:3,tx=(x,y,a,t,c)=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="11" fill="${c||"var(--mu)"}">${t}</text>`;
-let mk="";[2,3].forEach(ver=>{const f0=base().filter(p=>pv(p)==ver&&p.date).map(p=>p.date).sort()[0];if(!f0)return;const i=S.findIndex((s,j)=>j>0&&s.raw>=f0);if(i<1)return;const x=X(i-.5);mk+=`<line x1="${x}" x2="${x}" y1="12" y2="140" stroke="var(--ac2)" stroke-opacity=".7" stroke-dasharray="2 4"/>${tx(x+3,22,"start","v"+ver+" rules")}`});
+let mk="";[2,3,4].forEach(ver=>{const f0=base().filter(p=>pv(p)==ver&&p.date).map(p=>p.date).sort()[0];if(!f0)return;const i=S.findIndex((s,j)=>j>0&&s.raw>=f0);if(i<1)return;const x=X(i-.5);mk+=`<line x1="${x}" x2="${x}" y1="12" y2="140" stroke="var(--ac2)" stroke-opacity=".7" stroke-dasharray="2 4"/>${tx(x+3,22,"start","v"+ver+" rules")}`});
 const step=Math.max(1,Math.ceil((n-1)/5)),idx=[];for(let i=0;i<n;i+=step)idx.push(i);if(idx[idx.length-1]!=n-1){if(n-1-idx[idx.length-1]<step*.6)idx[idx.length-1]=n-1;else idx.push(n-1)}
 const xl=idx.map(i=>tx(X(i),156,i==0?"start":(i==n-1&&n>1)?"end":"middle",esc(S[i].label))).join("");
 let pi=-1;S.forEach((x,i)=>{if(i>0&&(pi<0||x.br>S[pi].br))pi=i});
@@ -127,7 +129,7 @@ if(!c.n)return`<div class="card">${h}<div class="sub" style="margin-top:6px">Col
 return`<div class="card">${h}<div class="n ${cl(c.avg)}" style="margin-top:4px">${f(c.avg*100,1)} pts</div><div class="sub">${c.pos} of ${c.n} picks moved our way before tip-off. This is the average shift in the market’s no-vig probability for our side. Small samples bounce around, so watch the trend.</div></div>`}
 function render(){const L=PV(),st=stats(L),T=todayItems(),W=st.W,Ls=st.L,bk=(100+st.pl*D.unit);
 const seg=(k,o,cur,fn)=>`<div class="seg">${Object.keys(o).map(x=>`<button class="${cur==x?"on":""}" onclick="${fn}('${x}')">${o[x]}</button>`).join("")}</div>`;
-const VS=seg("v",{all:"All",cur:"Current rules (v3)",old:"Older rules"},V,"setV");
+const VS=seg("v",{all:"All",cur:"Current rules (v4)",old:"Older rules"},V,"setV");
 const arch=PV().filter(pass).filter(p=>!F.d||p.date==F.d),tl=T.filter(pass);
 let list;if(VIEW=="arch"){if(!arch.length)list=`<div class="card sub">${!A.length?"The archive fills in after the next daily run.":"Nothing matches these filters."}</div>`;else{const by={};arch.forEach(p=>(by[p.date]=by[p.date]||[]).push(p));
 list=Object.keys(by).sort().reverse().map(d=>{const a=by[d],s=a.filter(p=>p.res),w=s.filter(p=>p.res=="W").length,l=s.filter(p=>p.res=="L").length,u=s.reduce((x,p)=>x+p.pl,0);return`<h2 style="display:flex;justify-content:space-between"><span>${esc(d)}</span><span class="${cl(u)}">${s.length?w+"-"+l+" · "+f(u)+"u":"pending"}</span></h2>`+a.map(card).join("")}).join("")}}
@@ -147,7 +149,7 @@ ${clvCard()}
 <details class="sec" id="sec-results" ${OPEN.results?"open":""} ontoggle="OPEN.results=this.open"><summary>Results by market</summary><div class="body t"><table><tr><th>Market</th><th>W-L-P</th><th>Units</th><th>ROI</th></tr>${Object.entries(st.by).map(([m,r])=>`<tr><td>${ML[m]}</td><td>${r.W}-${r.L}-${r.P}</td><td class="${cl(r.pl)}">${f(r.pl)}</td><td>${r.st?(r.pl/r.st*100).toFixed(0)+"%":"–"}</td></tr>`).join("")||"<tr><td>No graded plays yet</td></tr>"}</table></div></details>
 <details class="sec" id="sec-model" ${OPEN.model?"open":""} ontoggle="OPEN.model=this.open"><summary>How the model is learning</summary><div class="body"><div class="sub" style="margin-bottom:10px">“Spread” is how far a result usually lands from the projection. If the measured spread is bigger than we assumed, rungs far from the line are riskier than they look, and the model widens its numbers as games pile up.</div>${calTable()}</div></details>
 ${D.ungraded?`<div class="sub" style="margin-top:12px">${D.ungraded} older game(s) could not be matched to a final score and are still ungraded.</div>`:""}
-<div class="foot">Method: other books’ lines set each game’s projection, then every rung is priced on a normal curve. A play needs enough model edge for its odds range, no negative edge against the other books, and a sane data check. Quarter Kelly, 0.5–2u, capped per game and per day. Past results do not guarantee future profit.</div>`;chart()}
+<div class="foot">Method: for every rung, the best price among nine sportsbooks is compared with the other books’ no-vig fair probability. A play needs at least a 3% edge, at least one other book pricing the same line, and a sane-data check. Sized by quarter Kelly (0.5–2u) and capped per game, per market and per day. Past results do not guarantee future profit.</div>`;chart()}
 Promise.all([fetch("data.json?"+Date.now()).then(r=>r.json()),fetch("archive.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch("near.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,ar,nr])=>{D=d;A=ar;N=nr;
 document.getElementById("up").textContent="Updated "+new Date(d.updated).toLocaleString()+" · $"+d.unit.toFixed(2)+" units · pregame only";render()}).catch(e=>{document.getElementById("up").textContent="Could not load data.json: "+e.message});
 </script></body></html>

@@ -69576,10 +69576,26 @@
      "nv0": 0.234,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-28T23:35:19.000Z",
+      "odds": 260,
+      "clvp": 0.1111,
+      "pc": 0.2693,
+      "clv": 0.0,
+      "mu_move": 0.6
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 22.83,
+    "h1total": 65.95,
+    "h1ttH": 42.68,
+    "total": 139.93,
+    "ttH": 86.56,
+    "ttA": 53.07
+   }
   },
   "VDQGOAsQbM946X3SNqD3": {
    "id": "VDQGOAsQbM946X3SNqD3",
@@ -69715,10 +69731,24 @@
      "nv0": 0.1698,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-28T23:35:19.000Z",
+      "pc": 0.1916,
+      "clv": 0.0,
+      "mu_move": -0.24
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 26.31,
+    "h1total": 70.0,
+    "h1ttH": 43.7,
+    "total": 146.0,
+    "ttH": 87.83,
+    "ttA": 58.02
+   }
   },
   "2dW2PC0CWQwEwDhTQB96": {
    "id": "2dW2PC0CWQwEwDhTQB96",

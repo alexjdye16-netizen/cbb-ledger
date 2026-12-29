@@ -70344,10 +70344,26 @@
      "nv0": 0.1563,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-29T00:43:50.000Z",
+      "odds": 460,
+      "clvp": 0.0714,
+      "pc": 0.1824,
+      "clv": 0.0,
+      "mu_move": 0.21
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1total": 68.0,
+    "h1ttH": 41.95,
+    "ttH": 85.42,
+    "ttA": 57.5,
+    "h1ttA": 25.84,
+    "total": 142.92
+   }
   },
   "Kzu9XI1nnxZ2maLzruly": {
    "id": "Kzu9XI1nnxZ2maLzruly",

@@ -71553,10 +71553,24 @@
      "nv0": 0.1955,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-29T18:44:39.000Z",
+      "pc": 0.2101,
+      "clv": -0.0163,
+      "mu_move": -0.44
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "ttH": 89.85,
+    "h1total": 74.61,
+    "h1ttA": 30.5,
+    "ttA": 65.82,
+    "total": 156.0,
+    "h1ttH": 43.91
+   }
   },
   "sNBIxiNxH0GWRlnhYGTr": {
    "id": "sNBIxiNxH0GWRlnhYGTr",

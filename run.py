@@ -196,7 +196,7 @@ def price_game(ev, cal=None):
                        "nv0": round(nvside(paired[bb], side), 4) if bb in paired else None}
                 if e > M.MAX_EV: glitch += 1; continue
                 nearc.append(rec)
-                if e >= M.SHOP_MIN_EDGE: cands.append(dict(rec, d=d, solo=False))
+                if e >= M.SHOP_MIN_EDGE and px[bb] <= M.MAX_PLAY_ODDS: cands.append(dict(rec, d=d, solo=False))
     best = {}
     for c in cands:
         if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c

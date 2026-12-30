@@ -1,10 +1,10 @@
 {
  "clv": {
-  "n": 15,
-  "avg": 0.0063,
-  "pos": 8
+  "n": 16,
+  "avg": 0.0064,
+  "pos": 9
  },
- "updated": "2026-12-29T23:06:23.195994+00:00",
+ "updated": "2026-12-30T00:02:02.276082+00:00",
  "scanned": 55,
  "bankroll": 79.06,
  "unit": 2.5,
@@ -2089,10 +2089,22 @@
      "nv0": 0.1768,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-30T00:02:02.000Z",
+      "mu_move": 0.88
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 29.03,
+    "h1total": 72.76,
+    "total": 153.5,
+    "ttA": 63.99,
+    "ttH": 89.23,
+    "h1ttH": 43.27
+   }
   },
   {
    "id": "PFNG9HOHJaY2e4v12XNT",
@@ -2228,10 +2240,26 @@
      "nv0": 0.1774,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-30T00:02:02.000Z",
+      "odds": 400,
+      "clvp": 0.06,
+      "pc": 0.2154,
+      "clv": 0.0082,
+      "mu_move": 0.62
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 33.13,
+    "h1total": 71.17,
+    "total": 151.02,
+    "ttA": 71.03,
+    "ttH": 80.09,
+    "h1ttH": 37.88
+   }
   },
   {
    "id": "YUlkqLI5ZUGileNgXl7y",

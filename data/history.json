@@ -74561,10 +74561,22 @@
      "nv0": 0.1768,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-30T00:02:02.000Z",
+      "mu_move": 0.88
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 29.03,
+    "h1total": 72.76,
+    "total": 153.5,
+    "ttA": 63.99,
+    "ttH": 89.23,
+    "h1ttH": 43.27
+   }
   },
   "PFNG9HOHJaY2e4v12XNT": {
    "id": "PFNG9HOHJaY2e4v12XNT",
@@ -74700,10 +74712,26 @@
      "nv0": 0.1774,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-30T00:02:02.000Z",
+      "odds": 400,
+      "clvp": 0.06,
+      "pc": 0.2154,
+      "clv": 0.0082,
+      "mu_move": 0.62
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 33.13,
+    "h1total": 71.17,
+    "total": 151.02,
+    "ttA": 71.03,
+    "ttH": 80.09,
+    "h1ttH": 37.88
+   }
   },
   "UsWGxYNK0iBRKS8u5VLl": {
    "id": "UsWGxYNK0iBRKS8u5VLl",

@@ -78568,10 +78568,24 @@
      "nv0": 0.2155,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-30T16:20:17.000Z",
+      "pc": 0.2832,
+      "clv": 0.025,
+      "mu_move": 1.0
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1total": 80.44,
+    "h1ttA": 32.85,
+    "h1ttH": 47.04,
+    "total": 168.5,
+    "ttH": 97.01,
+    "ttA": 71.5
+   }
   },
   "agEZkoHOlOMufcE0kRpP": {
    "id": "agEZkoHOlOMufcE0kRpP",

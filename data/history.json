@@ -79209,10 +79209,24 @@
      "nv0": 0.2237,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-30T18:42:07.000Z",
+      "odds": 320,
+      "clvp": 0.0,
+      "mu_move": 0.5
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 34.3,
+    "ttH": 71.02,
+    "h1ttH": 33.11,
+    "h1total": 66.68,
+    "ttA": 71.52,
+    "total": 142.02
+   }
   },
   "rkhx1ukSpiQkR79BXlAP": {
    "id": "rkhx1ukSpiQkR79BXlAP",

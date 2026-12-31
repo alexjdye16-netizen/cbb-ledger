@@ -83350,10 +83350,26 @@
      "nv0": 0.2371,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-31T01:28:44.000Z",
+      "odds": 280,
+      "clvp": 0.0395,
+      "pc": 0.2647,
+      "clv": -0.0117,
+      "mu_move": 0.25
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 30.95,
+    "ttH": 72.5,
+    "ttA": 66.8,
+    "h1ttH": 34.25,
+    "h1total": 64.8,
+    "total": 138.99
+   }
   },
   "A9GsC5mze2vPEZq8mEAN": {
    "id": "A9GsC5mze2vPEZq8mEAN",

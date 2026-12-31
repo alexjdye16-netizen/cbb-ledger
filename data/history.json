@@ -86865,10 +86865,26 @@
      "nv0": 0.1858,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-31T20:32:43.000Z",
+      "odds": 430,
+      "clvp": -0.0377,
+      "pc": 0.2154,
+      "clv": -0.0005,
+      "mu_move": -0.1
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 36.5,
+    "ttH": 85.71,
+    "h1ttH": 40.3,
+    "ttA": 78.47,
+    "h1total": 77.33,
+    "total": 163.95
+   }
   },
   "C6d9jEj6Lf7KasgZ77uD": {
    "id": "C6d9jEj6Lf7KasgZ77uD",
@@ -87802,10 +87818,24 @@
      "nv0": 0.2466,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2026-12-31T20:32:43.000Z",
+      "odds": 280,
+      "clvp": 0.0,
+      "mu_move": -0.13
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 33.5,
+    "ttH": 67.9,
+    "h1ttH": 31.15,
+    "ttA": 71.92,
+    "h1total": 64.82,
+    "total": 139.5
+   }
   },
   "SuDMffnx1h97N5uK1PUD": {
    "id": "SuDMffnx1h97N5uK1PUD",

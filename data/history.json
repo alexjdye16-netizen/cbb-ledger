@@ -78480,7 +78480,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2155,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 86,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -78494,7 +78498,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1663,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 61,
+     "res": "W",
+     "pl": 4.7
     },
     {
      "m": "h1total",
@@ -78508,7 +78516,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.268,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "W",
+     "pl": 2.5
     },
     {
      "m": "total",
@@ -78522,7 +78534,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 147,
+     "res": "W",
+     "pl": 2.4
     },
     {
      "m": "h1ttH",
@@ -78536,7 +78552,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 42,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -78550,7 +78570,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 26,
+     "res": "W",
+     "pl": 0.962
     }
    ],
    "plays": [
@@ -78574,10 +78598,18 @@
       "pc": 0.2634,
       "clv": 0.0052,
       "mu_move": 0.33
-     }
+     },
+     "act": 86,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 61,
+    "h": 86,
+    "a1": 26,
+    "h1": 42
+   },
    "close_mu": {
     "h1ttH": 46.94,
     "ttH": 96.34,
@@ -78633,7 +78665,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2371,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -78647,7 +78683,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2058,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -78661,7 +78701,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 145,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -78675,7 +78719,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4854,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "W",
+     "pl": 0.943
     },
     {
      "m": "ttA",
@@ -78689,7 +78737,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 72,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -78703,11 +78755,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 0.901
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 72,
+    "h": 73,
+    "a1": 36,
+    "h1": 40
+   }
   },
   "0WFnWZh1Dhz0NtLhcrv2": {
    "id": "0WFnWZh1Dhz0NtLhcrv2",
@@ -78755,7 +78816,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2311,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 57,
+     "res": "W",
+     "pl": 3.05
     },
     {
      "m": "ttH",
@@ -78769,7 +78834,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 60,
+     "res": "W",
+     "pl": 4.1
     },
     {
      "m": "total",
@@ -78783,7 +78852,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 109,
+     "res": "W",
+     "pl": 2.4
     },
     {
      "m": "ttA",
@@ -78797,7 +78870,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 49,
+     "res": "W",
+     "pl": 3.85
     },
     {
      "m": "h1ttA",
@@ -78811,7 +78888,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 21,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -78825,11 +78906,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 0.98
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 49,
+    "h": 60,
+    "a1": 21,
+    "h1": 36
+   }
   },
   "MMTUG4lm9LR5SurEuJqu": {
    "id": "MMTUG4lm9LR5SurEuJqu",
@@ -78877,7 +78967,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1698,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -78891,7 +78985,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1788,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -78905,7 +79003,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2983,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 147,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -78919,7 +79021,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -78933,7 +79039,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5042,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -78947,11 +79057,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4854,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 77,
+    "h": 70,
+    "a1": 35,
+    "h1": 40
+   }
   },
   "YlksaT7pMY9QZRkFGRUn": {
    "id": "YlksaT7pMY9QZRkFGRUn",
@@ -78999,7 +79118,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1735,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "W",
+     "pl": 4.4
     },
     {
      "m": "ttA",
@@ -79013,7 +79136,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1788,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 53,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -79027,7 +79154,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2058,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 93,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -79041,7 +79172,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 146,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -79055,7 +79190,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 25,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -79069,11 +79208,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 57,
+     "res": "W",
+     "pl": 0.885
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 53,
+    "h": 93,
+    "a1": 25,
+    "h1": 57
+   }
   },
   "gfJEcxpGoP2AeGhUCBaI": {
    "id": "gfJEcxpGoP2AeGhUCBaI",
@@ -79121,7 +79269,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2237,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -79135,7 +79287,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1988,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 56,
+     "res": "W",
+     "pl": 3.75
     },
     {
      "m": "ttA",
@@ -79149,7 +79305,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -79163,7 +79323,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2674,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 131,
+     "res": "W",
+     "pl": 2.5
     },
     {
      "m": "h1ttH",
@@ -79177,7 +79341,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5146,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -79191,7 +79359,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5239,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "W",
+     "pl": 0.8
     }
    ],
    "plays": [
@@ -79215,10 +79387,18 @@
       "odds": 320,
       "clvp": 0.0,
       "mu_move": 0.5
-     }
+     },
+     "act": 70,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 75,
+    "h": 56,
+    "a1": 40,
+    "h1": 30
+   },
    "close_mu": {
     "h1ttA": 34.3,
     "ttH": 71.02,
@@ -79274,7 +79454,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1768,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 66,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -79288,7 +79472,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2058,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 60,
+     "res": "W",
+     "pl": 3.6
     },
     {
      "m": "ttA",
@@ -79302,7 +79490,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2632,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 59,
+     "res": "W",
+     "pl": 2.6
     },
     {
      "m": "total",
@@ -79316,7 +79508,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 119,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -79330,7 +79526,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5239,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -79344,11 +79544,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 59,
+    "h": 60,
+    "a1": 34,
+    "h1": 32
+   }
   },
   "63bC17AcFQnU1UXdTAJV": {
    "id": "63bC17AcFQnU1UXdTAJV",
@@ -79396,7 +79605,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2371,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 48,
+     "res": "W",
+     "pl": 2.95
     },
     {
      "m": "ttH",
@@ -79410,7 +79623,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1755,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -79424,7 +79641,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 26,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "ttA",
@@ -79438,7 +79659,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2832,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -79452,7 +79677,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4224,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 137,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -79466,11 +79695,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 22,
+     "res": "W",
+     "pl": 0.926
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 73,
+    "a1": 22,
+    "h1": 26
+   }
   },
   "iTaqVDIfJQcN2r3BKHF1": {
    "id": "iTaqVDIfJQcN2r3BKHF1",
@@ -79518,7 +79756,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -79532,7 +79774,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 62,
+     "res": "W",
+     "pl": 2.35
     },
     {
      "m": "total",
@@ -79546,7 +79792,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 141,
+     "res": "W",
+     "pl": 2.4
     },
     {
      "m": "h1total",
@@ -79560,7 +79810,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1875,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -79574,7 +79828,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4698,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 45,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -79588,7 +79846,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 28,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [
@@ -79614,10 +79876,18 @@
       "pc": 0.2226,
       "clv": 0.0005,
       "mu_move": -0.25
-     }
+     },
+     "act": 79,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 62,
+    "h": 79,
+    "a1": 28,
+    "h1": 45
+   },
    "close_mu": {
     "h1ttA": 35.33,
     "total": 156.0,
@@ -79673,7 +79943,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.208,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 63,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -79687,7 +79961,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1992,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -79701,7 +79979,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5042,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 33,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "total",
@@ -79715,7 +79997,11 @@
      "n_others": 5,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 136,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "h1ttA",
@@ -79729,7 +80015,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5289,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -79743,7 +80033,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 67,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -79769,10 +80063,18 @@
       "pc": 0.2647,
       "clv": 0.0,
       "mu_move": -0.0
-     }
+     },
+     "act": 63,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 67,
+    "h": 69,
+    "a1": 30,
+    "h1": 33
+   },
    "close_mu": {
     "h1ttA": 31.5,
     "total": 133.5,
@@ -79828,7 +80130,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1788,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 94,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -79842,7 +80148,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4383,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 44,
+     "res": "W",
+     "pl": 1.13
     },
     {
      "m": "total",
@@ -79856,7 +80166,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.234,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 170,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -79870,7 +80184,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -79884,7 +80202,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4459,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 93,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -79898,7 +80220,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5042,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 49,
+     "res": "W",
+     "pl": 0.87
     }
    ],
    "plays": [
@@ -79922,10 +80248,18 @@
       "pc": 0.2101,
       "clv": 0.0047,
       "mu_move": 0.23
-     }
+     },
+     "act": 94,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 76,
+    "h": 94,
+    "a1": 44,
+    "h1": 49
+   },
    "close_mu": {
     "h1ttA": 35.31,
     "total": 160.5,
@@ -79981,7 +80315,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1788,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 63,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -79995,7 +80333,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 78,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -80009,7 +80351,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1992,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -80023,7 +80369,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3026,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 146,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -80037,7 +80387,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 33,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -80051,11 +80405,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "W",
+     "pl": 0.926
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 78,
+    "h": 68,
+    "a1": 30,
+    "h1": 33
+   }
   },
   "1VAGsOOvt7rwzn1YUEuc": {
    "id": "1VAGsOOvt7rwzn1YUEuc",
@@ -80103,7 +80466,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2941,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 151,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80117,7 +80484,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4759,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "W",
+     "pl": 0.962
     },
     {
      "m": "h1total",
@@ -80131,7 +80502,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4694,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "h1ttH",
@@ -80145,7 +80520,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 29,
+     "res": "W",
+     "pl": 0.833
     },
     {
      "m": "ttH",
@@ -80159,11 +80538,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 77,
+    "h": 74,
+    "a1": 35,
+    "h1": 29
+   }
   },
   "FoX3gKGLxFkwwaI1gET7": {
    "id": "FoX3gKGLxFkwwaI1gET7",
@@ -80211,7 +80599,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2182,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -80225,7 +80617,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2475,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 157,
+     "res": "W",
+     "pl": 2.8
     },
     {
      "m": "h1ttH",
@@ -80239,7 +80635,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4408,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 44,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -80253,7 +80653,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2022,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80267,7 +80671,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2764,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -80281,7 +80689,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5289,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "W",
+     "pl": 0.781
     }
    ],
    "plays": [
@@ -80305,10 +80717,18 @@
       "odds": 340,
       "clvp": -0.0227,
       "mu_move": 0.17
-     }
+     },
+     "act": 79,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 76,
+    "h": 81,
+    "a1": 35,
+    "h1": 44
+   },
    "close_mu": {
     "ttH": 73.82,
     "h1ttH": 34.69,
@@ -80364,7 +80784,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2401,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -80378,7 +80802,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 162,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80392,7 +80820,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2721,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -80406,7 +80838,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5146,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 46,
+     "res": "W",
+     "pl": 0.833
     },
     {
      "m": "ttH",
@@ -80420,7 +80856,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -80434,11 +80874,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5203,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 82,
+    "h": 80,
+    "a1": 34,
+    "h1": 46
+   }
   },
   "SVFSYG5lm7Rw8Zbp3SmI": {
    "id": "SVFSYG5lm7Rw8Zbp3SmI",
@@ -80486,7 +80935,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1673,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 71,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -80500,7 +80953,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3079,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 137,
+     "res": "W",
+     "pl": 2.05
     },
     {
      "m": "ttH",
@@ -80514,7 +80971,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80528,7 +80989,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.268,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 58,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -80542,7 +81007,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -80556,11 +81025,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 58,
+    "h": 79,
+    "a1": 35,
+    "h1": 36
+   }
   },
   "eX2i3pImU8J5zmpzn4Rk": {
    "id": "eX2i3pImU8J5zmpzn4Rk",
@@ -80608,7 +81086,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2475,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 151,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80622,7 +81104,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "ttH",
@@ -80636,7 +81122,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -80650,11 +81140,20 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 65,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 81,
+    "h": 70,
+    "a1": 30,
+    "h1": 35
+   }
   },
   "oWpwZph0esIHH4CGSR2b": {
    "id": "oWpwZph0esIHH4CGSR2b",
@@ -80702,7 +81201,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1788,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80716,7 +81219,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 83,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -80730,7 +81237,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 161,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -80744,7 +81255,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 78,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -80758,7 +81273,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 38,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -80772,11 +81291,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 83,
+    "h": 78,
+    "a1": 38,
+    "h1": 32
+   }
   },
   "sgDNR8qAde1N3lU7sjnQ": {
    "id": "sgDNR8qAde1N3lU7sjnQ",
@@ -80824,7 +81352,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2014,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80838,7 +81370,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1824,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "W",
+     "pl": 4.15
     },
     {
      "m": "total",
@@ -80852,7 +81388,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2924,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 160,
+     "res": "W",
+     "pl": 2.2
     },
     {
      "m": "h1total",
@@ -80866,7 +81406,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -80880,7 +81424,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5146,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -80894,7 +81442,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5188,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "W",
+     "pl": 0.82
     }
    ],
    "plays": [
@@ -80918,10 +81470,18 @@
       "pc": 0.2248,
       "clv": -0.0106,
       "mu_move": -0.31
-     }
+     },
+     "act": 79,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 81,
+    "h": 79,
+    "a1": 35,
+    "h1": 40
+   },
    "close_mu": {
     "ttH": 81.29,
     "h1ttH": 38.16,
@@ -80977,7 +81537,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2222,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 142,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -80991,7 +81555,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4783,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 85,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "ttH",
@@ -81005,7 +81573,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 57,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81019,11 +81591,20 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 67,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 85,
+    "h": 57,
+    "a1": 44,
+    "h1": 23
+   }
   },
   "28iFA01nFKzKUaaVSPFj": {
    "id": "28iFA01nFKzKUaaVSPFj",
@@ -81071,7 +81652,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 161,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -81085,7 +81670,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 87,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81099,7 +81688,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -81113,7 +81706,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -81127,11 +81724,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 87,
+    "a1": 36,
+    "h1": 41
+   }
   },
   "7ViTlijlngXRl9ZliBLA": {
    "id": "7ViTlijlngXRl9ZliBLA",
@@ -81179,7 +81785,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 166,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -81193,7 +81803,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4669,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 66,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -81207,7 +81821,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 100,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81221,7 +81839,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 94,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1ttA",
@@ -81235,11 +81857,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 55,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 100,
+    "h": 66,
+    "a1": 55,
+    "h1": 39
+   }
   },
   "Aqxnjyhk3hpfS8Jpk18l": {
    "id": "Aqxnjyhk3hpfS8Jpk18l",
@@ -81275,7 +81906,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 113,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -81289,7 +81924,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -81303,11 +81942,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 45,
+     "res": "W",
+     "pl": 0.833
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 68,
+    "h": 45,
+    "a1": 31,
+    "h1": 16
+   }
   },
   "CFlTv9LBOV7BYHvFopm7": {
    "id": "CFlTv9LBOV7BYHvFopm7",
@@ -81355,7 +82003,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 157,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -81369,7 +82021,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "ttH",
@@ -81383,7 +82039,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 78,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81397,7 +82057,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -81411,7 +82075,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -81425,11 +82093,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 79,
+    "h": 78,
+    "a1": 36,
+    "h1": 32
+   }
   },
   "V1KhcsKqUAxrtnhNA5Wr": {
    "id": "V1KhcsKqUAxrtnhNA5Wr",
@@ -81477,7 +82154,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1842,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 82,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -81491,7 +82172,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1916,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 91,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -81505,7 +82190,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 173,
+     "res": "W",
+     "pl": 2.35
     },
     {
      "m": "h1total",
@@ -81519,7 +82208,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2608,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "W",
+     "pl": 2.6
     },
     {
      "m": "h1ttH",
@@ -81533,7 +82226,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 47,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -81547,7 +82244,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 33,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -81573,10 +82274,18 @@
       "pc": 0.2174,
       "clv": 0.0015,
       "mu_move": 0.42
-     }
+     },
+     "act": 82,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 82,
+    "h": 91,
+    "a1": 33,
+    "h1": 47
+   },
    "close_mu": {
     "total": 152.76,
     "h1ttA": 37.5,
@@ -81632,7 +82341,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2941,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 129,
+     "res": "W",
+     "pl": 2.2
     },
     {
      "m": "ttA",
@@ -81646,7 +82359,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 57,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81660,7 +82377,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 58,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -81674,7 +82395,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 72,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -81688,11 +82413,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 57,
+    "h": 72,
+    "a1": 35,
+    "h1": 23
+   }
   },
   "lwvUDI8W1gYiFqdH8r5E": {
    "id": "lwvUDI8W1gYiFqdH8r5E",
@@ -81724,7 +82458,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5065,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 166,
+     "res": "W",
+     "pl": 0.885
     },
     {
      "m": "h1total",
@@ -81738,11 +82476,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "W",
+     "pl": 0.952
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 86,
+    "h": 80,
+    "a1": 43,
+    "h1": 39
+   }
   },
   "t0RhUipZ771tFje9hiHi": {
    "id": "t0RhUipZ771tFje9hiHi",
@@ -81790,7 +82537,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1842,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81804,7 +82555,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1735,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -81818,7 +82573,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1845,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 62,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -81832,7 +82591,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2475,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 137,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -81846,7 +82609,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -81860,11 +82627,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5188,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 0.82
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 62,
+    "h": 75,
+    "a1": 32,
+    "h1": 36
+   }
   },
   "vbCM5APaJ71eA0CE2Tbf": {
    "id": "vbCM5APaJ71eA0CE2Tbf",
@@ -81912,7 +82688,11 @@
      "n_others": 5,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 146,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -81926,7 +82706,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 59,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -81940,7 +82724,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "ttH",
@@ -81954,11 +82742,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "W",
+     "pl": 0.87
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 69,
+    "h": 77,
+    "a1": 27,
+    "h1": 32
+   }
   },
   "yVIRM5qUjYZ0BkgwdJ2u": {
    "id": "yVIRM5qUjYZ0BkgwdJ2u",
@@ -82006,7 +82803,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 124,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82020,7 +82821,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 65,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82034,7 +82839,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 59,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1ttH",
@@ -82048,7 +82857,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 22,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1total",
@@ -82062,11 +82875,20 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 56,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 65,
+    "h": 59,
+    "a1": 34,
+    "h1": 22
+   }
   },
   "ynyGHPDLgljlSzd3frIG": {
    "id": "ynyGHPDLgljlSzd3frIG",
@@ -82114,7 +82936,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1627,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82128,7 +82954,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1916,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -82142,7 +82972,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 147,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82156,7 +82990,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.268,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 66,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -82170,7 +83008,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -82184,11 +83026,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "W",
+     "pl": 0.926
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 66,
+    "h": 81,
+    "a1": 30,
+    "h1": 40
+   }
   },
   "G9pRHHJTTvHGla5iHlom": {
    "id": "G9pRHHJTTvHGla5iHlom",
@@ -82236,7 +83087,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1709,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 60,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82250,7 +83105,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.204,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -82264,7 +83123,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 140,
+     "res": "W",
+     "pl": 2.4
     },
     {
      "m": "h1ttH",
@@ -82278,7 +83141,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4452,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -82292,7 +83159,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4085,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "W",
+     "pl": 1.3
     },
     {
      "m": "h1ttA",
@@ -82306,11 +83177,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "W",
+     "pl": 0.901
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 80,
+    "h": 60,
+    "a1": 40,
+    "h1": 30
+   }
   },
   "ioeFOGT90xqjccgyjdTn": {
    "id": "ioeFOGT90xqjccgyjdTn",
@@ -82358,7 +83238,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2608,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 161,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -82372,7 +83256,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4694,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 85,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82386,7 +83274,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4783,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "ttH",
@@ -82400,11 +83292,20 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 81,
+    "h": 80,
+    "a1": 43,
+    "h1": 42
+   }
   },
   "A9bSqYqhWqldNiHuzfpt": {
    "id": "A9bSqYqhWqldNiHuzfpt",
@@ -82452,7 +83353,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3026,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 142,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -82466,7 +83371,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4694,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "ttA",
@@ -82480,7 +83389,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82494,7 +83407,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 78,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "h1ttH",
@@ -82508,11 +83425,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 42,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 78,
+    "a1": 31,
+    "h1": 42
+   }
   },
   "ByuS1SBawchMtH4Ncc23": {
    "id": "ByuS1SBawchMtH4Ncc23",
@@ -82548,7 +83474,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2983,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 178,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82562,7 +83492,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 88,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82576,11 +83510,20 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 90,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 88,
+    "h": 90,
+    "a1": 32,
+    "h1": 40
+   }
   },
   "ClgeAnRSPZFGYHeohYu2": {
    "id": "ClgeAnRSPZFGYHeohYu2",
@@ -82628,7 +83571,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 130,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82642,7 +83589,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82656,7 +83607,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 61,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "h1total",
@@ -82670,11 +83625,20 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 61,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 61,
+    "h": 69,
+    "a1": 26,
+    "h1": 35
+   }
   },
   "JibQprm2PXG4yuDAUIEn": {
    "id": "JibQprm2PXG4yuDAUIEn",
@@ -82722,7 +83686,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2597,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 168,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82736,7 +83704,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1824,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 85,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82750,7 +83722,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1842,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 83,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -82764,7 +83740,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4085,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -82778,7 +83758,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 44,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -82792,11 +83776,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5146,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 31,
+     "res": "W",
+     "pl": 0.833
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 83,
+    "h": 85,
+    "a1": 31,
+    "h1": 44
+   }
   },
   "LvuLhl8Nh8W9DzHzC5Zj": {
    "id": "LvuLhl8Nh8W9DzHzC5Zj",
@@ -82844,7 +83837,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2371,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 71,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -82858,7 +83855,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1916,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 84,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82872,7 +83873,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1842,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -82886,7 +83891,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 164,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -82900,7 +83909,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 39,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "h1ttA",
@@ -82914,11 +83927,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 84,
+    "h": 80,
+    "a1": 32,
+    "h1": 39
+   }
   },
   "NGQu51cm9SUvPI3xmVyh": {
    "id": "NGQu51cm9SUvPI3xmVyh",
@@ -82966,7 +83988,11 @@
      "n_others": 5,
      "shop": 1,
      "nv0": 0.4935,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 191,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -82980,7 +84006,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 72,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -82994,11 +84024,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5203,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 93,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 98,
+    "h": 93,
+    "a1": 37,
+    "h1": 35
+   }
   },
   "r2TPa0jN4hPaLhWLiTcv": {
    "id": "r2TPa0jN4hPaLhWLiTcv",
@@ -83046,7 +84085,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 175,
+     "res": "W",
+     "pl": 2.4
     },
     {
      "m": "ttA",
@@ -83060,7 +84103,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 88,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "ttH",
@@ -83074,7 +84121,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 87,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -83088,11 +84139,20 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 87,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 88,
+    "h": 87,
+    "a1": 39,
+    "h1": 48
+   }
   },
   "8qCEBzsnLZy1I7lSsioh": {
    "id": "8qCEBzsnLZy1I7lSsioh",
@@ -83140,7 +84200,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1673,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 72,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -83154,7 +84218,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 84,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -83168,7 +84236,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.3294,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 151,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -83182,7 +84254,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5188,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "W",
+     "pl": 0.82
     },
     {
      "m": "ttA",
@@ -83196,7 +84272,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1775,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 67,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -83210,11 +84290,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4854,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "W",
+     "pl": 0.943
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 67,
+    "h": 84,
+    "a1": 32,
+    "h1": 40
+   }
   },
   "OcXxnaJ1Qlnt3UE5phrm": {
    "id": "OcXxnaJ1Qlnt3UE5phrm",
@@ -83262,7 +84351,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2371,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -83276,7 +84369,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1709,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -83290,7 +84387,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.19,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 62,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -83304,7 +84405,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 136,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -83318,7 +84423,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5104,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 42,
+     "res": "W",
+     "pl": 0.847
     },
     {
      "m": "h1ttA",
@@ -83332,7 +84441,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5042,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 31,
+     "res": "W",
+     "pl": 0.87
     }
    ],
    "plays": [
@@ -83358,10 +84471,18 @@
       "pc": 0.2647,
       "clv": -0.0117,
       "mu_move": 0.25
-     }
+     },
+     "act": 73,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 62,
+    "h": 74,
+    "a1": 31,
+    "h1": 42
+   },
    "close_mu": {
     "h1ttA": 30.95,
     "ttH": 72.5,
@@ -83417,7 +84538,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1916,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -83431,7 +84556,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1824,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 89,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -83445,7 +84574,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -83459,7 +84592,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2974,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 162,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -83473,7 +84610,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.3639,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -83487,7 +84628,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 43,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -83513,10 +84658,18 @@
       "pc": 0.2129,
       "clv": -0.006,
       "mu_move": -0.11
-     }
+     },
+     "act": 73,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 73,
+    "h": 89,
+    "a1": 34,
+    "h1": 43
+   },
    "close_mu": {
     "ttA": 70.08,
     "total": 158.0,
@@ -83525,9 +84678,4917 @@
     "h1ttH": 42.3,
     "h1ttA": 32.5
    }
+  },
+  "F3Hea2ngijq3qDWi3rTw": {
+   "id": "F3Hea2ngijq3qDWi3rTw",
+   "commence": "2026-12-31T18:00:00.000Z",
+   "away": "Southern Mississippi Golden Eagles",
+   "home": "Georgia State Panthers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 69.64,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.7,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.9,
+     "ref": false
+    },
+    "total": {
+     "mu": 148.57,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.88,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 78.2,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 69.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.22,
+     "ev": 0.1001,
+     "ref_p": 0.22,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 158.5,
+     "odds": 245,
+     "book": "bovada",
+     "p": 0.2945,
+     "ev": 0.0159,
+     "ref_p": 0.2945,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2715,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 78.5,
+     "odds": 385,
+     "book": "bovada",
+     "p": 0.209,
+     "ev": 0.0134,
+     "ref_p": 0.209,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.193,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 64.5,
+     "odds": 260,
+     "book": "fanduel",
+     "p": 0.2725,
+     "ev": -0.0189,
+     "ref_p": 0.2725,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2632,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 36.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5221,
+     "ev": -0.0239,
+     "ref_p": 0.5221,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 32.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0298,
+     "ref_p": 0.4899,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "jZeFjMMHQRgKwDddKRR3": {
+   "id": "jZeFjMMHQRgKwDddKRR3",
+   "commence": "2026-12-31T18:00:00.000Z",
+   "away": "Troy State Trojans",
+   "home": "Appalachian State Mountaineers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 63.45,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 29.33,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.86,
+     "ref": false
+    },
+    "total": {
+     "mu": 135.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 63.91,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 71.88,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 54.5,
+     "odds": 460,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0729,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1673,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 62.5,
+     "odds": 470,
+     "book": "fanduel",
+     "p": 0.1811,
+     "ev": 0.0321,
+     "ref_p": 0.1811,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1663,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 73.5,
+     "odds": 443,
+     "book": "draftkings",
+     "p": 0.1896,
+     "ev": 0.0293,
+     "ref_p": 0.1896,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.172,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 127.5,
+     "odds": 215,
+     "book": "bovada",
+     "p": 0.3125,
+     "ev": -0.0156,
+     "ref_p": 0.3125,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2983,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 33.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.0406,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 29.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5103,
+     "ev": -0.046,
+     "ref_p": 0.5103,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "woO4beIZJz3BArr7PQzM": {
+   "id": "woO4beIZJz3BArr7PQzM",
+   "commence": "2026-12-31T18:00:00.000Z",
+   "away": "Monmouth",
+   "home": "Stony Brook Seawolves",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 63.8,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 29.9,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 34.12,
+     "ref": false
+    },
+    "total": {
+     "mu": 136.84,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 64.67,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.31,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 63.5,
+     "odds": 420,
+     "book": "fanduel",
+     "p": 0.2068,
+     "ev": 0.0755,
+     "ref_p": 0.2068,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1822,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 57.5,
+     "odds": 285,
+     "book": "bovada",
+     "p": 0.268,
+     "ev": 0.032,
+     "ref_p": 0.268,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2433,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 128.5,
+     "odds": 215,
+     "book": "bovada",
+     "p": 0.3125,
+     "ev": -0.0156,
+     "ref_p": 0.3125,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2983,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 70.5,
+     "odds": 235,
+     "book": "fanduel",
+     "p": 0.2913,
+     "ev": -0.0241,
+     "ref_p": 0.2913,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2831,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 33.5,
+     "odds": -122,
+     "book": "fanduel",
+     "p": 0.5328,
+     "ev": -0.0304,
+     "ref_p": 0.5328,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5188,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 29.5,
+     "odds": -122,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0532,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5188,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "2TqltuLNN2kejER3kj2L": {
+   "id": "2TqltuLNN2kejER3kj2L",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Drexel",
+   "home": "William And Mary Tribe",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 72.4,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 33.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 39.09,
+     "ref": false
+    },
+    "total": {
+     "mu": 154.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.08,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.09,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 90.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.233,
+     "ev": 0.1302,
+     "ref_p": 0.233,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 165.5,
+     "odds": 280,
+     "book": "caesars",
+     "p": 0.2771,
+     "ev": 0.0528,
+     "ref_p": 0.2771,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2475,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": 220,
+     "book": "fanduel",
+     "p": 0.3128,
+     "ev": 0.001,
+     "ref_p": 0.3128,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2959,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": 100,
+     "book": "bovada",
+     "p": 0.4897,
+     "ev": -0.0205,
+     "ref_p": 0.4897,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4694,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 38.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5196,
+     "ev": -0.0287,
+     "ref_p": 0.5196,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 72.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0303,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 90.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.233,
+     "ev": 0.1302,
+     "ref_p": 0.233,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "59jJXk2Uhrm65UYIffIW": {
+   "id": "59jJXk2Uhrm65UYIffIW",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "North Carolina A&T Aggies",
+   "home": "Elon",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 68.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 32.32,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.08,
+     "ref": false
+    },
+    "total": {
+     "mu": 146.74,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.37,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 76.52,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 85.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2077,
+     "ev": 0.0594,
+     "ref_p": 0.2077,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 136.5,
+     "odds": 260,
+     "book": "caesars",
+     "p": 0.2771,
+     "ev": -0.0026,
+     "ref_p": 0.2771,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2597,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 61.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2028,
+     "ev": -0.0061,
+     "ref_p": 0.2028,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.5051,
+     "ev": -0.0358,
+     "ref_p": 0.5051,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 68.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0384,
+     "ref_p": 0.5101,
+     "n_others": 5,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 35.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4758,
+     "ev": -0.0483,
+     "ref_p": 0.4758,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "FmOFaM36vAwJhCgtXOhu": {
+   "id": "FmOFaM36vAwJhCgtXOhu",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Arkansas State Red Wolves",
+   "home": "James Madison Dukes",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 76.75,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.94,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.72,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.96,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 74.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2397,
+     "ev": 0.1388,
+     "ref_p": 0.2397,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 67.5,
+     "odds": 425,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": 0.0372,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1788,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 155.5,
+     "odds": 200,
+     "book": "bovada",
+     "p": 0.3383,
+     "ev": 0.0148,
+     "ref_p": 0.3383,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3125,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 71.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2041,
+     "ev": 0.0003,
+     "ref_p": 0.2041,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 38.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.0406,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0575,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 74.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2397,
+     "ev": 0.1388,
+     "ref_p": 0.2397,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "RGZ3ukSfTLBjg2lnHQtP": {
+   "id": "RGZ3ukSfTLBjg2lnHQtP",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Louisiana-Monroe Warhawks",
+   "home": "Old Dominion Monarchs",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 64.8,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 28.33,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.31,
+     "ref": false
+    },
+    "total": {
+     "mu": 137.41,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 61.18,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 75.86,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 55.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1824,
+     "ev": 0.049,
+     "ref_p": 0.1824,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 66.5,
+     "odds": 470,
+     "book": "fanduel",
+     "p": 0.1839,
+     "ev": 0.0484,
+     "ref_p": 0.1839,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1663,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 67.5,
+     "odds": 260,
+     "book": "fanduel",
+     "p": 0.2775,
+     "ev": -0.0011,
+     "ref_p": 0.2775,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2632,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 128.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.2924,
+     "ev": -0.0057,
+     "ref_p": 0.2924,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2757,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 36.5,
+     "odds": -115,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0463,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5042,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 28.5,
+     "odds": -106,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.048,
+     "ref_p": 0.4899,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4854,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "ZT0ErsSUU4KXHCsSvKhk": {
+   "id": "ZT0ErsSUU4KXHCsSvKhk",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Campbell",
+   "home": "UNC Wilmington Seahawks",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 71.94,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.94,
+     "ref": false
+    },
+    "total": {
+     "mu": 152.57,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.48,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 80.65,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 62.5,
+     "odds": 450,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0538,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1698,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 71.5,
+     "odds": 420,
+     "book": "fanduel",
+     "p": 0.2011,
+     "ev": 0.0456,
+     "ref_p": 0.2011,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1822,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 162.5,
+     "odds": 245,
+     "book": "bovada",
+     "p": 0.2924,
+     "ev": 0.0089,
+     "ref_p": 0.2924,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2715,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 63.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2028,
+     "ev": -0.0065,
+     "ref_p": 0.2028,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4949,
+     "ev": -0.0198,
+     "ref_p": 0.4949,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 37.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.05,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "r8HT67PIWlBHz8iyJdmp": {
+   "id": "r8HT67PIWlBHz8iyJdmp",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Florida Gulf Coast Eagles",
+   "home": "Central Arkansas Bears",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 74.24,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 35.07,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.94,
+     "ref": false
+    },
+    "total": {
+     "mu": 154.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.2,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 80.8,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 145.5,
+     "odds": 225,
+     "book": "bovada",
+     "p": 0.308,
+     "ev": 0.0009,
+     "ref_p": 0.308,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2892,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 80.5,
+     "odds": -110,
+     "book": "caesars",
+     "p": 0.5101,
+     "ev": -0.0261,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 73.5,
+     "odds": -115,
+     "book": "caesars",
+     "p": 0.5171,
+     "ev": -0.0332,
+     "ref_p": 0.5171,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5108,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 74.5,
+     "odds": -105,
+     "book": "bovada",
+     "p": 0.4899,
+     "ev": -0.0436,
+     "ref_p": 0.4899,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 35.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4797,
+     "ev": -0.0635,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 38.5,
+     "odds": -125,
+     "book": "draftkings",
+     "p": 0.5203,
+     "ev": -0.0635,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5203,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "vtLx2Dl6gwWaEzIpC7AD": {
+   "id": "vtLx2Dl6gwWaEzIpC7AD",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "North Alabama",
+   "home": "Bellarmine Knights",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.92,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.68,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 35.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 145.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 70.15,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 75.15,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 58.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1842,
+     "ev": 0.0591,
+     "ref_p": 0.1842,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 61.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2096,
+     "ev": 0.0269,
+     "ref_p": 0.2096,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 84.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.1958,
+     "ev": -0.0015,
+     "ref_p": 0.1958,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 136.5,
+     "odds": 215,
+     "book": "bovada",
+     "p": 0.3115,
+     "ev": -0.0189,
+     "ref_p": 0.3115,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2983,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 35.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0192,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0303,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "zmlKhHtqQCRDrx3hUrx3": {
+   "id": "zmlKhHtqQCRDrx3hUrx3",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Austin Peay",
+   "home": "Queens Royals",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 77.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.34,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.83,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.85,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.81,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 85.81,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 78.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.5021,
+     "ev": -0.0197,
+     "ref_p": 0.5021,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4779,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 163.5,
+     "odds": -113,
+     "book": "draftkings",
+     "p": 0.5108,
+     "ev": -0.0371,
+     "ref_p": 0.5108,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.5065,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 77.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 85.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "C9Q7bqE2fPIOhLie34jt": {
+   "id": "C9Q7bqE2fPIOhLie34jt",
+   "commence": "2026-12-31T20:00:00.000Z",
+   "away": "Jacksonville Dolphins",
+   "home": "Texas Arlington Mavericks",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 70.92,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.14,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.32,
+     "ref": false
+    },
+    "total": {
+     "mu": 151.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.35,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 77.17,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 61.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.1016,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1627,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 68.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2139,
+     "ev": 0.0695,
+     "ref_p": 0.2139,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 65.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2087,
+     "ev": 0.0434,
+     "ref_p": 0.2087,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 143.5,
+     "odds": 205,
+     "book": "bovada",
+     "p": 0.3298,
+     "ev": 0.006,
+     "ref_p": 0.3298,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3079,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 34.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5174,
+     "ev": -0.0326,
+     "ref_p": 0.5174,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 36.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5103,
+     "ev": -0.046,
+     "ref_p": 0.5103,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "SRFcniPPa5buk9NdG2ZG": {
+   "id": "SRFcniPPa5buk9NdG2ZG",
+   "commence": "2026-12-31T20:00:00.000Z",
+   "away": "Louisiana Tech Bulldogs",
+   "home": "Coastal Carolina Chanticleers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 63.83,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.87,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 136.93,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.73,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.39,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 57.5,
+     "odds": 295,
+     "book": "bovada",
+     "p": 0.28,
+     "ev": 0.1062,
+     "ref_p": 0.28,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2371,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2096,
+     "ev": 0.0164,
+     "ref_p": 0.2096,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 130.5,
+     "odds": 185,
+     "book": "bovada",
+     "p": 0.3544,
+     "ev": 0.01,
+     "ref_p": 0.3544,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.3294,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 77.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2015,
+     "ev": 0.0075,
+     "ref_p": 0.2015,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -120,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0461,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5146,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 31.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0495,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 57.5,
+     "odds": 295,
+     "book": "bovada",
+     "p": 0.28,
+     "ev": 0.1062,
+     "ref_p": 0.28,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2371,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "bdIZ6z4hVt2lkocHen9K": {
+   "id": "bdIZ6z4hVt2lkocHen9K",
+   "commence": "2026-12-31T20:00:00.000Z",
+   "away": "West Georgia Wolves",
+   "home": "Lipscomb",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 78.08,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.7,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.92,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.73,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 84.55,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 86.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2371,
+     "ev": 0.126,
+     "ref_p": 0.2371,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1976,
+     "play": true
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 75.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2154,
+     "ev": 0.0983,
+     "ref_p": 0.2154,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 70.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2092,
+     "ev": 0.0667,
+     "ref_p": 0.2092,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 171.5,
+     "odds": 200,
+     "book": "bovada",
+     "p": 0.3414,
+     "ev": 0.0243,
+     "ref_p": 0.3414,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3125,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": 0.0102,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 40.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": 0.0006,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 86.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2371,
+     "ev": 0.126,
+     "ref_p": 0.2371,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1976,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "sB4aVU7waNV9InxJDFWm": {
+   "id": "sB4aVU7waNV9InxJDFWm",
+   "commence": "2026-12-31T20:00:00.000Z",
+   "away": "Louisiana Lafayette Ragin' Cajuns",
+   "home": "Georgia Southern",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 64.32,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.98,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 32.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 138.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.06,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 69.76,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 73.5,
+     "odds": 430,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": 0.0471,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1768,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 78.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2125,
+     "ev": 0.0306,
+     "ref_p": 0.2125,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 60.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2078,
+     "ev": 0.0077,
+     "ref_p": 0.2078,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 146.5,
+     "odds": 210,
+     "book": "bovada",
+     "p": 0.3244,
+     "ev": 0.0055,
+     "ref_p": 0.3244,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3026,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -120,
+     "book": "bovada",
+     "p": 0.5285,
+     "ev": -0.0311,
+     "ref_p": 0.5285,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 32.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0495,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "7YUV2BwbQcXXSOaH8Mhk": {
+   "id": "7YUV2BwbQcXXSOaH8Mhk",
+   "commence": "2026-12-31T20:30:00.000Z",
+   "away": "Missouri State",
+   "home": "Sam Houston State Bearkats",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.92,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 29.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.31,
+     "ref": false
+    },
+    "total": {
+     "mu": 144.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 63.92,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.75,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 58.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.1016,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 88.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2164,
+     "ev": 0.0818,
+     "ref_p": 0.2164,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 54.5,
+     "odds": 460,
+     "book": "fanduel",
+     "p": 0.1825,
+     "ev": 0.0219,
+     "ref_p": 0.1825,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1692,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 134.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.2945,
+     "ev": 0.0012,
+     "ref_p": 0.2945,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2757,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 29.5,
+     "odds": -105,
+     "book": "bovada",
+     "p": 0.4979,
+     "ev": -0.0279,
+     "ref_p": 0.4979,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 37.5,
+     "odds": -128,
+     "book": "fanduel",
+     "p": 0.5422,
+     "ev": -0.0342,
+     "ref_p": 0.5422,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5289,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "2WdCjhTRIy1p5bFt0UZC": {
+   "id": "2WdCjhTRIy1p5bFt0UZC",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Northeastern",
+   "home": "College of Charleston",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 76.93,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.31,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.01,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 85.61,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 76.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2159,
+     "ev": 0.1011,
+     "ref_p": 0.2159,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 68.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2077,
+     "ev": 0.0592,
+     "ref_p": 0.2077,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 67.5,
+     "odds": 440,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0346,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1735,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 153.5,
+     "odds": 235,
+     "book": "bovada",
+     "p": 0.3026,
+     "ev": 0.0138,
+     "ref_p": 0.3026,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.28,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 40.5,
+     "odds": -108,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.037,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4877,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 36.5,
+     "odds": -108,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0565,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4896,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 76.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2159,
+     "ev": 0.1011,
+     "ref_p": 0.2159,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "C6d9jEj6Lf7KasgZ77uD": {
+   "id": "C6d9jEj6Lf7KasgZ77uD",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Florida International Golden Panthers",
+   "home": "New Mexico State",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 71.92,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.3,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.3,
+     "ref": false
+    },
+    "total": {
+     "mu": 152.75,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.61,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 76.97,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 68.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2275,
+     "ev": 0.0804,
+     "ref_p": 0.2275,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 144.5,
+     "odds": 220,
+     "book": "bovada",
+     "p": 0.3298,
+     "ev": 0.0555,
+     "ref_p": 0.3298,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2941,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 69.5,
+     "odds": 250,
+     "book": "fanduel",
+     "p": 0.2929,
+     "ev": 0.0252,
+     "ref_p": 0.2929,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2706,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 62.5,
+     "odds": 450,
+     "book": "bovada",
+     "p": 0.1842,
+     "ev": 0.0131,
+     "ref_p": 0.1842,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1698,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 36.5,
+     "odds": -106,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.048,
+     "ref_p": 0.4899,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4854,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 35.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.4979,
+     "ev": -0.0494,
+     "ref_p": 0.4979,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "PYEpVRnSsdbXwsht15Md": {
+   "id": "PYEpVRnSsdbXwsht15Md",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Northern Arizona",
+   "home": "Weber State Wildcats",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 72.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 37.1,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 34.82,
+     "ref": false
+    },
+    "total": {
+     "mu": 152.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 74.5,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "O",
+     "line": 161.5,
+     "odds": 235,
+     "book": "bovada",
+     "p": 0.3125,
+     "ev": 0.0469,
+     "ref_p": 0.3125,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.28,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 74.5,
+     "odds": 100,
+     "book": "caesars",
+     "p": 0.5051,
+     "ev": 0.0101,
+     "ref_p": 0.5051,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4783,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 77.5,
+     "odds": 101,
+     "book": "draftkings",
+     "p": 0.4797,
+     "ev": -0.0358,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4649,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 72.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4797,
+     "ev": -0.0635,
+     "ref_p": 0.4797,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "Y0m7Qt2vlShf3AadIql4": {
+   "id": "Y0m7Qt2vlShf3AadIql4",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Cal State Bakersfield Roadrunners",
+   "home": "Utah Valley Wolverines",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 72.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.13,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.3,
+     "ref": false
+    },
+    "total": {
+     "mu": 152.2,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 73.25,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 79.2,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 144.5,
+     "odds": 205,
+     "book": "bovada",
+     "p": 0.3383,
+     "ev": 0.0317,
+     "ref_p": 0.3383,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3079,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 79.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.4925,
+     "ev": -0.0385,
+     "ref_p": 0.4925,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 71.5,
+     "odds": -105,
+     "book": "bovada",
+     "p": 0.4899,
+     "ev": -0.0436,
+     "ref_p": 0.4899,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 73.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.4899,
+     "ev": -0.0436,
+     "ref_p": 0.4899,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 37.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 34.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4797,
+     "ev": -0.0635,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "hMTsJJ6r3OAeZBpTtP7Y": {
+   "id": "hMTsJJ6r3OAeZBpTtP7Y",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Cal State Northridge Matadors",
+   "home": "Sacramento State Hornets",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 79.74,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 39.89,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 39.31,
+     "ref": false
+    },
+    "total": {
+     "mu": 167.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 83.99,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 83.24,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 158.5,
+     "odds": 230,
+     "book": "bovada",
+     "p": 0.3213,
+     "ev": 0.0603,
+     "ref_p": 0.3213,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2846,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 39.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.5101,
+     "ev": -0.0261,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 83.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5101,
+     "ev": -0.0261,
+     "ref_p": 0.5101,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 84.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4976,
+     "ev": -0.0286,
+     "ref_p": 0.4976,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 79.5,
+     "odds": -110,
+     "book": "espnbet",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "my5x55bBcJWkJW4uUBYF": {
+   "id": "my5x55bBcJWkJW4uUBYF",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "South Alabama Jaguars",
+   "home": "Marshall Thundering Herd",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 68.68,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.87,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 146.47,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.87,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 77.75,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 59.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1842,
+     "ev": 0.0591,
+     "ref_p": 0.1842,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 86.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2144,
+     "ev": 0.0507,
+     "ref_p": 0.2144,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 138.5,
+     "odds": 220,
+     "book": "bovada",
+     "p": 0.3213,
+     "ev": 0.0281,
+     "ref_p": 0.3213,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2941,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 60.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2073,
+     "ev": -0.0152,
+     "ref_p": 0.2073,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 32.5,
+     "odds": -120,
+     "book": "bovada",
+     "p": 0.5317,
+     "ev": -0.0251,
+     "ref_p": 0.5317,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 36.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0495,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "ors5oIEb5CsCIMbjTwME": {
+   "id": "ors5oIEb5CsCIMbjTwME",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "North Florida",
+   "home": "Abilene Christian Wildcats",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 77.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 36.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.24,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 84.99,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 153.5,
+     "odds": 235,
+     "book": "bovada",
+     "p": 0.308,
+     "ev": 0.0317,
+     "ref_p": 0.308,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.28,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": -115,
+     "book": "caesars",
+     "p": 0.529,
+     "ev": -0.011,
+     "ref_p": 0.529,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5108,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 84.5,
+     "odds": -110,
+     "book": "caesars",
+     "p": 0.5096,
+     "ev": -0.0272,
+     "ref_p": 0.5096,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 77.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 40.5,
+     "odds": -115,
+     "book": "draftkings",
+     "p": 0.5,
+     "ev": -0.0652,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "pIZgm5cTa4ixvglyNEzt": {
+   "id": "pIZgm5cTa4ixvglyNEzt",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Portland State Vikings",
+   "home": "Montana State",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 70.76,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 33.31,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 150.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.25,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 79.0,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 140.5,
+     "odds": 260,
+     "book": "bovada",
+     "p": 0.2895,
+     "ev": 0.0422,
+     "ref_p": 0.2895,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2608,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 71.5,
+     "odds": -105,
+     "book": "espnbet",
+     "p": 0.5101,
+     "ev": -0.004,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 79.5,
+     "odds": 100,
+     "book": "caesars",
+     "p": 0.49,
+     "ev": -0.02,
+     "ref_p": 0.49,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4783,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 71.5,
+     "odds": 100,
+     "book": "bovada",
+     "p": 0.4797,
+     "ev": -0.0406,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4694,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 37.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 33.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": -0.0648,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "h7kLncmwwhUAheS1FAkJ": {
+   "id": "h7kLncmwwhUAheS1FAkJ",
+   "commence": "2026-12-31T21:30:00.000Z",
+   "away": "Southeast Missouri State",
+   "home": "Eastern Illinois Panthers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 64.95,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.15,
+     "ref": false
+    },
+    "total": {
+     "mu": 139.6,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.93,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.1,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 74.5,
+     "odds": 460,
+     "book": "bovada",
+     "p": 0.2014,
+     "ev": 0.1276,
+     "ref_p": 0.2014,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1673,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 147.5,
+     "odds": 210,
+     "book": "bovada",
+     "p": 0.3307,
+     "ev": 0.0252,
+     "ref_p": 0.3307,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.3026,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 59.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2105,
+     "ev": 0.0212,
+     "ref_p": 0.2105,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 63.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2101,
+     "ev": 0.0191,
+     "ref_p": 0.2101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5102,
+     "ev": 0.0007,
+     "ref_p": 0.5102,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 31.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.5021,
+     "ev": -0.0198,
+     "ref_p": 0.5021,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 71.5,
+     "odds": 280,
+     "book": "bovada",
+     "p": 0.2815,
+     "ev": 0.0697,
+     "ref_p": 0.2815,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2466,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "SuDMffnx1h97N5uK1PUD": {
+   "id": "SuDMffnx1h97N5uK1PUD",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Eastern Kentucky Colonels",
+   "home": "West Florida Argonauts",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "total": {
+     "mu": 147.39,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 73.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 73.5,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 138.5,
+     "odds": 230,
+     "book": "bovada",
+     "p": 0.3136,
+     "ev": 0.0347,
+     "ref_p": 0.3136,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2846,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 73.5,
+     "odds": -110,
+     "book": "espnbet",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 73.5,
+     "odds": -110,
+     "book": "espnbet",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "Ujw9oihzsEZVdyf0zTtq": {
+   "id": "Ujw9oihzsEZVdyf0zTtq",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "California San Diego Tritons",
+   "home": "Cal State Fullerton Titans",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 77.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.83,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.34,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.93,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.76,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 85.2,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "O",
+     "line": 163.5,
+     "odds": -105,
+     "book": "espnbet",
+     "p": 0.5065,
+     "ev": -0.0111,
+     "ref_p": 0.5065,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 78.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0391,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4831,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 85.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0391,
+     "ref_p": 0.4899,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4831,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 77.5,
+     "odds": -110,
+     "book": "betmgm",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "Zk6iO7YHYs6oao8LSpbl": {
+   "id": "Zk6iO7YHYs6oao8LSpbl",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Middle Tennessee State Blue Raiders",
+   "home": "Jacksonville State Gamecocks",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 65.05,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.83,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.1,
+     "ref": false
+    },
+    "total": {
+     "mu": 140.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.42,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.84,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 58.5,
+     "odds": 295,
+     "book": "bovada",
+     "p": 0.2608,
+     "ev": 0.0302,
+     "ref_p": 0.2608,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2371,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 63.5,
+     "odds": 245,
+     "book": "fanduel",
+     "p": 0.2894,
+     "ev": -0.0016,
+     "ref_p": 0.2894,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2721,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 129.5,
+     "odds": 260,
+     "book": "caesars",
+     "p": 0.2771,
+     "ev": -0.0026,
+     "ref_p": 0.2771,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2597,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 67.5,
+     "odds": 162,
+     "book": "fanduel",
+     "p": 0.3769,
+     "ev": -0.0126,
+     "ref_p": 0.3769,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.3586,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 31.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.05,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 32.5,
+     "odds": -128,
+     "book": "fanduel",
+     "p": 0.5304,
+     "ev": -0.0552,
+     "ref_p": 0.5304,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5289,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "axebea0RWPIhE2DCQ3o6": {
+   "id": "axebea0RWPIhE2DCQ3o6",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Cal Poly",
+   "home": "California Riverside Highlanders",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 76.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 37.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.06,
+     "ref": false
+    },
+    "total": {
+     "mu": 160.98,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 80.27,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 152.5,
+     "odds": 225,
+     "book": "bovada",
+     "p": 0.3269,
+     "ev": 0.0625,
+     "ref_p": 0.3269,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2892,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 75.5,
+     "odds": -105,
+     "book": "espnbet",
+     "p": 0.5203,
+     "ev": 0.0158,
+     "ref_p": 0.5203,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 80.5,
+     "odds": 100,
+     "book": "caesars",
+     "p": 0.5,
+     "ev": 0.0,
+     "ref_p": 0.5,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4783,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 80.5,
+     "odds": -110,
+     "book": "caesars",
+     "p": 0.5101,
+     "ev": -0.0261,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -120,
+     "book": "draftkings",
+     "p": 0.5101,
+     "ev": -0.0648,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 152.5,
+     "odds": 225,
+     "book": "bovada",
+     "p": 0.3269,
+     "ev": 0.0625,
+     "ref_p": 0.3269,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2892,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "eXEBKGsLKUoRusyE76Fs": {
+   "id": "eXEBKGsLKUoRusyE76Fs",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Marquette",
+   "home": "Creighton",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 68.83,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.87,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 35.13,
+     "ref": false
+    },
+    "total": {
+     "mu": 147.04,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.65,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.65,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 59.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.1016,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 156.5,
+     "odds": 235,
+     "book": "bovada",
+     "p": 0.3045,
+     "ev": 0.02,
+     "ref_p": 0.3045,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.28,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 65.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2055,
+     "ev": 0.0068,
+     "ref_p": 0.2055,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1916,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 67.5,
+     "odds": 225,
+     "book": "fanduel",
+     "p": 0.3086,
+     "ev": 0.0028,
+     "ref_p": 0.3086,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2892,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 34.5,
+     "odds": -120,
+     "book": "fanduel",
+     "p": 0.5351,
+     "ev": -0.019,
+     "ref_p": 0.5351,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5146,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4877,
+     "ev": -0.0479,
+     "ref_p": 0.4877,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 62.5,
+     "odds": 285,
+     "book": "bovada",
+     "p": 0.2764,
+     "ev": 0.064,
+     "ref_p": 0.2764,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2433,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "hQVcGULO7Iu58cvdnmcU": {
+   "id": "hQVcGULO7Iu58cvdnmcU",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Southern Utah Thunderbirds",
+   "home": "Eastern Washington Eagles",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 70.8,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.09,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.25,
+     "ref": false
+    },
+    "total": {
+     "mu": 151.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.97,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 78.19,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 61.5,
+     "odds": 450,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0538,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1698,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 69.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.219,
+     "ev": 0.0402,
+     "ref_p": 0.219,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1976,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 141.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.3026,
+     "ev": 0.0289,
+     "ref_p": 0.3026,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2757,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 67.5,
+     "odds": 225,
+     "book": "fanduel",
+     "p": 0.3086,
+     "ev": 0.0028,
+     "ref_p": 0.3086,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2892,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 36.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5304,
+     "ev": -0.0002,
+     "ref_p": 0.5304,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 34.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.0406,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "CPiVI8s7bvATvZVL96sI": {
+   "id": "CPiVI8s7bvATvZVL96sI",
+   "commence": "2026-12-31T23:00:00.000Z",
+   "away": "Western Kentucky Hilltoppers",
+   "home": "Kennesaw State Owls",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 75.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 37.9,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.89,
+     "ref": false
+    },
+    "total": {
+     "mu": 158.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.19,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 78.24,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 148.5,
+     "odds": 250,
+     "book": "bovada",
+     "p": 0.2945,
+     "ev": 0.0308,
+     "ref_p": 0.2945,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2674,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 78.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.5,
+     "ev": -0.0238,
+     "ref_p": 0.5,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 80.5,
+     "odds": -115,
+     "book": "caesars",
+     "p": 0.5152,
+     "ev": -0.0368,
+     "ref_p": 0.5152,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5108,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 74.5,
+     "odds": -105,
+     "book": "bovada",
+     "p": 0.4899,
+     "ev": -0.0436,
+     "ref_p": 0.4899,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "CgLbaYJLyRl07mYnnbPb": {
+   "id": "CgLbaYJLyRl07mYnnbPb",
+   "commence": "2026-12-31T23:00:00.000Z",
+   "away": "Northern Colorado Bears",
+   "home": "Montana Grizzlies",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 32.08,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 35.27,
+     "ref": false
+    },
+    "total": {
+     "mu": 143.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.99,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 73.99,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 130.5,
+     "odds": 320,
+     "book": "caesars",
+     "p": 0.2418,
+     "ev": 0.0156,
+     "ref_p": 0.2418,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2222,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 74.5,
+     "odds": -115,
+     "book": "caesars",
+     "p": 0.5203,
+     "ev": -0.0273,
+     "ref_p": 0.5203,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.5108,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 68.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5175,
+     "ev": -0.0325,
+     "ref_p": 0.5175,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 67.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4797,
+     "ev": -0.0635,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 35.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": -0.0648,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "P6JI8pcliy4aLIJbRJFr": {
+   "id": "P6JI8pcliy4aLIJbRJFr",
+   "commence": "2026-12-31T23:00:00.000Z",
+   "away": "Charlotte",
+   "home": "Florida Atlantic Owls",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 71.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 36.3,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 34.9,
+     "ref": false
+    },
+    "total": {
+     "mu": 151.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 76.98,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 74.8,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 70.5,
+     "odds": 105,
+     "book": "bovada",
+     "p": 0.5101,
+     "ev": 0.0457,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4592,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 142.5,
+     "odds": 230,
+     "book": "bovada",
+     "p": 0.308,
+     "ev": 0.0163,
+     "ref_p": 0.308,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2846,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 74.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.5101,
+     "ev": -0.004,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 76.5,
+     "odds": -115,
+     "book": "caesars",
+     "p": 0.5152,
+     "ev": -0.0368,
+     "ref_p": 0.5152,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5108,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 36.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": -0.0648,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "kRmk0DI60uHUAdbxXwjF": {
+   "id": "kRmk0DI60uHUAdbxXwjF",
+   "commence": "2026-12-31T23:00:00.000Z",
+   "away": "UC Irvine Anteaters",
+   "home": "Long Beach State",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.72,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 30.88,
+     "ref": false
+    },
+    "total": {
+     "mu": 143.6,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.04,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 66.28,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 135.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.3213,
+     "ev": 0.0924,
+     "ref_p": 0.3213,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2757,
+     "play": true
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 66.5,
+     "odds": 100,
+     "book": "caesars",
+     "p": 0.5101,
+     "ev": 0.0202,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4783,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.5101,
+     "ev": -0.004,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 67.5,
+     "odds": -120,
+     "book": "espnbet",
+     "p": 0.5101,
+     "ev": -0.0648,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 135.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.3213,
+     "ev": 0.0924,
+     "ref_p": 0.3213,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2757,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "Vip6bUMU63uxo3QExhbv": {
+   "id": "Vip6bUMU63uxo3QExhbv",
+   "commence": "2027-01-01T00:00:00.000Z",
+   "away": "Connecticut Huskies",
+   "home": "Butler",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.4,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 36.06,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.67,
+     "ref": false
+    },
+    "total": {
+     "mu": 143.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.97,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.67,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 58.5,
+     "odds": 415,
+     "book": "fanduel",
+     "p": 0.1971,
+     "ev": 0.0153,
+     "ref_p": 0.1971,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1824,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 84.5,
+     "odds": 365,
+     "book": "fanduel",
+     "p": 0.2159,
+     "ev": 0.0037,
+     "ref_p": 0.2159,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2014,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 142.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5255,
+     "ev": 0.0031,
+     "ref_p": 0.5255,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 67.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0303,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 31.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0384,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 35.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4739,
+     "ev": -0.0522,
+     "ref_p": 0.4739,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "VaB2zi4kFUAw5nYYQSWl": {
+   "id": "VaB2zi4kFUAw5nYYQSWl",
+   "commence": "2027-01-01T01:00:00.000Z",
+   "away": "Cornell Big Red",
+   "home": "Gonzaga Bulldogs",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 79.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 29.89,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 48.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 166.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 66.76,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 99.2,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 157.5,
+     "odds": 220,
+     "book": "bovada",
+     "p": 0.3125,
+     "ev": 0.0001,
+     "ref_p": 0.3125,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2941,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 100.5,
+     "odds": 103,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": -0.0055,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4601,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 49.5,
+     "odds": -125,
+     "book": "bovada",
+     "p": 0.5487,
+     "ev": -0.0124,
+     "ref_p": 0.5487,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5203,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 30.5,
+     "odds": -125,
+     "book": "bovada",
+     "p": 0.5322,
+     "ev": -0.0421,
+     "ref_p": 0.5322,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5203,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 78.5,
+     "odds": -105,
+     "book": "bovada",
+     "p": 0.4899,
+     "ev": -0.0436,
+     "ref_p": 0.4899,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 66.5,
+     "odds": -110,
+     "book": "draftkings",
+     "p": 0.4976,
+     "ev": -0.0501,
+     "ref_p": 0.4976,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "W4EmRghHlvSsNiYhJc7t": {
+   "id": "W4EmRghHlvSsNiYhJc7t",
+   "commence": "2027-01-01T01:00:00.000Z",
+   "away": "North Texas Mean Green",
+   "home": "Wichita State Shockers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 68.5,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.33,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 36.9,
+     "ref": false
+    },
+    "total": {
+     "mu": 146.47,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.16,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 78.22,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 87.5,
+     "odds": 415,
+     "book": "fanduel",
+     "p": 0.2006,
+     "ev": 0.033,
+     "ref_p": 0.2006,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1824,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 59.5,
+     "odds": 430,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0154,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1768,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 136.5,
+     "odds": 250,
+     "book": "bovada",
+     "p": 0.2849,
+     "ev": -0.0027,
+     "ref_p": 0.2849,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2674,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 74.5,
+     "odds": 255,
+     "book": "fanduel",
+     "p": 0.2775,
+     "ev": -0.015,
+     "ref_p": 0.2775,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2647,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 31.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0384,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 36.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.05,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "OZNRGufE9QMLavDLAHIu": {
+   "id": "OZNRGufE9QMLavDLAHIu",
+   "commence": "2027-01-01T01:30:00.000Z",
+   "away": "Tennessee State Tigers",
+   "home": "Southern Indiana Screaming Eagles",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 70.38,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.09,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 32.68,
+     "ref": false
+    },
+    "total": {
+     "mu": 150.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.29,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.64,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 62.5,
+     "odds": 350,
+     "book": "fanduel",
+     "p": 0.246,
+     "ev": 0.107,
+     "ref_p": 0.246,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.209,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 88.5,
+     "odds": 415,
+     "book": "fanduel",
+     "p": 0.2096,
+     "ev": 0.0795,
+     "ref_p": 0.2096,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1824,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 141.5,
+     "odds": 230,
+     "book": "bovada",
+     "p": 0.3185,
+     "ev": 0.0511,
+     "ref_p": 0.3185,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2846,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 61.5,
+     "odds": 400,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": -0.0122,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1875,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 32.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0202,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 37.5,
+     "odds": -115,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0273,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5042,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 62.5,
+     "odds": 350,
+     "book": "fanduel",
+     "p": 0.246,
+     "ev": 0.107,
+     "ref_p": 0.246,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.209,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "HPXde5doazHhB8vVmZ2p": {
+   "id": "HPXde5doazHhB8vVmZ2p",
+   "commence": "2027-01-01T02:00:00.000Z",
+   "away": "UC Santa Barbara",
+   "home": "California Baptist Lancers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 65.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.7,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 29.68,
+     "ref": false
+    },
+    "total": {
+     "mu": 139.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.72,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 65.25,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 73.5,
+     "odds": 106,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": 0.0091,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4535,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 64.5,
+     "odds": -105,
+     "book": "espnbet",
+     "p": 0.5101,
+     "ev": -0.004,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 30.5,
+     "odds": -125,
+     "book": "bovada",
+     "p": 0.5469,
+     "ev": -0.0155,
+     "ref_p": 0.5469,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5203,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 64.5,
+     "odds": -101,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": -0.0251,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.469,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 139.5,
+     "odds": -105,
+     "book": "fanduel",
+     "p": 0.4989,
+     "ev": -0.0259,
+     "ref_p": 0.4989,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 34.5,
+     "odds": -120,
+     "book": "draftkings",
+     "p": 0.5101,
+     "ev": -0.0648,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "U6wgzxGJmgvEgo4sXu8G": {
+   "id": "U6wgzxGJmgvEgo4sXu8G",
+   "commence": "2027-01-01T02:00:00.000Z",
+   "away": "Utah Tech Trailblazers",
+   "home": "Idaho Vandals",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 73.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 34.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.31,
+     "ref": false
+    },
+    "total": {
+     "mu": 155.02,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.27,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 80.75,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 145.5,
+     "odds": 250,
+     "book": "bovada",
+     "p": 0.2976,
+     "ev": 0.0416,
+     "ref_p": 0.2976,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2674,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 74.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.5,
+     "ev": -0.0238,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 80.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.4925,
+     "ev": -0.0385,
+     "ref_p": 0.4925,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 34.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4899,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 72.5,
+     "odds": -120,
+     "book": "espnbet",
+     "p": 0.5203,
+     "ev": -0.0461,
+     "ref_p": 0.5203,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
   }
  },
  "meta": {
-  "fetched_until": "2026-12-31T11:41:23.000Z"
+  "fetched_until": "2027-01-01T11:40:12.000Z"
  }
 }

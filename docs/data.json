@@ -4,9 +4,9 @@
   "avg": 0.0039,
   "pos": 14
  },
- "updated": "2026-12-31T05:20:28.913886+00:00",
- "scanned": 0,
- "bankroll": 95.31,
+ "updated": "2026-12-31T15:40:12.422713+00:00",
+ "scanned": 41,
+ "bankroll": 82.81,
  "unit": 2.5,
  "record": {
   "total": {
@@ -18,10 +18,10 @@
   },
   "h1total": {
    "W": 3,
-   "L": 5,
+   "L": 9,
    "P": 0,
-   "pl": 2.0999999999999996,
-   "st": 4.5
+   "pl": 0.09999999999999964,
+   "st": 6.5
   },
   "h1ttH": {
    "W": 3,
@@ -32,10 +32,10 @@
   },
   "ttA": {
    "W": 2,
-   "L": 11,
+   "L": 13,
    "P": 0,
-   "pl": -2.96,
-   "st": 7.5
+   "pl": -3.96,
+   "st": 8.5
   },
   "h1ttA": {
    "W": 5,
@@ -46,10 +46,10 @@
   },
   "ttH": {
    "W": 2,
-   "L": 5,
+   "L": 9,
    "P": 0,
-   "pl": 0.575,
-   "st": 5.0
+   "pl": -1.425,
+   "st": 7.0
   }
  },
  "equity": [
@@ -109,53 +109,343 @@
   93.25,
   92.0,
   90.75,
-  95.31
+  95.31,
+  94.06,
+  92.81,
+  91.56,
+  90.31,
+  89.06,
+  87.81,
+  86.56,
+  85.31,
+  84.06,
+  82.81
  ],
  "calibration": {
   "total": {
-   "n": 706,
-   "bias": 0.5244334277620393,
-   "sd_res": 16.617285711881877,
-   "mu_shift": 0.4593672456575679,
-   "sd": 16.42332937344317
+   "n": 749,
+   "bias": 0.5280640854472627,
+   "sd_res": 16.574585463272076,
+   "mu_shift": 0.46586572438162516,
+   "sd": 16.39336440049529
   },
   "h1total": {
-   "n": 624,
-   "bias": 0.03538461538461588,
-   "sd_res": 10.649871664250028,
-   "mu_shift": 0.030497237569061204,
-   "sd": 10.538433612186774
+   "n": 665,
+   "bias": 0.1309473684210531,
+   "sd_res": 10.53861561739785,
+   "mu_shift": 0.11383006535947753,
+   "sd": 10.439970759673148
   },
   "ttA": {
-   "n": 702,
-   "bias": 0.0688176638176636,
-   "sd_res": 9.799506459278994,
-   "mu_shift": 0.06023690773067313,
-   "sd": 9.767188051770693
+   "n": 744,
+   "bias": 0.057983870967741755,
+   "sd_res": 9.80062426774053,
+   "mu_shift": 0.05111374407582923,
+   "sd": 9.769980172447646
   },
   "ttH": {
-   "n": 701,
-   "bias": 0.24967189728958633,
-   "sd_res": 10.5282083826897,
-   "mu_shift": 0.21850187265917606,
-   "sd": 10.456510224379864
+   "n": 743,
+   "bias": 0.24928667563930018,
+   "sd_res": 10.442119929781926,
+   "mu_shift": 0.21971530249110324,
+   "sd": 10.378665527238788
   },
   "h1ttA": {
-   "n": 624,
-   "bias": -0.03258012820512814,
-   "sd_res": 6.865547989126647,
-   "mu_shift": -0.02808011049723751,
-   "sd": 6.843527025926246
+   "n": 664,
+   "bias": -0.0571084337349397,
+   "sd_res": 6.7906888661098925,
+   "mu_shift": -0.04963350785340309,
+   "sd": 6.774172453262739
   },
   "h1ttH": {
-   "n": 624,
-   "bias": 0.2088301282051282,
-   "sd_res": 7.188316837078794,
-   "mu_shift": 0.17998618784530387,
-   "sd": 7.146851967375252
+   "n": 664,
+   "bias": 0.31546686746987945,
+   "sd_res": 7.1456698123250755,
+   "mu_shift": 0.274175392670157,
+   "sd": 7.108984027533878
   }
  },
  "recent": [
+  {
+   "m": "ttA",
+   "side": "U",
+   "line": 61.5,
+   "odds": 390,
+   "book": "fanduel",
+   "p": 0.2189,
+   "ev": 0.0728,
+   "ref_p": 0.2189,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.1916,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-31T02:18:50.000Z",
+    "odds": 400,
+    "clvp": -0.02,
+    "pc": 0.2129,
+    "clv": -0.006,
+    "mu_move": -0.11
+   },
+   "act": 73,
+   "res": "L",
+   "pl": -0.5,
+   "game": "East Carolina Pirates @ Memphis",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "h1total",
+   "side": "U",
+   "line": 58.5,
+   "odds": 295,
+   "book": "bovada",
+   "p": 0.2764,
+   "ev": 0.0916,
+   "ref_p": 0.2764,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.2371,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-31T01:28:44.000Z",
+    "odds": 280,
+    "clvp": 0.0395,
+    "pc": 0.2647,
+    "clv": -0.0117,
+    "mu_move": 0.25
+   },
+   "act": 73,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Lindenwood Lions @ SIU Edwardsville Cougars",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "ttA",
+   "side": "U",
+   "line": 70.5,
+   "odds": 410,
+   "book": "fanduel",
+   "p": 0.2159,
+   "ev": 0.1011,
+   "ref_p": 0.2159,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.1842,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T23:30:24.000Z",
+    "odds": 375,
+    "clvp": 0.0737,
+    "pc": 0.2174,
+    "clv": 0.0015,
+    "mu_move": 0.42
+   },
+   "act": 82,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Saint Louis Billikens @ Fordham Rams",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "h1total",
+   "side": "U",
+   "line": 60.5,
+   "odds": 330,
+   "book": "bovada",
+   "p": 0.2647,
+   "ev": 0.1381,
+   "ref_p": 0.2647,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.2182,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T22:35:20.000Z",
+    "odds": 340,
+    "clvp": -0.0227,
+    "mu_move": 0.17
+   },
+   "act": 79,
+   "res": "L",
+   "pl": -0.5,
+   "game": "USC @ Purdue Boilermakers",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "ttH",
+   "side": "U",
+   "line": 72.5,
+   "odds": 365,
+   "book": "fanduel",
+   "p": 0.2354,
+   "ev": 0.0946,
+   "ref_p": 0.2354,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.2014,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T22:35:20.000Z",
+    "pc": 0.2248,
+    "clv": -0.0106,
+    "mu_move": -0.31
+   },
+   "act": 79,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Tennessee Tech Golden Eagles @ Wofford Terriers",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "ttH",
+   "side": "O",
+   "line": 89.5,
+   "odds": 385,
+   "book": "fanduel",
+   "p": 0.2221,
+   "ev": 0.0772,
+   "ref_p": 0.2221,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.1955,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T20:38:13.000Z",
+    "odds": 390,
+    "clvp": -0.0102,
+    "pc": 0.2226,
+    "clv": 0.0005,
+    "mu_move": -0.25
+   },
+   "act": 79,
+   "res": "L",
+   "pl": -0.5,
+   "game": "California Golden Bears @ North Carolina Tar Heels",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "h1total",
+   "side": "U",
+   "line": 55.5,
+   "odds": 350,
+   "book": "bovada",
+   "p": 0.2647,
+   "ev": 0.191,
+   "ref_p": 0.2647,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.208,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T20:38:13.000Z",
+    "odds": 350,
+    "clvp": 0.0,
+    "pc": 0.2647,
+    "clv": 0.0,
+    "mu_move": -0.0
+   },
+   "act": 63,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Lafayette College Leopards @ Navy Midshipmen",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "ttH",
+   "side": "O",
+   "line": 94.5,
+   "odds": 430,
+   "book": "fanduel",
+   "p": 0.2054,
+   "ev": 0.0888,
+   "ref_p": 0.2054,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.1788,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T20:38:13.000Z",
+    "pc": 0.2101,
+    "clv": 0.0047,
+    "mu_move": 0.23
+   },
+   "act": 94,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Oregon @ Ohio State Buckeyes",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "h1total",
+   "side": "U",
+   "line": 60.5,
+   "odds": 320,
+   "book": "bovada",
+   "p": 0.268,
+   "ev": 0.1258,
+   "ref_p": 0.268,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.2237,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T18:42:07.000Z",
+    "odds": 320,
+    "clvp": 0.0,
+    "mu_move": 0.5
+   },
+   "act": 70,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Army Black Knights @ Holy Cross",
+   "date": "2026-12-30"
+  },
+  {
+   "m": "ttH",
+   "side": "O",
+   "line": 104.5,
+   "odds": 340,
+   "book": "fanduel",
+   "p": 0.2582,
+   "ev": 0.1359,
+   "ref_p": 0.2582,
+   "n_others": 1,
+   "shop": 1,
+   "nv0": 0.2155,
+   "solo": false,
+   "u": 0.5,
+   "v": 4,
+   "close": {
+    "t": "2026-12-30T16:40:40.000Z",
+    "pc": 0.2634,
+    "clv": 0.0052,
+    "mu_move": 0.33
+   },
+   "act": 86,
+   "res": "L",
+   "pl": -0.5,
+   "game": "Toledo @ Michigan Wolverines",
+   "date": "2026-12-30"
+  },
   {
    "m": "ttH",
    "side": "U",
@@ -1203,113 +1493,1357 @@
    "pl": -2.0,
    "game": "Cal Poly Mustangs @ CSU Northridge Matadors",
    "date": "2026-12-03"
-  },
-  {
-   "m": "total",
-   "side": "O",
-   "line": 165.5,
-   "odds": -230,
-   "p": 0.756,
-   "ev": 0.0846,
-   "ref_p": null,
-   "u": 2.0,
-   "act": 188,
-   "res": "W",
-   "pl": 0.87,
-   "game": "Cal Poly Mustangs @ CSU Northridge Matadors",
-   "date": "2026-12-03"
-  },
-  {
-   "m": "total",
-   "side": "U",
-   "line": 156.5,
-   "odds": -220,
-   "p": 0.7479,
-   "ev": 0.0879,
-   "ref_p": null,
-   "u": 2.0,
-   "act": 150,
-   "res": "W",
-   "pl": 0.909,
-   "game": "Idaho Vandals @ N Colorado Bears",
-   "date": "2026-12-03"
-  },
-  {
-   "m": "h1total",
-   "side": "U",
-   "line": 66.5,
-   "odds": -110,
-   "p": 0.5739,
-   "ev": 0.0957,
-   "ref_p": null,
-   "u": 1.0,
-   "act": 70,
-   "res": "L",
-   "pl": -1.0,
-   "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-   "date": "2026-12-03"
-  },
-  {
-   "m": "h1ttH",
-   "side": "U",
-   "line": 32.5,
-   "odds": -110,
-   "p": 0.5691,
-   "ev": 0.0864,
-   "ref_p": null,
-   "u": 1.0,
-   "act": 26,
-   "res": "W",
-   "pl": 0.909,
-   "game": "UT Rio Grande Valley Vaqueros @ Nicholls St Colonels",
-   "date": "2026-12-03"
-  },
-  {
-   "m": "total",
-   "side": "O",
-   "line": 131.5,
-   "odds": -410,
-   "p": 0.8548,
-   "ev": 0.0632,
-   "ref_p": null,
-   "u": 2.0,
-   "act": 145,
-   "res": "W",
-   "pl": 0.488,
-   "game": "Western Illinois Leathernecks @ Indiana Hoosiers",
-   "date": "2026-12-03"
-  },
-  {
-   "m": "total",
-   "side": "U",
-   "line": 161.5,
-   "odds": -375,
-   "p": 0.8453,
-   "ev": 0.0707,
-   "ref_p": null,
-   "u": 2.0,
-   "act": 149,
-   "res": "W",
-   "pl": 0.533,
-   "game": "Washington Huskies @ USC Trojans",
-   "date": "2026-12-02"
-  },
-  {
-   "m": "total",
-   "side": "O",
-   "line": 138.5,
-   "odds": -360,
-   "p": 0.8374,
-   "ev": 0.07,
-   "ref_p": null,
-   "u": 2.0,
-   "act": 149,
-   "res": "W",
-   "pl": 0.556,
-   "game": "Washington Huskies @ USC Trojans",
-   "date": "2026-12-02"
   }
  ],
- "today": [],
- "ungraded": 5
+ "today": [
+  {
+   "id": "2TqltuLNN2kejER3kj2L",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Drexel",
+   "home": "William And Mary Tribe",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 72.4,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 33.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 39.09,
+     "ref": false
+    },
+    "total": {
+     "mu": 154.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.08,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.09,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 90.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.233,
+     "ev": 0.1302,
+     "ref_p": 0.233,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 165.5,
+     "odds": 280,
+     "book": "caesars",
+     "p": 0.2771,
+     "ev": 0.0528,
+     "ref_p": 0.2771,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2475,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": 220,
+     "book": "fanduel",
+     "p": 0.3128,
+     "ev": 0.001,
+     "ref_p": 0.3128,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2959,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": 100,
+     "book": "bovada",
+     "p": 0.4897,
+     "ev": -0.0205,
+     "ref_p": 0.4897,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4694,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 38.5,
+     "odds": -115,
+     "book": "bovada",
+     "p": 0.5196,
+     "ev": -0.0287,
+     "ref_p": 0.5196,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 72.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0303,
+     "ref_p": 0.5101,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 90.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.233,
+     "ev": 0.1302,
+     "ref_p": 0.233,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "FmOFaM36vAwJhCgtXOhu",
+   "commence": "2026-12-31T19:00:00.000Z",
+   "away": "Arkansas State Red Wolves",
+   "home": "James Madison Dukes",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 76.75,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.94,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.72,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.96,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 74.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2397,
+     "ev": 0.1388,
+     "ref_p": 0.2397,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 67.5,
+     "odds": 425,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": 0.0372,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1788,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 155.5,
+     "odds": 200,
+     "book": "bovada",
+     "p": 0.3383,
+     "ev": 0.0148,
+     "ref_p": 0.3383,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3125,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 71.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2041,
+     "ev": 0.0003,
+     "ref_p": 0.2041,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 38.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.0406,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0575,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 74.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2397,
+     "ev": 0.1388,
+     "ref_p": 0.2397,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "SRFcniPPa5buk9NdG2ZG",
+   "commence": "2026-12-31T20:00:00.000Z",
+   "away": "Louisiana Tech Bulldogs",
+   "home": "Coastal Carolina Chanticleers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 63.83,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.87,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 136.93,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.73,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.39,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 57.5,
+     "odds": 295,
+     "book": "bovada",
+     "p": 0.28,
+     "ev": 0.1062,
+     "ref_p": 0.28,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2371,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2096,
+     "ev": 0.0164,
+     "ref_p": 0.2096,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 130.5,
+     "odds": 185,
+     "book": "bovada",
+     "p": 0.3544,
+     "ev": 0.01,
+     "ref_p": 0.3544,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.3294,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 77.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2015,
+     "ev": 0.0075,
+     "ref_p": 0.2015,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -120,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0461,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5146,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 31.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0495,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 57.5,
+     "odds": 295,
+     "book": "bovada",
+     "p": 0.28,
+     "ev": 0.1062,
+     "ref_p": 0.28,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2371,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "bdIZ6z4hVt2lkocHen9K",
+   "commence": "2026-12-31T20:00:00.000Z",
+   "away": "West Georgia Wolves",
+   "home": "Lipscomb",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 78.08,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.7,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.92,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.73,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 84.55,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 86.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2371,
+     "ev": 0.126,
+     "ref_p": 0.2371,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1976,
+     "play": true
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 75.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2154,
+     "ev": 0.0983,
+     "ref_p": 0.2154,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 70.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2092,
+     "ev": 0.0667,
+     "ref_p": 0.2092,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 171.5,
+     "odds": 200,
+     "book": "bovada",
+     "p": 0.3414,
+     "ev": 0.0243,
+     "ref_p": 0.3414,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3125,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": 0.0102,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 40.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": 0.0006,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 86.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2371,
+     "ev": 0.126,
+     "ref_p": 0.2371,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1976,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "2WdCjhTRIy1p5bFt0UZC",
+   "commence": "2026-12-31T21:00:00.000Z",
+   "away": "Northeastern",
+   "home": "College of Charleston",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 76.93,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.31,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 163.01,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.66,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 85.61,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 76.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2159,
+     "ev": 0.1011,
+     "ref_p": 0.2159,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 68.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2077,
+     "ev": 0.0592,
+     "ref_p": 0.2077,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 67.5,
+     "odds": 440,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0346,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1735,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 153.5,
+     "odds": 235,
+     "book": "bovada",
+     "p": 0.3026,
+     "ev": 0.0138,
+     "ref_p": 0.3026,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.28,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 40.5,
+     "odds": -108,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.037,
+     "ref_p": 0.5,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4877,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 36.5,
+     "odds": -108,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0565,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4896,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 76.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2159,
+     "ev": 0.1011,
+     "ref_p": 0.2159,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1858,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "h7kLncmwwhUAheS1FAkJ",
+   "commence": "2026-12-31T21:30:00.000Z",
+   "away": "Southeast Missouri State",
+   "home": "Eastern Illinois Panthers",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 64.95,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.15,
+     "ref": false
+    },
+    "total": {
+     "mu": 139.6,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 71.93,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 68.1,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 74.5,
+     "odds": 460,
+     "book": "bovada",
+     "p": 0.2014,
+     "ev": 0.1276,
+     "ref_p": 0.2014,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1673,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 147.5,
+     "odds": 210,
+     "book": "bovada",
+     "p": 0.3307,
+     "ev": 0.0252,
+     "ref_p": 0.3307,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.3026,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 59.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2105,
+     "ev": 0.0212,
+     "ref_p": 0.2105,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 63.5,
+     "odds": 385,
+     "book": "fanduel",
+     "p": 0.2101,
+     "ev": 0.0191,
+     "ref_p": 0.2101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1955,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5102,
+     "ev": 0.0007,
+     "ref_p": 0.5102,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 31.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.5021,
+     "ev": -0.0198,
+     "ref_p": 0.5021,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 71.5,
+     "odds": 280,
+     "book": "bovada",
+     "p": 0.2815,
+     "ev": 0.0697,
+     "ref_p": 0.2815,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2466,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "axebea0RWPIhE2DCQ3o6",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Cal Poly",
+   "home": "California Riverside Highlanders",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 76.0,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 37.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.06,
+     "ref": false
+    },
+    "total": {
+     "mu": 160.98,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 80.5,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 80.27,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 152.5,
+     "odds": 225,
+     "book": "bovada",
+     "p": 0.3269,
+     "ev": 0.0625,
+     "ref_p": 0.3269,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2892,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 75.5,
+     "odds": -105,
+     "book": "espnbet",
+     "p": 0.5203,
+     "ev": 0.0158,
+     "ref_p": 0.5203,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 80.5,
+     "odds": 100,
+     "book": "caesars",
+     "p": 0.5,
+     "ev": 0.0,
+     "ref_p": 0.5,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4783,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 80.5,
+     "odds": -110,
+     "book": "caesars",
+     "p": 0.5101,
+     "ev": -0.0261,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 37.5,
+     "odds": -120,
+     "book": "draftkings",
+     "p": 0.5101,
+     "ev": -0.0648,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 152.5,
+     "odds": 225,
+     "book": "bovada",
+     "p": 0.3269,
+     "ev": 0.0625,
+     "ref_p": 0.3269,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2892,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "eXEBKGsLKUoRusyE76Fs",
+   "commence": "2026-12-31T22:00:00.000Z",
+   "away": "Marquette",
+   "home": "Creighton",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 68.83,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.87,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 35.13,
+     "ref": false
+    },
+    "total": {
+     "mu": 147.04,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.65,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 74.65,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 59.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.1016,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 156.5,
+     "odds": 235,
+     "book": "bovada",
+     "p": 0.3045,
+     "ev": 0.02,
+     "ref_p": 0.3045,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.28,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 65.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2055,
+     "ev": 0.0068,
+     "ref_p": 0.2055,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1916,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 67.5,
+     "odds": 225,
+     "book": "fanduel",
+     "p": 0.3086,
+     "ev": 0.0028,
+     "ref_p": 0.3086,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2892,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 34.5,
+     "odds": -120,
+     "book": "fanduel",
+     "p": 0.5351,
+     "ev": -0.019,
+     "ref_p": 0.5351,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5146,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 33.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4877,
+     "ev": -0.0479,
+     "ref_p": 0.4877,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 62.5,
+     "odds": 285,
+     "book": "bovada",
+     "p": 0.2764,
+     "ev": 0.064,
+     "ref_p": 0.2764,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2433,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "kRmk0DI60uHUAdbxXwjF",
+   "commence": "2026-12-31T23:00:00.000Z",
+   "away": "UC Irvine Anteaters",
+   "home": "Long Beach State",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.72,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.69,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 30.88,
+     "ref": false
+    },
+    "total": {
+     "mu": 143.6,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 77.04,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 66.28,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 135.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.3213,
+     "ev": 0.0924,
+     "ref_p": 0.3213,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2757,
+     "play": true
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 66.5,
+     "odds": 100,
+     "book": "caesars",
+     "p": 0.5101,
+     "ev": 0.0202,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4783,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.5101,
+     "ev": -0.004,
+     "ref_p": 0.5101,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 67.5,
+     "odds": -120,
+     "book": "espnbet",
+     "p": 0.5101,
+     "ev": -0.0648,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5101,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "total",
+     "side": "U",
+     "line": 135.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.3213,
+     "ev": 0.0924,
+     "ref_p": 0.3213,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2757,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  {
+   "id": "OZNRGufE9QMLavDLAHIu",
+   "commence": "2027-01-01T01:30:00.000Z",
+   "away": "Tennessee State Tigers",
+   "home": "Southern Indiana Screaming Eagles",
+   "date": "2026-12-31",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 70.38,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 37.09,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 32.68,
+     "ref": false
+    },
+    "total": {
+     "mu": 150.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.29,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.64,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 62.5,
+     "odds": 350,
+     "book": "fanduel",
+     "p": 0.246,
+     "ev": 0.107,
+     "ref_p": 0.246,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.209,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 88.5,
+     "odds": 415,
+     "book": "fanduel",
+     "p": 0.2096,
+     "ev": 0.0795,
+     "ref_p": 0.2096,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1824,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 141.5,
+     "odds": 230,
+     "book": "bovada",
+     "p": 0.3185,
+     "ev": 0.0511,
+     "ref_p": 0.3185,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2846,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 61.5,
+     "odds": 400,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": -0.0122,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1875,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 32.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4899,
+     "ev": -0.0202,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 37.5,
+     "odds": -115,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0273,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5042,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 62.5,
+     "odds": 350,
+     "book": "fanduel",
+     "p": 0.246,
+     "ev": 0.107,
+     "ref_p": 0.246,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.209,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  }
+ ],
+ "ungraded": 0
 }

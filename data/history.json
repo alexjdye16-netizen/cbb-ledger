@@ -92007,10 +92007,26 @@
      "nv0": 0.2237,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T20:31:48.000Z",
+      "odds": 310,
+      "clvp": 0.0244,
+      "pc": 0.2721,
+      "clv": 0.0041,
+      "mu_move": 0.18
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttA": 32.15,
+    "ttA": 69.39,
+    "total": 139.0,
+    "h1ttH": 32.89,
+    "h1total": 65.0,
+    "ttH": 70.1
+   }
   },
   "SPExqeE5mcIwdm3TVmph": {
    "id": "SPExqeE5mcIwdm3TVmph",

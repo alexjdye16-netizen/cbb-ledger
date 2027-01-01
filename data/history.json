@@ -91006,10 +91006,24 @@
      "nv0": 0.1992,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T18:38:45.000Z",
+      "pc": 0.2247,
+      "clv": -0.0034,
+      "mu_move": -0.05
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttH": 38.07,
+    "h1total": 72.31,
+    "h1ttA": 34.69,
+    "ttA": 74.25,
+    "total": 153.74,
+    "ttH": 79.84
+   }
   },
   "PZVasCo66N8yPK4tGr6D": {
    "id": "PZVasCo66N8yPK4tGr6D",
@@ -91253,10 +91267,26 @@
      "nv0": 0.2289,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T18:38:45.000Z",
+      "odds": 340,
+      "clvp": -0.0682,
+      "pc": 0.254,
+      "clv": -0.0107,
+      "mu_move": -0.44
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttH": 31.9,
+    "h1total": 61.31,
+    "h1ttA": 30.02,
+    "ttA": 64.26,
+    "total": 131.5,
+    "ttH": 67.55
+   }
   },
   "cjASdNX9eUXWMFrVoNRM": {
    "id": "cjASdNX9eUXWMFrVoNRM",
@@ -91514,10 +91544,26 @@
      "nv0": 0.2237,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T18:38:45.000Z",
+      "odds": 300,
+      "clvp": 0.05,
+      "pc": 0.268,
+      "clv": 0.0033,
+      "mu_move": 0.13
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttH": 33.5,
+    "h1total": 67.05,
+    "h1ttA": 33.5,
+    "ttA": 72.26,
+    "total": 144.0,
+    "ttH": 72.08
+   }
   },
   "vZP2ydahij9vG62GOirc": {
    "id": "vZP2ydahij9vG62GOirc",
@@ -91653,10 +91699,26 @@
      "nv0": 0.1896,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T18:38:45.000Z",
+      "odds": 385,
+      "clvp": 0.0309,
+      "pc": 0.2134,
+      "clv": -0.001,
+      "mu_move": 0.07
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1ttH": 38.06,
+    "h1total": 73.56,
+    "h1ttA": 35.14,
+    "ttA": 75.81,
+    "total": 156.55,
+    "ttH": 81.46
+   }
   },
   "a5Lj9y6EgTopLthYU71J": {
    "id": "a5Lj9y6EgTopLthYU71J",

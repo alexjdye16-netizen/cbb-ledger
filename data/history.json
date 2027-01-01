@@ -84725,7 +84725,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -84739,7 +84743,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2715,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 146,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -84753,7 +84761,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.193,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "W",
+     "pl": 3.85
     },
     {
      "m": "ttA",
@@ -84767,7 +84779,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2632,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "W",
+     "pl": 2.6
     },
     {
      "m": "h1ttH",
@@ -84781,7 +84797,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 51,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1ttA",
@@ -84795,11 +84815,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 28,
+     "res": "W",
+     "pl": 0.98
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 82,
+    "a1": 28,
+    "h1": 51
+   }
   },
   "jZeFjMMHQRgKwDddKRR3": {
    "id": "jZeFjMMHQRgKwDddKRR3",
@@ -84847,7 +84876,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1673,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 84,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -84861,7 +84894,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1663,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -84875,7 +84912,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.172,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 85,
+     "res": "W",
+     "pl": 4.43
     },
     {
      "m": "total",
@@ -84889,7 +84930,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2983,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 160,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -84903,7 +84948,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 38,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -84917,11 +84966,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 46,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 85,
+    "h": 75,
+    "a1": 46,
+    "h1": 38
+   }
   },
   "woO4beIZJz3BArr7PQzM": {
    "id": "woO4beIZJz3BArr7PQzM",
@@ -84969,7 +85027,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1822,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 56,
+     "res": "W",
+     "pl": 4.2
     },
     {
      "m": "h1total",
@@ -84983,7 +85045,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2433,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 54,
+     "res": "W",
+     "pl": 2.85
     },
     {
      "m": "total",
@@ -84997,7 +85063,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2983,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 110,
+     "res": "W",
+     "pl": 2.15
     },
     {
      "m": "ttA",
@@ -85011,7 +85081,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 54,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -85025,7 +85099,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5188,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85039,11 +85117,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5188,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 24,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 54,
+    "h": 56,
+    "a1": 24,
+    "h1": 30
+   }
   },
   "2TqltuLNN2kejER3kj2L": {
    "id": "2TqltuLNN2kejER3kj2L",
@@ -85091,7 +85178,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 90,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -85105,7 +85196,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2475,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 166,
+     "res": "W",
+     "pl": 2.8
     },
     {
      "m": "ttA",
@@ -85119,7 +85214,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2959,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85133,7 +85232,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4694,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -85147,7 +85250,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 46,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1total",
@@ -85161,7 +85268,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "W",
+     "pl": 0.901
     }
    ],
    "plays": [
@@ -85185,10 +85296,18 @@
       "pc": 0.2701,
       "clv": 0.0371,
       "mu_move": 1.44
-     }
+     },
+     "act": 90,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 76,
+    "h": 90,
+    "a1": 36,
+    "h1": 46
+   },
    "close_mu": {
     "ttA": 72.84,
     "ttH": 83.53,
@@ -85244,7 +85363,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 65,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -85258,7 +85381,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2597,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 139,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -85272,7 +85399,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1931,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85286,7 +85417,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 38,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1total",
@@ -85300,7 +85435,11 @@
      "n_others": 5,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -85314,11 +85453,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "W",
+     "pl": 1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 65,
+    "a1": 38,
+    "h1": 30
+   }
   },
   "FmOFaM36vAwJhCgtXOhu": {
    "id": "FmOFaM36vAwJhCgtXOhu",
@@ -85366,7 +85514,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1992,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 96,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -85380,7 +85532,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1788,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 92,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -85394,7 +85550,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3125,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 189,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -85408,7 +85568,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1931,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 93,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -85422,7 +85586,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 53,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85436,7 +85604,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 39,
+     "res": "W",
+     "pl": 0.885
     }
    ],
    "plays": [
@@ -85462,10 +85634,18 @@
       "pc": 0.2225,
       "clv": -0.0172,
       "mu_move": -0.35
-     }
+     },
+     "act": 96,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 93,
+    "h": 96,
+    "a1": 39,
+    "h1": 53
+   },
    "close_mu": {
     "ttA": 81.18,
     "ttH": 83.31,
@@ -85521,7 +85701,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1623,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -85535,7 +85719,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1663,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -85549,7 +85737,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2632,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 61,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -85563,7 +85755,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 129,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -85577,7 +85773,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5042,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1ttA",
@@ -85591,11 +85791,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4854,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "W",
+     "pl": 0.943
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 61,
+    "h": 68,
+    "a1": 35,
+    "h1": 35
+   }
   },
   "ZT0ErsSUU4KXHCsSvKhk": {
    "id": "ZT0ErsSUU4KXHCsSvKhk",
@@ -85643,7 +85852,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1698,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 83,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -85657,7 +85870,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1822,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 85,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -85671,7 +85888,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2715,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 163,
+     "res": "W",
+     "pl": 2.45
     },
     {
      "m": "ttA",
@@ -85685,7 +85906,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1931,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 78,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85699,7 +85924,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 43,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -85713,11 +85942,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 40,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 78,
+    "h": 85,
+    "a1": 43,
+    "h1": 40
+   }
   },
   "r8HT67PIWlBHz8iyJdmp": {
    "id": "r8HT67PIWlBHz8iyJdmp",
@@ -85765,7 +86003,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 131,
+     "res": "W",
+     "pl": 2.25
     },
     {
      "m": "ttH",
@@ -85779,7 +86021,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -85793,7 +86039,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 67,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -85807,7 +86057,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 72,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85821,7 +86075,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 41,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "h1ttH",
@@ -85835,11 +86093,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5203,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 31,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 67,
+    "h": 64,
+    "a1": 41,
+    "h1": 31
+   }
   },
   "vtLx2Dl6gwWaEzIpC7AD": {
    "id": "vtLx2Dl6gwWaEzIpC7AD",
@@ -85887,7 +86154,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1623,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 71,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -85901,7 +86172,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1931,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -85915,7 +86190,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 63,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -85929,7 +86208,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2983,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 136,
+     "res": "W",
+     "pl": 2.15
     },
     {
      "m": "h1ttH",
@@ -85943,7 +86226,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -85957,11 +86244,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 0.901
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 73,
+    "h": 63,
+    "a1": 36,
+    "h1": 35
+   }
   },
   "zmlKhHtqQCRDrx3hUrx3": {
    "id": "zmlKhHtqQCRDrx3hUrx3",
@@ -86009,7 +86305,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4779,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86023,7 +86323,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5065,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 156,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -86037,7 +86341,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 92,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "ttH",
@@ -86051,11 +86359,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 86,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 70,
+    "h": 86,
+    "a1": 44,
+    "h1": 48
+   }
   },
   "C9Q7bqE2fPIOhLie34jt": {
    "id": "C9Q7bqE2fPIOhLie34jt",
@@ -86103,7 +86420,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1627,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 60,
+     "res": "W",
+     "pl": 4.75
     },
     {
      "m": "ttH",
@@ -86117,7 +86438,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 65,
+     "res": "W",
+     "pl": 4.0
     },
     {
      "m": "ttA",
@@ -86131,7 +86456,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86145,7 +86474,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3079,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 141,
+     "res": "W",
+     "pl": 2.05
     },
     {
      "m": "h1ttA",
@@ -86159,7 +86492,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 33,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1ttH",
@@ -86173,11 +86510,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 27,
+     "res": "W",
+     "pl": 0.87
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 76,
+    "h": 65,
+    "a1": 33,
+    "h1": 27
+   }
   },
   "SRFcniPPa5buk9NdG2ZG": {
    "id": "SRFcniPPa5buk9NdG2ZG",
@@ -86225,7 +86571,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2371,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 66,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -86239,7 +86589,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 86,
+     "res": "W",
+     "pl": 3.85
     },
     {
      "m": "total",
@@ -86253,7 +86607,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.3294,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 154,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -86267,7 +86625,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -86281,7 +86643,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5146,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 43,
+     "res": "W",
+     "pl": 0.833
     },
     {
      "m": "h1ttH",
@@ -86295,7 +86661,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 23,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -86319,10 +86689,18 @@
       "odds": 240,
       "clvp": 0.1618,
       "mu_move": -0.12
-     }
+     },
+     "act": 66,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 86,
+    "h": 68,
+    "a1": 43,
+    "h1": 23
+   },
    "close_mu": {
     "h1ttA": 31.84,
     "total": 138.5,
@@ -86378,7 +86756,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 77,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -86392,7 +86774,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 83,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -86406,7 +86792,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86420,7 +86810,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3125,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 157,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -86434,7 +86828,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -86448,7 +86846,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 41,
+     "res": "W",
+     "pl": 0.962
     }
    ],
    "plays": [
@@ -86474,10 +86876,18 @@
       "pc": 0.2289,
       "clv": -0.0082,
       "mu_move": -0.13
-     }
+     },
+     "act": 77,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 74,
+    "h": 83,
+    "a1": 36,
+    "h1": 41
+   },
    "close_mu": {
     "h1ttA": 37.5,
     "total": 163.5,
@@ -86533,7 +86943,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1768,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -86547,7 +86961,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -86561,7 +86979,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86575,7 +86997,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3026,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 151,
+     "res": "W",
+     "pl": 2.1
     },
     {
      "m": "h1ttA",
@@ -86589,7 +87015,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 33,
+     "res": "W",
+     "pl": 0.833
     },
     {
      "m": "h1ttH",
@@ -86603,11 +87033,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "W",
+     "pl": 0.901
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 77,
+    "a1": 33,
+    "h1": 36
+   }
   },
   "7YUV2BwbQcXXSOaH8Mhk": {
    "id": "7YUV2BwbQcXXSOaH8Mhk",
@@ -86655,7 +87094,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1623,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -86669,7 +87112,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -86683,7 +87130,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1692,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86697,7 +87148,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 146,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -86711,7 +87166,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -86725,11 +87184,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5289,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 76,
+    "h": 70,
+    "a1": 34,
+    "h1": 35
+   }
   },
   "2WdCjhTRIy1p5bFt0UZC": {
    "id": "2WdCjhTRIy1p5bFt0UZC",
@@ -86777,7 +87245,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 102,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -86791,7 +87263,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1858,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -86805,7 +87281,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1735,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 84,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86819,7 +87299,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 181,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -86833,7 +87317,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4877,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 53,
+     "res": "W",
+     "pl": 0.926
     },
     {
      "m": "h1ttA",
@@ -86847,7 +87335,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4896,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 31,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -86873,10 +87365,18 @@
       "pc": 0.2154,
       "clv": -0.0005,
       "mu_move": -0.1
-     }
+     },
+     "act": 102,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 79,
+    "h": 102,
+    "a1": 31,
+    "h1": 53
+   },
    "close_mu": {
     "h1ttA": 36.5,
     "ttH": 85.71,
@@ -86932,7 +87432,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1992,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 71,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -86946,7 +87450,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2941,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 153,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -86960,7 +87468,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2706,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -86974,7 +87486,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1698,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -86988,7 +87504,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4854,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 39,
+     "res": "W",
+     "pl": 0.943
     },
     {
      "m": "h1ttA",
@@ -87002,11 +87522,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 37,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 82,
+    "h": 71,
+    "a1": 37,
+    "h1": 39
+   }
   },
   "PYEpVRnSsdbXwsht15Md": {
    "id": "PYEpVRnSsdbXwsht15Md",
@@ -87054,7 +87583,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 148,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -87068,7 +87601,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4783,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 67,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -87082,7 +87619,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4649,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -87096,11 +87637,20 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 81,
+    "h": 67,
+    "a1": 37,
+    "h1": 33
+   }
   },
   "Y0m7Qt2vlShf3AadIql4": {
    "id": "Y0m7Qt2vlShf3AadIql4",
@@ -87148,7 +87698,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.3079,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 141,
+     "res": "W",
+     "pl": 2.05
     },
     {
      "m": "ttH",
@@ -87162,7 +87716,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -87176,7 +87734,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 62,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "ttA",
@@ -87190,7 +87752,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -87204,7 +87770,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 33,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -87218,11 +87788,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 29,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 77,
+    "a1": 29,
+    "h1": 33
+   }
   },
   "hMTsJJ6r3OAeZBpTtP7Y": {
    "id": "hMTsJJ6r3OAeZBpTtP7Y",
@@ -87270,7 +87849,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 147,
+     "res": "W",
+     "pl": 2.3
     },
     {
      "m": "h1ttH",
@@ -87284,7 +87867,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 27,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -87298,7 +87885,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 66,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "ttA",
@@ -87312,7 +87903,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -87326,11 +87921,20 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 65,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 81,
+    "h": 66,
+    "a1": 38,
+    "h1": 27
+   }
   },
   "my5x55bBcJWkJW4uUBYF": {
    "id": "my5x55bBcJWkJW4uUBYF",
@@ -87378,7 +87982,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1623,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 62,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -87392,7 +88000,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1931,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -87406,7 +88018,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2941,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 143,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -87420,7 +88036,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1992,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -87434,7 +88054,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 27,
+     "res": "W",
+     "pl": 0.833
     },
     {
      "m": "h1ttH",
@@ -87448,11 +88072,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "W",
+     "pl": 0.901
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 73,
+    "h": 70,
+    "a1": 27,
+    "h1": 35
+   }
   },
   "ors5oIEb5CsCIMbjTwME": {
    "id": "ors5oIEb5CsCIMbjTwME",
@@ -87500,7 +88133,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 145,
+     "res": "W",
+     "pl": 2.35
     },
     {
      "m": "ttA",
@@ -87514,7 +88151,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -87528,7 +88169,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -87542,7 +88187,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 66,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -87556,11 +88205,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 76,
+    "h": 69,
+    "a1": 36,
+    "h1": 30
+   }
   },
   "pIZgm5cTa4ixvglyNEzt": {
    "id": "pIZgm5cTa4ixvglyNEzt",
@@ -87608,7 +88266,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2608,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 153,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -87622,7 +88284,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 74,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -87636,7 +88302,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4783,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -87650,7 +88320,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4694,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 83,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "h1ttH",
@@ -87664,7 +88338,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 49,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1ttA",
@@ -87678,11 +88356,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 74,
+    "h": 79,
+    "a1": 34,
+    "h1": 49
+   }
   },
   "h7kLncmwwhUAheS1FAkJ": {
    "id": "h7kLncmwwhUAheS1FAkJ",
@@ -87730,7 +88417,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1673,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 75,
+     "res": "W",
+     "pl": 4.6
     },
     {
      "m": "total",
@@ -87744,7 +88435,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.3026,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 152,
+     "res": "W",
+     "pl": 2.1
     },
     {
      "m": "ttH",
@@ -87758,7 +88453,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -87772,7 +88471,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1955,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 88,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -87786,7 +88489,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4812,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 50,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -87800,7 +88507,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 25,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -87824,10 +88535,18 @@
       "odds": 280,
       "clvp": 0.0,
       "mu_move": -0.13
-     }
+     },
+     "act": 75,
+     "res": "W",
+     "pl": 1.4
     }
    ],
-   "final": null,
+   "final": {
+    "a": 88,
+    "h": 64,
+    "a1": 50,
+    "h1": 25
+   },
    "close_mu": {
     "h1ttA": 33.5,
     "ttH": 67.9,
@@ -87871,7 +88590,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 139,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -87885,7 +88608,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "ttH",
@@ -87899,11 +88626,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 69,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 70,
+    "h": 69,
+    "a1": 24,
+    "h1": 34
+   }
   },
   "Ujw9oihzsEZVdyf0zTtq": {
    "id": "Ujw9oihzsEZVdyf0zTtq",
@@ -87951,7 +88687,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 193,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "ttA",
@@ -87965,7 +88705,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 101,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -87979,7 +88723,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4831,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 92,
+     "res": "W",
+     "pl": 0.962
     },
     {
      "m": "h1total",
@@ -87993,11 +88741,20 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 94,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 101,
+    "h": 92,
+    "a1": 47,
+    "h1": 47
+   }
   },
   "Zk6iO7YHYs6oao8LSpbl": {
    "id": "Zk6iO7YHYs6oao8LSpbl",
@@ -88045,7 +88802,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2371,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 63,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -88059,7 +88820,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2721,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 61,
+     "res": "W",
+     "pl": 2.45
     },
     {
      "m": "total",
@@ -88073,7 +88838,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2597,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 123,
+     "res": "W",
+     "pl": 2.6
     },
     {
      "m": "ttH",
@@ -88087,7 +88856,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.3586,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 62,
+     "res": "W",
+     "pl": 1.62
     },
     {
      "m": "h1ttA",
@@ -88101,7 +88874,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -88115,11 +88892,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5289,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 29,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 61,
+    "h": 62,
+    "a1": 34,
+    "h1": 29
+   }
   },
   "axebea0RWPIhE2DCQ3o6": {
    "id": "axebea0RWPIhE2DCQ3o6",
@@ -88167,7 +88953,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2892,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 143,
+     "res": "W",
+     "pl": 2.25
     },
     {
      "m": "h1total",
@@ -88181,7 +88971,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 53,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -88195,7 +88989,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4783,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -88209,7 +89007,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 70,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1ttA",
@@ -88223,7 +89025,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 21,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -88249,10 +89055,18 @@
       "pc": 0.3045,
       "clv": -0.0224,
       "mu_move": -1.07
-     }
+     },
+     "act": 143,
+     "res": "W",
+     "pl": 1.125
     }
    ],
-   "final": null,
+   "final": {
+    "a": 73,
+    "h": 70,
+    "a1": 21,
+    "h1": 32
+   },
    "close_mu": {
     "h1ttA": 37.5,
     "ttA": 80.81,
@@ -88308,7 +89122,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1623,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 90,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -88322,7 +89140,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.28,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 172,
+     "res": "W",
+     "pl": 2.35
     },
     {
      "m": "ttH",
@@ -88336,7 +89158,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1916,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 91,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -88350,7 +89176,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 81,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -88364,7 +89194,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5146,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 54,
+     "res": "W",
+     "pl": 0.833
     },
     {
      "m": "h1ttA",
@@ -88378,7 +89212,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 36,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -88404,10 +89242,18 @@
       "pc": 0.268,
       "clv": -0.0084,
       "mu_move": -0.17
-     }
+     },
+     "act": 90,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null,
+   "final": {
+    "a": 81,
+    "h": 91,
+    "a1": 36,
+    "h1": 54
+   },
    "close_mu": {
     "h1ttA": 34.15,
     "ttA": 73.39,
@@ -88463,7 +89309,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1698,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -88477,7 +89327,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1976,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 93,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -88491,7 +89345,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2757,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 177,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -88505,7 +89363,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 84,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -88519,7 +89381,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 47,
+     "res": "W",
+     "pl": 0.885
     },
     {
      "m": "h1ttA",
@@ -88533,11 +89399,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 32,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 84,
+    "h": 93,
+    "a1": 32,
+    "h1": 47
+   }
   },
   "CPiVI8s7bvATvZVL96sI": {
    "id": "CPiVI8s7bvATvZVL96sI",
@@ -88585,7 +89460,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2674,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 126,
+     "res": "W",
+     "pl": 2.5
     },
     {
      "m": "ttH",
@@ -88599,7 +89478,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 61,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -88613,7 +89496,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 65,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1total",
@@ -88627,11 +89514,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 50,
+     "res": "W",
+     "pl": 0.952
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 65,
+    "h": 61,
+    "a1": 24,
+    "h1": 26
+   }
   },
   "CgLbaYJLyRl07mYnnbPb": {
    "id": "CgLbaYJLyRl07mYnnbPb",
@@ -88679,7 +89575,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2222,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 151,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -88693,7 +89593,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -88707,7 +89611,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 71,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1total",
@@ -88721,7 +89629,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 73,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1ttA",
@@ -88735,7 +89647,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 34,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "h1ttH",
@@ -88749,11 +89665,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 39,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 71,
+    "h": 80,
+    "a1": 34,
+    "h1": 39
+   }
   },
   "P6JI8pcliy4aLIJbRJFr": {
    "id": "P6JI8pcliy4aLIJbRJFr",
@@ -88801,7 +89726,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4592,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 67,
+     "res": "W",
+     "pl": 1.05
     },
     {
      "m": "total",
@@ -88815,7 +89744,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 159,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -88829,7 +89762,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 82,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "ttA",
@@ -88843,7 +89780,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5108,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 77,
+     "res": "W",
+     "pl": 0.87
     },
     {
      "m": "h1ttA",
@@ -88857,11 +89798,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 38,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 77,
+    "h": 82,
+    "a1": 38,
+    "h1": 29
+   }
   },
   "kRmk0DI60uHUAdbxXwjF": {
    "id": "kRmk0DI60uHUAdbxXwjF",
@@ -88909,7 +89859,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2757,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 110,
+     "res": "W",
+     "pl": 2.4
     },
     {
      "m": "ttH",
@@ -88923,7 +89877,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4783,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 51,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "ttA",
@@ -88937,7 +89895,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 59,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -88951,7 +89913,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 52,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -88977,10 +89943,18 @@
       "pc": 0.3414,
       "clv": 0.0201,
       "mu_move": 1.2
-     }
+     },
+     "act": 110,
+     "res": "W",
+     "pl": 1.2
     }
    ],
-   "final": null,
+   "final": {
+    "a": 59,
+    "h": 51,
+    "a1": 32,
+    "h1": 20
+   },
    "close_mu": {
     "h1ttA": 36.5,
     "total": 142.4,
@@ -89036,7 +90010,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1824,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 60,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -89050,7 +90028,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2014,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 72,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -89064,7 +90046,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 132,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -89078,7 +90064,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4958,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 59,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -89092,7 +90082,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 24,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -89106,11 +90100,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 35,
+     "res": "W",
+     "pl": 1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 72,
+    "h": 60,
+    "a1": 35,
+    "h1": 24
+   }
   },
   "VaB2zi4kFUAw5nYYQSWl": {
    "id": "VaB2zi4kFUAw5nYYQSWl",
@@ -89158,7 +90161,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2941,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 178,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttH",
@@ -89172,7 +90179,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4601,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 112,
+     "res": "W",
+     "pl": 1.03
     },
     {
      "m": "h1ttH",
@@ -89186,7 +90197,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5203,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 57,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -89200,7 +90215,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5203,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 44,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -89214,7 +90233,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 101,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -89228,11 +90251,20 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 66,
+     "res": "W",
+     "pl": 0.909
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 66,
+    "h": 112,
+    "a1": 44,
+    "h1": 57
+   }
   },
   "W4EmRghHlvSsNiYhJc7t": {
    "id": "W4EmRghHlvSsNiYhJc7t",
@@ -89280,7 +90312,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1824,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -89294,7 +90330,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1768,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -89308,7 +90348,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2674,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 158,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -89322,7 +90366,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.2647,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 78,
+     "res": "W",
+     "pl": 2.55
     },
     {
      "m": "h1ttA",
@@ -89336,7 +90384,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.5,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 38,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -89350,11 +90402,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4761,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 42,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 78,
+    "h": 80,
+    "a1": 38,
+    "h1": 42
+   }
   },
   "OZNRGufE9QMLavDLAHIu": {
    "id": "OZNRGufE9QMLavDLAHIu",
@@ -89402,7 +90463,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.209,
-     "play": true
+     "play": true,
+     "u": 1.0,
+     "act": 67,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -89416,7 +90481,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1824,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 80,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "total",
@@ -89430,7 +90499,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2846,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 147,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1total",
@@ -89444,7 +90517,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.1875,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 68,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -89458,7 +90535,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4711,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 30,
+     "res": "W",
+     "pl": 1.0
     },
     {
      "m": "h1ttA",
@@ -89472,7 +90553,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5042,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 38,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [
@@ -89490,10 +90575,18 @@
      "nv0": 0.209,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "act": 67,
+     "res": "L",
+     "pl": -0.5
     }
    ],
-   "final": null
+   "final": {
+    "a": 80,
+    "h": 67,
+    "a1": 38,
+    "h1": 30
+   }
   },
   "HPXde5doazHhB8vVmZ2p": {
    "id": "HPXde5doazHhB8vVmZ2p",
@@ -89541,7 +90634,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4535,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 64,
+     "res": "W",
+     "pl": 1.06
     },
     {
      "m": "h1total",
@@ -89555,7 +90652,11 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.4797,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 51,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttH",
@@ -89569,7 +90670,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5203,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 26,
+     "res": "W",
+     "pl": 0.8
     },
     {
      "m": "ttH",
@@ -89583,7 +90688,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.469,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 57,
+     "res": "W",
+     "pl": 0.99
     },
     {
      "m": "total",
@@ -89597,7 +90706,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 121,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "h1ttA",
@@ -89611,11 +90724,20 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.5101,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 25,
+     "res": "L",
+     "pl": -1.0
     }
    ],
    "plays": [],
-   "final": null
+   "final": {
+    "a": 64,
+    "h": 57,
+    "a1": 25,
+    "h1": 26
+   }
   },
   "U6wgzxGJmgvEgo4sXu8G": {
    "id": "U6wgzxGJmgvEgo4sXu8G",
@@ -89663,7 +90785,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.2674,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 170,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "ttA",
@@ -89677,7 +90803,11 @@
      "n_others": 2,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 76,
+     "res": "W",
+     "pl": 0.952
     },
     {
      "m": "ttH",
@@ -89691,7 +90821,11 @@
      "n_others": 4,
      "shop": 1,
      "nv0": 0.4892,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 94,
+     "res": "L",
+     "pl": -1.0
     },
     {
      "m": "h1ttA",
@@ -89705,7 +90839,11 @@
      "n_others": 1,
      "shop": 1,
      "nv0": 0.4899,
-     "play": false
+     "play": false,
+     "u": 1.0,
+     "act": 31,
+     "res": "W",
+     "pl": 0.909
     },
     {
      "m": "h1total",
@@ -89719,6 +90857,1601 @@
      "n_others": 3,
      "shop": 1,
      "nv0": 0.5101,
+     "play": false,
+     "u": 1.0,
+     "act": 79,
+     "res": "W",
+     "pl": 0.833
+    }
+   ],
+   "plays": [],
+   "final": {
+    "a": 76,
+    "h": 94,
+    "a1": 31,
+    "h1": 48
+   }
+  },
+  "OxTKYD2yLw4d6vvLeFlv": {
+   "id": "OxTKYD2yLw4d6vvLeFlv",
+   "commence": "2027-01-01T19:00:00.000Z",
+   "away": "Niagara",
+   "home": "Sacred Heart Pioneers",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 72.62,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 34.91,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 37.87,
+     "ref": false
+    },
+    "total": {
+     "mu": 153.92,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.51,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 79.79,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 71.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2281,
+     "ev": 0.0834,
+     "ref_p": 0.2281,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 63.5,
+     "odds": 425,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": 0.0372,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1788,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 68.5,
+     "odds": 245,
+     "book": "fanduel",
+     "p": 0.2967,
+     "ev": 0.0236,
+     "ref_p": 0.2967,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2749,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 163.5,
+     "odds": 245,
+     "book": "bovada",
+     "p": 0.2945,
+     "ev": 0.0159,
+     "ref_p": 0.2945,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2715,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 37.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4888,
+     "ev": -0.0457,
+     "ref_p": 0.4888,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 34.5,
+     "odds": -120,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0461,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5146,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 71.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2281,
+     "ev": 0.0834,
+     "ref_p": 0.2281,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "PZVasCo66N8yPK4tGr6D": {
+   "id": "PZVasCo66N8yPK4tGr6D",
+   "commence": "2027-01-01T19:00:00.000Z",
+   "away": "Canisius Golden Griffins",
+   "home": "Marist Red Foxes",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 61.5,
+     "ref": false
+    },
+    "h1ttA": {
+     "mu": 27.13,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 34.27,
+     "ref": false
+    },
+    "total": {
+     "mu": 131.0,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 58.74,
+     "ref": false
+    },
+    "ttH": {
+     "mu": 72.29,
+     "ref": false
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 59.5,
+     "odds": 100,
+     "book": "draftkings",
+     "p": 0.4899,
+     "ev": -0.0202,
+     "ref_p": 0.4899,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4677,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 131.5,
+     "odds": -105,
+     "book": "betmgm",
+     "p": 0.5,
+     "ev": -0.0238,
+     "ref_p": 0.5,
+     "n_others": 5,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 72.5,
+     "odds": -105,
+     "book": "caesars",
+     "p": 0.4899,
+     "ev": -0.0436,
+     "ref_p": 0.4899,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "O",
+     "line": 61.5,
+     "odds": -110,
+     "book": "bovada",
+     "p": 0.5,
+     "ev": -0.0455,
+     "ref_p": 0.5,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 27.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.4797,
+     "ev": -0.0635,
+     "ref_p": 0.4797,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "RdnsdsuHCsXoZlRhuHvn": {
+   "id": "RdnsdsuHCsXoZlRhuHvn",
+   "commence": "2027-01-01T19:00:00.000Z",
+   "away": "St. Peters",
+   "home": "Quinnipiac",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 60.87,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 29.85,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.68,
+     "ref": false
+    },
+    "total": {
+     "mu": 130.55,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 63.93,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.19,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 54.5,
+     "odds": 310,
+     "book": "bovada",
+     "p": 0.2647,
+     "ev": 0.0852,
+     "ref_p": 0.2647,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2289,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 131.5,
+     "odds": -105,
+     "book": "fanduel",
+     "p": 0.5152,
+     "ev": 0.0059,
+     "ref_p": 0.5152,
+     "n_others": 4,
+     "shop": 1,
+     "nv0": 0.4892,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 31.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.5051,
+     "ev": 0.0002,
+     "ref_p": 0.5051,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4761,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 55.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2068,
+     "ev": -0.0176,
+     "ref_p": 0.2068,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 75.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2063,
+     "ev": -0.02,
+     "ref_p": 0.2063,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 29.5,
+     "odds": -105,
+     "book": "draftkings",
+     "p": 0.5,
+     "ev": -0.0238,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4797,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 54.5,
+     "odds": 310,
+     "book": "bovada",
+     "p": 0.2647,
+     "ev": 0.0852,
+     "ref_p": 0.2647,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2289,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "cjASdNX9eUXWMFrVoNRM": {
+   "id": "cjASdNX9eUXWMFrVoNRM",
+   "commence": "2027-01-01T19:00:00.000Z",
+   "away": "Merrimack Warriors",
+   "home": "Manhattan Jaspers",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 62.84,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.31,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 30.0,
+     "ref": false
+    },
+    "total": {
+     "mu": 133.8,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.67,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 65.24,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 56.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.205,
+     "ev": 0.0251,
+     "ref_p": 0.205,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 53.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1774,
+     "ev": 0.02,
+     "ref_p": 0.1774,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2006,
+     "ev": 0.0031,
+     "ref_p": 0.2006,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 131.5,
+     "odds": -130,
+     "book": "draftkings",
+     "p": 0.5616,
+     "ev": -0.0063,
+     "ref_p": 0.5616,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5306,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 30.5,
+     "odds": -118,
+     "book": "fanduel",
+     "p": 0.5255,
+     "ev": -0.0292,
+     "ref_p": 0.5255,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5104,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 32.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0384,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "rgSejqXFM6d18VieaWo7": {
+   "id": "rgSejqXFM6d18VieaWo7",
+   "commence": "2027-01-01T19:00:00.000Z",
+   "away": "UNC Asheville",
+   "home": "South Carolina Upstate Spartans",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 67.18,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 33.9,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.67,
+     "ref": false
+    },
+    "total": {
+     "mu": 144.02,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 72.36,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 72.11,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 60.5,
+     "odds": 320,
+     "book": "bovada",
+     "p": 0.2647,
+     "ev": 0.1116,
+     "ref_p": 0.2647,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2237,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 63.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2105,
+     "ev": 0.0315,
+     "ref_p": 0.2105,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 135.5,
+     "odds": 230,
+     "book": "bovada",
+     "p": 0.3115,
+     "ev": 0.0279,
+     "ref_p": 0.3115,
+     "n_others": 3,
+     "shop": 1,
+     "nv0": 0.2846,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 63.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.2164,
+     "ev": 0.0279,
+     "ref_p": 0.2164,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 33.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": 0.0006,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 33.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.011,
+     "ref_p": 0.5203,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 60.5,
+     "odds": 320,
+     "book": "bovada",
+     "p": 0.2647,
+     "ev": 0.1116,
+     "ref_p": 0.2647,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2237,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "vZP2ydahij9vG62GOirc": {
+   "id": "vZP2ydahij9vG62GOirc",
+   "commence": "2027-01-01T19:00:00.000Z",
+   "away": "Gardner Webb",
+   "home": "Winthrop",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 74.18,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 39.09,
+     "ref": false
+    },
+    "total": {
+     "mu": 157.02,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 75.91,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 81.39,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 90.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2144,
+     "ev": 0.0719,
+     "ref_p": 0.2144,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": true
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 67.5,
+     "odds": 295,
+     "book": "bovada",
+     "p": 0.268,
+     "ev": 0.0588,
+     "ref_p": 0.268,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2371,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 147.5,
+     "odds": 245,
+     "book": "bovada",
+     "p": 0.3026,
+     "ev": 0.044,
+     "ref_p": 0.3026,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2715,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 67.5,
+     "odds": 360,
+     "book": "fanduel",
+     "p": 0.2259,
+     "ev": 0.039,
+     "ref_p": 0.2259,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2058,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 38.5,
+     "odds": -113,
+     "book": "fanduel",
+     "p": 0.5287,
+     "ev": -0.0034,
+     "ref_p": 0.5287,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 35.5,
+     "odds": -104,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0192,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4812,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 90.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2144,
+     "ev": 0.0719,
+     "ref_p": 0.2144,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "a5Lj9y6EgTopLthYU71J": {
+   "id": "a5Lj9y6EgTopLthYU71J",
+   "commence": "2027-01-01T20:00:00.000Z",
+   "away": "Iona",
+   "home": "Siena Saints",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 77.44,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.5,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 40.69,
+     "ref": false
+    },
+    "total": {
+     "mu": 165.14,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 78.44,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 87.14,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 96.5,
+     "odds": 430,
+     "book": "fanduel",
+     "p": 0.2077,
+     "ev": 0.1009,
+     "ref_p": 0.2077,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1788,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 173.5,
+     "odds": 215,
+     "book": "bovada",
+     "p": 0.3298,
+     "ev": 0.039,
+     "ref_p": 0.3298,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2983,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 68.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2033,
+     "ev": 0.0369,
+     "ref_p": 0.2033,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1842,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 87.5,
+     "odds": 375,
+     "book": "fanduel",
+     "p": 0.211,
+     "ev": 0.0021,
+     "ref_p": 0.211,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1992,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 41.5,
+     "odds": -122,
+     "book": "fanduel",
+     "p": 0.5428,
+     "ev": -0.0123,
+     "ref_p": 0.5428,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5188,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 36.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0495,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 96.5,
+     "odds": 430,
+     "book": "fanduel",
+     "p": 0.2077,
+     "ev": 0.1009,
+     "ref_p": 0.2077,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1788,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "BvkJ0RRTB76lQEwPVfgq": {
+   "id": "BvkJ0RRTB76lQEwPVfgq",
+   "commence": "2027-01-01T21:00:00.000Z",
+   "away": "Presbyterian",
+   "home": "Radford Highlanders",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 65.18,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.32,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 33.27,
+     "ref": false
+    },
+    "total": {
+     "mu": 139.85,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 69.81,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 70.5,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 58.5,
+     "odds": 320,
+     "book": "bovada",
+     "p": 0.268,
+     "ev": 0.1258,
+     "ref_p": 0.268,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2237,
+     "play": true
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 75.5,
+     "odds": 240,
+     "book": "fanduel",
+     "p": 0.3036,
+     "ev": 0.0321,
+     "ref_p": 0.3036,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2785,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 150.5,
+     "odds": 260,
+     "book": "caesars",
+     "p": 0.2853,
+     "ev": 0.0272,
+     "ref_p": 0.2853,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2597,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 79.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2041,
+     "ev": 0.0003,
+     "ref_p": 0.2041,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1931,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -122,
+     "book": "fanduel",
+     "p": 0.5469,
+     "ev": -0.0048,
+     "ref_p": 0.5469,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5188,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 32.5,
+     "odds": -122,
+     "book": "fanduel",
+     "p": 0.5346,
+     "ev": -0.0273,
+     "ref_p": 0.5346,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5188,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 58.5,
+     "odds": 320,
+     "book": "bovada",
+     "p": 0.268,
+     "ev": 0.1258,
+     "ref_p": 0.268,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2237,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "SPExqeE5mcIwdm3TVmph": {
+   "id": "SPExqeE5mcIwdm3TVmph",
+   "commence": "2027-01-01T21:00:00.000Z",
+   "away": "Drake Bulldogs",
+   "home": "Murray State Racers",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 73.68,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 32.12,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 41.5,
+     "ref": false
+    },
+    "total": {
+     "mu": 155.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.85,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 86.47,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 59.5,
+     "odds": 460,
+     "book": "fanduel",
+     "p": 0.189,
+     "ev": 0.0586,
+     "ref_p": 0.189,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1692,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 77.5,
+     "odds": 400,
+     "book": "fanduel",
+     "p": 0.2111,
+     "ev": 0.0553,
+     "ref_p": 0.2111,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1896,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 147.5,
+     "odds": 205,
+     "book": "bovada",
+     "p": 0.3328,
+     "ev": 0.015,
+     "ref_p": 0.3328,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.3079,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 70.5,
+     "odds": 154,
+     "book": "fanduel",
+     "p": 0.3839,
+     "ev": -0.025,
+     "ref_p": 0.3839,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.3694,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 32.5,
+     "odds": 100,
+     "book": "fanduel",
+     "p": 0.4797,
+     "ev": -0.0406,
+     "ref_p": 0.4797,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4711,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "U",
+     "line": 41.5,
+     "odds": -111,
+     "book": "fanduel",
+     "p": 0.5,
+     "ev": -0.0495,
+     "ref_p": 0.5,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4958,
+     "play": false
+    }
+   ],
+   "plays": [],
+   "final": null
+  },
+  "1NdJYcrqKoAmXWZUDhQ7": {
+   "id": "1NdJYcrqKoAmXWZUDhQ7",
+   "commence": "2027-01-01T22:00:00.000Z",
+   "away": "UIC Flames",
+   "home": "Belmont Bruins",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 63.0,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 31.87,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 31.12,
+     "ref": false
+    },
+    "total": {
+     "mu": 135.02,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 68.12,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 67.38,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 56.5,
+     "odds": 315,
+     "book": "bovada",
+     "p": 0.2721,
+     "ev": 0.1293,
+     "ref_p": 0.2721,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2261,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 143.5,
+     "odds": 210,
+     "book": "bovada",
+     "p": 0.3194,
+     "ev": -0.0098,
+     "ref_p": 0.3194,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.3026,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 58.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2019,
+     "ev": -0.0107,
+     "ref_p": 0.2019,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1916,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 30.5,
+     "odds": -118,
+     "book": "fanduel",
+     "p": 0.5331,
+     "ev": -0.0152,
+     "ref_p": 0.5331,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5104,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "O",
+     "line": 77.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.1922,
+     "ev": -0.0198,
+     "ref_p": 0.1922,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1842,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 31.5,
+     "odds": -118,
+     "book": "fanduel",
+     "p": 0.5203,
+     "ev": -0.0388,
+     "ref_p": 0.5203,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5104,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 56.5,
+     "odds": 315,
+     "book": "bovada",
+     "p": 0.2721,
+     "ev": 0.1293,
+     "ref_p": 0.2721,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.2261,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "bkq2YEd6DIaix7TdzcwA": {
+   "id": "bkq2YEd6DIaix7TdzcwA",
+   "commence": "2027-01-01T22:00:00.000Z",
+   "away": "Charleston Southern Buccaneers",
+   "home": "Longwood Lancers",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 75.68,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 36.89,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 38.69,
+     "ref": false
+    },
+    "total": {
+     "mu": 161.69,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 79.34,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 82.83,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 91.5,
+     "odds": 360,
+     "book": "fanduel",
+     "p": 0.2314,
+     "ev": 0.0642,
+     "ref_p": 0.2314,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.204,
+     "play": true
+    },
+    {
+     "m": "total",
+     "side": "O",
+     "line": 171.5,
+     "odds": 240,
+     "book": "bovada",
+     "p": 0.3026,
+     "ev": 0.0289,
+     "ref_p": 0.3026,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2757,
+     "play": false
+    },
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 66.5,
+     "odds": 425,
+     "book": "bovada",
+     "p": 0.1916,
+     "ev": 0.0059,
+     "ref_p": 0.1916,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1788,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 70.5,
+     "odds": 360,
+     "book": "fanduel",
+     "p": 0.2149,
+     "ev": -0.0116,
+     "ref_p": 0.2149,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.204,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "U",
+     "line": 37.5,
+     "odds": -125,
+     "book": "fanduel",
+     "p": 0.5322,
+     "ev": -0.0421,
+     "ref_p": 0.5322,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.5239,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 38.5,
+     "odds": -115,
+     "book": "fanduel",
+     "p": 0.5101,
+     "ev": -0.0463,
+     "ref_p": 0.5101,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.502,
+     "play": false
+    }
+   ],
+   "plays": [
+    {
+     "m": "ttH",
+     "side": "O",
+     "line": 91.5,
+     "odds": 360,
+     "book": "fanduel",
+     "p": 0.2314,
+     "ev": 0.0642,
+     "ref_p": 0.2314,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.204,
+     "solo": false,
+     "u": 0.5,
+     "v": 4
+    }
+   ],
+   "final": null
+  },
+  "PhlLY7gn7QOo3TT58PUF": {
+   "id": "PhlLY7gn7QOo3TT58PUF",
+   "commence": "2027-01-02T00:00:00.000Z",
+   "away": "Fairfield Stags",
+   "home": "Rider Broncs",
+   "date": "2027-01-01",
+   "book": "shop",
+   "proj": {
+    "h1total": {
+     "mu": 65.7,
+     "ref": true
+    },
+    "h1ttA": {
+     "mu": 35.14,
+     "ref": false
+    },
+    "h1ttH": {
+     "mu": 30.13,
+     "ref": false
+    },
+    "total": {
+     "mu": 139.5,
+     "ref": true
+    },
+    "ttA": {
+     "mu": 74.35,
+     "ref": true
+    },
+    "ttH": {
+     "mu": 65.1,
+     "ref": true
+    }
+   },
+   "near": [
+    {
+     "m": "h1total",
+     "side": "U",
+     "line": 56.5,
+     "odds": 475,
+     "book": "bovada",
+     "p": 0.1976,
+     "ev": 0.136,
+     "ref_p": 0.1976,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1623,
+     "play": false
+    },
+    {
+     "m": "ttA",
+     "side": "U",
+     "line": 65.5,
+     "odds": 410,
+     "book": "fanduel",
+     "p": 0.2023,
+     "ev": 0.0316,
+     "ref_p": 0.2023,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1842,
+     "play": false
+    },
+    {
+     "m": "ttH",
+     "side": "U",
+     "line": 56.5,
+     "odds": 390,
+     "book": "fanduel",
+     "p": 0.2072,
+     "ev": 0.0154,
+     "ref_p": 0.2072,
+     "n_others": 1,
+     "shop": 1,
+     "nv0": 0.1916,
+     "play": false
+    },
+    {
+     "m": "total",
+     "side": "U",
+     "line": 131.5,
+     "odds": 215,
+     "book": "bovada",
+     "p": 0.3211,
+     "ev": 0.0114,
+     "ref_p": 0.3211,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.2983,
+     "play": false
+    },
+    {
+     "m": "h1ttA",
+     "side": "O",
+     "line": 35.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4848,
+     "ev": -0.0399,
+     "ref_p": 0.4848,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4735,
+     "play": false
+    },
+    {
+     "m": "h1ttH",
+     "side": "O",
+     "line": 30.5,
+     "odds": -102,
+     "book": "fanduel",
+     "p": 0.4848,
+     "ev": -0.0399,
+     "ref_p": 0.4848,
+     "n_others": 2,
+     "shop": 1,
+     "nv0": 0.4761,
      "play": false
     }
    ],
@@ -89727,6 +92460,6 @@
   }
  },
  "meta": {
-  "fetched_until": "2027-01-01T11:40:12.000Z"
+  "fetched_until": "2027-01-02T11:40:44.000Z"
  }
 }

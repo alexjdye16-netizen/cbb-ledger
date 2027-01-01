@@ -92284,10 +92284,24 @@
      "nv0": 0.2261,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T21:29:48.000Z",
+      "odds": 275,
+      "clvp": 0.1067,
+      "mu_move": 0.7
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1total": 62.3,
+    "ttA": 67.55,
+    "h1ttH": 31.02,
+    "h1ttA": 31.71,
+    "ttH": 66.93,
+    "total": 134.01
+   }
   },
   "bkq2YEd6DIaix7TdzcwA": {
    "id": "bkq2YEd6DIaix7TdzcwA",
@@ -92423,10 +92437,24 @@
      "nv0": 0.204,
      "solo": false,
      "u": 0.5,
-     "v": 4
+     "v": 4,
+     "close": {
+      "t": "2027-01-01T21:29:48.000Z",
+      "pc": 0.2453,
+      "clv": 0.0139,
+      "mu_move": 0.61
+     }
     }
    ],
-   "final": null
+   "final": null,
+   "close_mu": {
+    "h1total": 76.08,
+    "ttA": 79.43,
+    "h1ttH": 38.95,
+    "h1ttA": 36.5,
+    "ttH": 83.44,
+    "total": 162.5
+   }
   },
   "PhlLY7gn7QOo3TT58PUF": {
    "id": "PhlLY7gn7QOo3TT58PUF",

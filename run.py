@@ -1,4 +1,4 @@
-import os, json, gzip, time, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
+import os, json, gzip, glob, time, difflib, datetime as dt, urllib.request, urllib.parse, urllib.error
 from statistics import median
 from zoneinfo import ZoneInfo
 import model as M
@@ -166,7 +166,60 @@ def imean_lad(lad):
         if p0 >= .5 >= p1 and p0 > p1: return l0 + (p0 - .5) / (p0 - p1) * (l1 - l0)
     return None
 
-def price_game(ev, cal=None):
+FORM_PRIOR = (-4.2, 0.53)     # (a, k): 1H team points ~ a + k * full-game team mean; used until enough games are graded
+
+def fit_formula(h):
+    """Refit the 1H-vs-full-game relationship from saved DraftKings ladders and final scores (pooled over both teams)."""
+    pairs = []
+    for f in sorted(glob.glob("data/snapshots/*.json.gz")):
+        try: snaps = json.load(gzip.open(f, "rt"))
+        except Exception: continue
+        for e in snaps:
+            g = h["games"].get(e["id"])
+            if not g or not g.get("final"): continue
+            dk = e["b"].get("draftkings", {})
+            for full, key in (("ttA", "a1"), ("ttH", "h1")):
+                rows = dk.get(full)
+                if not rows: continue
+                mu = imean_lad({ln: {"O": o, "U": u} for ln, o, u in rows if o is not None and u is not None})
+                if mu is not None: pairs.append((mu, g["final"][key]))
+    n = len(pairs)
+    if n < 200: return FORM_PRIOR + (n,)
+    mx, my = sum(x for x, _ in pairs) / n, sum(y for _, y in pairs) / n
+    k = sum((x - mx) * (y - my) for x, y in pairs) / sum((x - mx) ** 2 for x, _ in pairs)
+    return (my - k * mx, k, n)
+
+def formula_cands(L, coefs):
+    """Strategy B. Only DraftKings posts 1H team totals, so there is nothing to shop. Price its rungs from a formula of its own
+    full-game team total instead, and play the rung when the formula disagrees with DraftKings' price by enough."""
+    a, k, _ = coefs; cands, near, glitch = [], [], 0
+    dk = L.get("draftkings", {})
+    for h1, full in (("h1ttA", "ttA"), ("h1ttH", "ttH")):
+        lad, fl = dk.get(h1), dk.get(full)
+        if not lad or not fl: continue
+        muF = imean_lad(fl)
+        if muF is None: continue
+        f = a + k * muF; mu1 = imean_lad(lad)
+        for ln, s in lad.items():
+            if ln == int(ln): continue
+            for side in "OU":
+                if side not in s or s[side] < M.MIN_ODDS: continue
+                po = 1 - M.N.cdf((ln - f) / M.SD_FORM); p = po if side == "O" else 1 - po
+                d = M.dec(s[side]); e = p * d - 1
+                if e > M.MAX_EV: glitch += 1; continue
+                rec = {"m": h1, "side": side, "line": ln, "odds": s[side], "book": "draftkings", "p": round(p, 4), "ev": round(e, 4),
+                       "ref_p": None, "form": 1, "mu_form": round(f, 2), "mu_dk": None if mu1 is None else round(mu1, 2),
+                       "nv0": round(nvside(s, side), 4) if "O" in s and "U" in s else None}
+                near.append(rec)
+                if e >= M.FORM_MIN_EDGE and s[side] <= M.MAX_PLAY_ODDS: cands.append(dict(rec, d=d, solo=False))
+    best, nb = {}, {}
+    for c in cands:
+        if c["m"] not in best or c["ev"] > best[c["m"]]["ev"]: best[c["m"]] = c
+    for c in near:
+        if c["m"] not in nb or c["ev"] > nb[c["m"]]["ev"]: nb[c["m"]] = c
+    return sorted(best.values(), key=lambda c: -c["ev"]), list(nb.values()), glitch
+
+def price_game(ev, cal=None, coefs=None):
     """Shopping model: for every rung and side, take the best price among all books and compare it with the
     median no-vig probability of the OTHER books that price both sides of that rung."""
     L = parse(ev)
@@ -205,8 +258,10 @@ def price_game(ev, cal=None):
         if c["m"] not in nb or c["ev"] > nb[c["m"]]["ev"]: nb[c["m"]] = c
     rungs = sum(len(v) for mk in L.values() for v in mk.values())
     longest = max((pr for mk in L.values() for v in mk.values() for s in v.values() for pr in s.values()), default=0)
-    return {"L": L, "book": "shop", "books": sorted(L), "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": [],
-            "near": sorted(nb.values(), key=lambda c: -c["ev"]), "longest": longest,
+    fc, fn, fg = formula_cands(L, coefs) if coefs else ([], [], 0)
+    nb_all = sorted(list(nb.values()) + fn, key=lambda c: -c["ev"])
+    return {"L": L, "book": "shop", "books": sorted(L), "fcands": fc, "fglitch": fg, "proj": proj, "rungs": rungs, "glitch": glitch, "flagged": [],
+            "near": nb_all, "longest": longest,
             "span": {m: [min(ln for b in L for ln in L[b].get(m, {})), max(ln for b in L for ln in L[b].get(m, {}))] for m in markets},
             "cands": sorted(best.values(), key=lambda c: -c["ev"])}
 
@@ -314,6 +369,8 @@ def main(now=None):
     grade(h, now)
     settle_near(h); near_summary(h)
     G = list(h["games"].values()); cal = M.calib(G); bank = M.bank_of(G)
+    coefs = fit_formula(h); meta["formula"] = {"a": round(coefs[0], 3), "k": round(coefs[1], 4), "n": coefs[2]}
+    print(f"formula for 1H team totals: 1H points = {coefs[0]:+.2f} + {coefs[1]:.3f} x full-game mean  (fit on {coefs[2]} game-sides{', using the starting values' if coefs[2] < 200 else ''})")
     start = max(now, pt_utc(meta["fetched_until"])) if meta.get("fetched_until") else now
     end = now + dt.timedelta(hours=20)
     evs, stopped = [], False
@@ -326,39 +383,41 @@ def main(now=None):
     for e in evs:
         eid = e["eventID"]
         if eid in h["games"]: continue
-        r = price_game(e, cal)
+        r = price_game(e, cal, coefs)
         if not r: continue
         home, away = e["teams"]["home"]["names"]["long"], e["teams"]["away"]["names"]["long"]
         best = max((c["ev"] for c in r["near"]), default=None)
         print(away, "@", home, "| books:", len(r["books"]), r["books"], "| markets:", len(r["proj"]), "| rungs:", r["rungs"], "| suspicious skipped:", r["glitch"],
-              "| longest price:", r["longest"], "| best edge:", "n/a" if best is None else f"{best*100:+.1f}%", "| qualifying:", len(r["cands"]))
+              "| longest price:", r["longest"], "| best edge:", "n/a" if best is None else f"{best*100:+.1f}%", "| qualifying:", len(r["cands"]), "shop +", len(r["fcands"]), "formula")
         tip = e["status"]["startsAt"]
         h["games"][eid] = {"id": eid, "commence": tip, "away": away, "home": home, "date": pt_utc(tip).astimezone(ET).strftime("%Y-%m-%d"),
                            "book": r["book"], "proj": r["proj"], "near": r["near"], "plays": [], "final": None}
-        pool += [(eid, c) for c in r["cands"]]; new_ids.append(eid)
+        pool += [(eid, c) for c in r["cands"] + r["fcands"]]; new_ids.append(eid)
         snaps.append({"id": eid, "tip": tip, "away": away, "home": home, "t": iso(now),
                       "b": {b: {m: [[pt, s.get("O"), s.get("U")] for pt, s in sorted(lad.items())] for m, lad in mk.items()} for b, mk in r["L"].items()}})
     if not stopped:
         capped = len(evs) >= MAX_GAMES
         meta["fetched_until"] = max((e["status"]["startsAt"] for e in evs), default=iso(end)) if capped else iso(end)
+    st_ = lambda p: "form" if p.get("form") else "shop"
+    cap = {"shop": M.DAILY_CAP, "form": M.FORM_DAILY_CAP}
     tot, per, mk, new_u = {}, {}, {}, 0.0
     for g in h["games"].values():
         for p in g["plays"]:
-            tot[g["date"]] = tot.get(g["date"], 0) + p["u"]; mk[(g["date"], p["m"])] = mk.get((g["date"], p["m"]), 0) + 1
+            s_ = st_(p); tot[(s_, g["date"])] = tot.get((s_, g["date"]), 0) + p["u"]; mk[(s_, g["date"], p["m"])] = mk.get((s_, g["date"], p["m"]), 0) + 1
     for gid, c in sorted(pool, key=lambda x: -x[1]["ev"]):
-        g = h["games"][gid]; d = g["date"]
+        g = h["games"][gid]; d = g["date"]; s_ = st_(c)
         u = M.units(c["ev"], c["d"], bank)
-        if c.get("solo"): u = min(u, 0.5)
-        if not u or tot.get(d, 0) + u > M.DAILY_CAP or per.get(gid, 0) >= M.PER_GAME or mk.get((d, c["m"]), 0) >= M.PER_MARKET_DAY: continue
+        if c.get("solo") or s_ == "form": u = min(u, 0.5)      # unproven strategy: flat half-unit
+        if not u or tot.get((s_, d), 0) + u > cap[s_] or per.get((s_, gid), 0) >= M.PER_GAME or mk.get((s_, d, c["m"]), 0) >= M.PER_MARKET_DAY: continue
         c = {k: v for k, v in c.items() if k != "d"}; c["u"] = u; c["v"] = M.VERSION
-        g["plays"].append(c); tot[d] = tot.get(d, 0) + u; mk[(d, c["m"])] = mk.get((d, c["m"]), 0) + 1
-        per[gid] = per.get(gid, 0) + 1; new_u += u
+        g["plays"].append(c); tot[(s_, d)] = tot.get((s_, d), 0) + u; mk[(s_, d, c["m"])] = mk.get((s_, d, c["m"]), 0) + 1
+        per[(s_, gid)] = per.get((s_, gid), 0) + 1; new_u += u
     for gid in new_ids:
         g = h["games"][gid]
         for n in g.get("near", []): n["play"] = any(p["m"] == n["m"] and p["side"] == n["side"] and p["line"] == n["line"] for p in g["plays"])
     save_snapshots(now.astimezone(ET).strftime("%Y-%m-%d"), snaps)
     json.dump(h, open(HIST, "w"), indent=1)
     build(h, now)
-    print(f"events {len(evs)}, new games priced {len(new_ids)}, new plays {sum(per.values())}, new units {new_u}")
+    print(f"events {len(evs)}, new games priced {len(new_ids)}, new plays {sum(per.values())} ({sum(v for (s_, _), v in per.items() if s_ == 'shop')} shopping, {sum(v for (s_, _), v in per.items() if s_ == 'form')} formula), new units {new_u}")
 
 if __name__ == "__main__": main()

@@ -2,6 +2,7 @@ from statistics import NormalDist
 N = NormalDist()
 MIN_EV, UNIT, START, DAILY_CAP, PER_GAME, PER_MARKET_DAY, VERSION = 0.05, 2.5, 100.0, 5.0, 1, 4, 4
 MAX_PLAY_ODDS = 449   # nothing longer than this becomes a play (+450 and longer lost heavily in the backtest)
+SD_FORM, FORM_MIN_EDGE, FORM_DAILY_CAP = 7.0, 0.03, 3.0   # strategy B: 1H team totals priced from DraftKings' own full-game team totals
 SHOP_MIN_EDGE = 0.03   # best price must beat the other books' no-vig fair price by this much
 MIN_ODDS, MAX_EV = -250, 0.20   # any edge above 20% is treated as a data glitch, not a play
 TOL = {"total": 4.0, "h1total": 2.5, "ttA": 3.0, "ttH": 3.0, "h1ttA": 2.0, "h1ttH": 2.0}   # max disagreement between reference books (points)
